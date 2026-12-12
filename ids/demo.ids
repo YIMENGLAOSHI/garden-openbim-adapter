@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS">
+  <info>
+    <title>bim-ir S2 demo IDS</title>
+    <copyright>CC BY 4.0</copyright>
+    <version>1.0</version>
+    <description>IR 写出器 IDS 合规试点：墙须带防火属性；构件须挂楼层。</description>
+    <purpose>S2 conformance pilot</purpose>
+    <milestone>garden-openbim-adapter</milestone>
+  </info>
+  <specifications>
+    <specification name="Walls carry FireRating" ifcVersion="IFC4">
+      <applicability>
+        <entity>
+          <name><simpleValue>IfcWall</simpleValue></name>
+        </entity>
+      </applicability>
+      <requirements description="墙必须有 Pset_WallCommon.FireRating">
+        <property>
+          <propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet>
+          <baseName><simpleValue>FireRating</simpleValue></baseName>
+        </property>
+      </requirements>
+    </specification>
+    <specification name="Slabs contained in storey" ifcVersion="IFC4">
+      <applicability>
+        <entity>
+          <name><simpleValue>IfcSlab</simpleValue></name>
+        </entity>
+      </applicability>
+      <requirements description="构件必须挂到楼层">
+        <partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE">
+          <entity>
+            <name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+          </entity>
+        </partOf>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

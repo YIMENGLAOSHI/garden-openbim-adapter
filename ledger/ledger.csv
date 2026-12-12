@@ -1,1 +1,2 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
+S1-RT,2026-12-12,garden-openbim-adapter,s1,-,Confirmatory,QwenWork(author-directed),fe41a8a2,results/roundtrip_demo.json,481bde788453e0e8ea78f012000af591bc0b3680ac42ca907ce51167810eb152,通过,IR->IFC->IR 4/4 exact; STEP select syntax pitfalls documented in docs/S1-RESULT.md

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS">
+  <info>
+    <title>packs engineering-module IDS</title>
+    <copyright>CC BY 4.0</copyright>
+    <version>1.0</version>
+    <description>Walls carry FireRating; proxies carry Pset_Source.Evidence; slabs/proxies contained in storey.</description>
+    <purpose>PACKS conformance</purpose>
+    <milestone>garden-openbim-adapter packs</milestone>
+  </info>
+  <specifications>
+    <specification name="Walls carry FireRating" ifcVersion="IFC4">
+      <applicability><entity><name><simpleValue>IfcWall</simpleValue></name></entity></applicability>
+      <requirements description="every wall has Pset_WallCommon.FireRating">
+        <property><propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet><baseName><simpleValue>FireRating</simpleValue></baseName></property>
+      </requirements>
+    </specification>
+    <specification name="Equipment declares Evidence" ifcVersion="IFC4">
+      <applicability><entity><name><simpleValue>IfcBuildingElementProxy</simpleValue></name></entity></applicability>
+      <requirements description="every proxy carries Pset_Source.Evidence">
+        <property><propertySet><simpleValue>Pset_Source</simpleValue></propertySet><baseName><simpleValue>Evidence</simpleValue></baseName></property>
+      </requirements>
+    </specification>
+    <specification name="Slabs contained in storey" ifcVersion="IFC4">
+      <applicability><entity><name><simpleValue>IfcSlab</simpleValue></name></entity></applicability>
+      <requirements description="slabs belong to a building storey">
+        <partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE"><entity><name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name></entity></partOf>
+      </requirements>
+    </specification>
+    <specification name="Proxies contained in storey" ifcVersion="IFC4">
+      <applicability><entity><name><simpleValue>IfcBuildingElementProxy</simpleValue></name></entity></applicability>
+      <requirements description="equipment belongs to a building storey">
+        <partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE"><entity><name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name></entity></partOf>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>

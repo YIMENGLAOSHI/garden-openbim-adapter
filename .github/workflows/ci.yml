@@ -16,12 +16,14 @@ jobs:
           test -f ir/schema.json
           test -f ir/examples/demo_3storey.json
           test -f ledger/ledger.csv
+          echo structure OK
       - name: validate
         run: |
           python -m compileall -q tools
           python tools/ir_validate.py --selftest
           python - <<'PY'
-import csv
-rows=list(csv.reader(open("ledger/ledger.csv",encoding="utf-8")))
-print("ledger OK (%d rows)"%(len(rows)-1))
-PY
+          import csv
+          rows = list(csv.reader(open("ledger/ledger.csv", encoding="utf-8")))
+          assert rows[0][0] == "record_id", "bad ledger header"
+          print("ledger OK (%d rows)" % (len(rows)-1))
+          PY

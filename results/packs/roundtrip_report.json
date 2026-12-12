@@ -1,0 +1,14 @@
+{
+ "ess_20ft": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fire_pump_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "distribution_room": {
+  "roundtrip": "通过",
+  "fails": []
+ }
+}

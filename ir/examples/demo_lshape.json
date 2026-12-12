@@ -1,0 +1,25 @@
+{
+ "meta": {"project": "demo-lshape", "units": "m", "provenance": "garden-openbim-adapter S1+ (polygon profiles)"},
+ "storeys": [
+  {"id": "L1", "elevation": 0.0, "name": "Ground"},
+  {"id": "L2", "elevation": 3.2, "name": "Level 2"}
+ ],
+ "elements": [
+  {"id": "WL1", "ifc_class": "IfcWall", "storey": "L1",
+   "geom": {"kind": "extrusion",
+            "profile": [[0,0],[8,0],[8,2],[2,2],[2,6],[0,6]], "height": 3.2},
+   "placement": [0,0,0],
+   "psets": {"Pset_WallCommon": {"FireRating": "EI90", "LoadBearing": "TRUE"}}},
+  {"id": "SL1", "ifc_class": "IfcSlab", "storey": "L1",
+   "geom": {"kind": "extrusion",
+            "profile": [[0,0],[8,0],[8,2],[2,2],[2,6],[0,6]], "height": 0.2},
+   "placement": [0,0,-0.2]},
+  {"id": "WL2", "ifc_class": "IfcWall", "storey": "L2",
+   "geom": {"kind": "box", "dims": {"x": 8.0, "y": 0.2, "z": 3.0}},
+   "placement": [0,0,3.2],
+   "psets": {"Pset_WallCommon": {"FireRating": "EI30"}}},
+  {"id": "CL1", "ifc_class": "IfcColumn", "storey": "L1",
+   "geom": {"kind": "extrusion", "profile": [[7.6,0.2],[8.0,0.2],[8.0,0.6],[7.6,0.6]], "height": 6.2},
+   "placement": [0,0,0]}
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "n_elements": 4,
+ "checked": 4,
+ "fails": [],
+ "verdict": "通过",
+ "tolerances": {
+  "volume_rel": 0.01,
+  "bbox_rel": 0.005,
+  "pset": "exact",
+  "class": "exact"
+ },
+ "rows": [
+  {
+   "id": "W1",
+   "vol_rel_err": 0.0,
+   "bbox_err": 0.0,
+   "class_ok": true
+  },
+  {
+   "id": "W2",
+   "vol_rel_err": 0.0,
+   "bbox_err": 0.0,
+   "class_ok": true
+  },
+  {
+   "id": "S1",
+   "vol_rel_err": 0.0,
+   "bbox_err": 0.0,
+   "class_ok": true
+  },
+  {
+   "id": "C1",
+   "vol_rel_err": 0.0,
+   "bbox_err": 0.0,
+   "class_ok": true
+  }
+ ]
+}

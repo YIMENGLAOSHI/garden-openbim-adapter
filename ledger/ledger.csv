@@ -1,2 +1,4 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
 S1-RT,2026-12-12,garden-openbim-adapter,s1,-,Confirmatory,QwenWork(author-directed),fe41a8a2,results/roundtrip_demo.json,481bde788453e0e8ea78f012000af591bc0b3680ac42ca907ce51167810eb152,通过,IR->IFC->IR 4/4 exact; STEP select syntax pitfalls documented in docs/S1-RESULT.md
+S2-IDS,2026-12-12,garden-openbim-adapter,s2,-,Confirmatory,QwenWork(author-directed),d7a1d38e,results/ids_report.json,b37b51514181f91f82d5932b79da7b356cc4a665e8e3b208e95b036a767b9ab9,通过,IfcTester overall=True 2/2 specs; caught S1 IFC4 relation-order bug (fixed+regenerated)
+S3-MAP,2026-12-12,garden-openbim-adapter,s3,-,Confirmatory,QwenWork(author-directed),d7a1d38e,results/demo_revit.cs,c3188a4a38ca89fb5094fc950a4dbb10c57566d6289ca82a2b238320f983c5e3,通过,C# generator selftest OK; Revit-side execution pending education license (separate batch)

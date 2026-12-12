@@ -35,6 +35,13 @@ def ir_bbox(e):
 
 def read_back(path):
     f = ifcopenshell.open(path)
+    # containment map: element id -> storey name (S2 lesson: must be checked)
+    contain = {}
+    for rel in f.by_type("IfcRelContainedInSpatialStructure"):
+        st = rel.RelatingStructure
+        members = getattr(rel, "RelatedElements", None) or getattr(rel, "RelatedObjects", None) or []
+        for el in members:
+            contain[el.Name] = st.Name
     out = {}
     for el in f.by_type("IfcWall") + f.by_type("IfcSlab") + f.by_type("IfcColumn") + f.by_type("IfcBuildingElementProxy"):
         name = el.Name
@@ -66,11 +73,13 @@ def read_back(path):
         if name in out:
             out[name]["psets"] = ps
             out[name]["class"] = el.is_a()
+            out[name]["storey"] = contain.get(name)
     return out
 
 
 def main(ir_path, ifc_path):
     ir = json.load(open(ir_path, encoding="utf-8"))
+    st_name = {s["id"]: s.get("name", s["id"]) for s in ir["storeys"]}
     back = read_back(ifc_path)
     rows = []; fails = []
     for e in ir["elements"]:
@@ -88,6 +97,8 @@ def main(ir_path, ifc_path):
             fails.append("tolerance exceeded: " + e["id"])
         if e["ifc_class"] != b["class"]:
             fails.append("class mismatch: " + e["id"])
+        if b.get("storey") != st_name.get(e["storey"]):
+            fails.append("containment mismatch: %s (%s != %s)" % (e["id"], b.get("storey"), st_name.get(e["storey"])))
         for ps, props in (e.get("psets") or {}).items():
             got = (b.get("psets") or {}).get(ps, {})
             for k, v in props.items():

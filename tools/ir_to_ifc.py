@@ -6,6 +6,21 @@ from ifcopenshell.guid import new as _guid_new
 def guid():
     return _guid_new()
 
+def step_esc(t):
+    # ISO 10303-21 non-ASCII -> \X2\ UTF-16BE hex (IfcOpenShell parser DROPS raw
+    # non-ASCII even with '2;4' header; \X2\...\X0\ round-trips verified 4/4)
+    out = []; run = ""
+    for c in t:
+        if ord(c) > 126:
+            run += "%04X" % ord(c)
+        else:
+            if run:
+                out.append("\\X2\\" + run + "\\X0\\"); run = ""
+            out.append("''" if c == "'" else c)
+    if run:
+        out.append("\\X2\\" + run + "\\X0\\")
+    return "".join(out)
+
 class Step:
     def __init__(self):
         self.rows = []
@@ -20,7 +35,7 @@ class Step:
     def fmt(self, a):
         if a is None: return "$"
         if isinstance(a, int): return "#%d" % a
-        if isinstance(a, str): return "'%s'" % a.replace("'", "''")
+        if isinstance(a, str): return "'%s'" % step_esc(a)
         if isinstance(a, float): return repr(a)
         if isinstance(a, bool): return ".T." if a else ".F."
         if isinstance(a, (list, tuple)): return "(%s)" % ",".join(self.fmt(x) for x in a)
@@ -52,13 +67,13 @@ def build_step(ir):
     site = S.emit("IfcSite", guid(), None, "Site", None, None, p_site, None, None, None, [ctx], None, None, None, None)
     p_bld = place(p_site, [0, 0, 0])
     bld = S.emit("IfcBuilding", guid(), None, "Building", None, None, p_bld, None, None, None, [ctx], None, None, None, None)
-    S.emit("IfcRelAggregates", guid(), None, None, None, proj, [site])
-    S.emit("IfcRelAggregates", guid(), None, None, None, site, [bld])
+    S.emit("IfcRelAggregates", guid(), None, None, None, [site], proj)
+    S.emit("IfcRelAggregates", guid(), None, None, None, [bld], site)
     stref = {}
     for s in ir["storeys"]:
         p_st = place(p_bld, [0, 0, float(s["elevation"])])
         st = S.emit("IfcBuildingStorey", guid(), None, s.get("name", s["id"]), None, None, p_st, None, None, None, [ctx], float(s["elevation"]))
-        S.emit("IfcRelAggregates", guid(), None, None, None, bld, [st])
+        S.emit("IfcRelAggregates", guid(), None, None, None, [st], bld)
         stref[s["id"]] = st
     CLASS = {"IfcWall": "IfcWall", "IfcSlab": "IfcSlab", "IfcColumn": "IfcColumn",
              "IfcBeam": "IfcBeam", "IfcDoor": "IfcDoor", "IfcWindow": "IfcWindow"}
@@ -87,12 +102,12 @@ def build_step(ir):
             el = S.emit(cls, guid(), None, e["id"], None, None, p_el, pds)
         else:
             el = S.emit(cls, guid(), None, e["id"], None, None, p_el, pds)
-        S.emit("IfcRelContainedInSpatialStructure", guid(), None, None, None, stref[e["storey"]], [el])
+        S.emit("IfcRelContainedInSpatialStructure", guid(), None, None, None, [el], stref[e["storey"]])
         for ps_name, props in (e.get("psets") or {}).items():
             plist = []
             for k, v in props.items():
                 if isinstance(v, str):
-                    plist.append((k, "IFCLABEL('%s')" % v.replace("'", "''")))
+                    plist.append((k, "IFCLABEL('%s')" % step_esc(v)))
                 else:
                     plist.append((k, "IFCREAL(%.6g)" % float(v)))
             props_ids = []
@@ -122,7 +137,7 @@ class RawVal:
     def __init__(self, t): self.t = t
 
 def serialize(S):
-    head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('ViewDefinition [CoordinationView]'),'2;1');\n"
+    head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('ViewDefinition [CoordinationView]'),'2;4');\n"
             "FILE_NAME('demo.ifc','2026-12-12T00:00:00',('garden-openbim-adapter'),(''),'garden-openbim-adapter','bim-ir s1','');\n"
             "FILE_SCHEMA(('IFC4'));\nENDSEC;\nDATA;\n")
     return head + "\n".join(S.rows) + "\nENDSEC;\nEND-ISO-10303-21;\n"
@@ -135,5 +150,8 @@ if __name__ == "__main__":
     import ifcopenshell
     f = ifcopenshell.file.from_string(txt)
     n_walls = len(f.by_type("IfcWall")); n_el = len(f.by_type("IfcBuildingElement"))
-    f.write(sys.argv[2])
+    # CRITICAL: write our OWN text — f.write() re-serializes the parsed model and
+    # silently DROPS CJK labels (e.g. clause refs like '7.2(条文)') at parse time
+    with open(sys.argv[2], "w", encoding="utf-8") as fh:
+        fh.write(txt)
     print("wrote %s | parsed OK | building elements=%d walls=%d" % (sys.argv[2], n_el, n_walls))

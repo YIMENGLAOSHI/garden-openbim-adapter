@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "project": "PACK-03 10/0.4kV变电所(干变2台)",
+  "units": "m",
+  "provenance": "GB 50053-2013 20kV及以下变电所设计规范"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "SFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      15.0,
+      0
+     ],
+     [
+      15.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 4.2/6.1",
+     "Clause": "布置与建筑; 尺寸=设计输入(2×1250kVA典型)",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.4?",
+     "Clause": "大门外开(条文号待核), 留2.5m设备门洞",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.5,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    7.5,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.4?",
+     "Clause": "前墙",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 15.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.4?",
+     "Clause": "后墙",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.4?",
+     "Clause": "侧墙(相邻需防火墙时按4.1)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    14.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.4?",
+     "Clause": "侧墙",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      15.0,
+      0
+     ],
+     [
+      15.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 6.1",
+     "Clause": "屋面/顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "T1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 2.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    3.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "干式变压器SCB-1250kVA",
+     "U": "10±2x2.5%/0.4kV",
+     "Dyn11": "阻抗6%(典型)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 4.3?/3.2?",
+     "Clause": "变压器选择与布置条文号待核; 参数=厂商典型",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 2.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    7.5,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "干式变压器SCB-1250kVA"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013",
+     "Clause": "同上",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "H1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.5,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    3.0,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "10kV开关柜KYN28"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 4.3?",
+     "Clause": "柜体典型尺寸0.8x1.5x2.3(待核布置间距)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "H2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.5,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    3.8,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "10kV开关柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "H3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.5,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    4.6,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "10kV开关柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "H4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.5,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    5.4,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "10kV开关柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "L1c",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    9.0,
+    1.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "0.4kV低压柜GCS"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013",
+     "Clause": "柜体典型(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "L2c",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    9.8,
+    1.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "0.4kV低压柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "L3c",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    10.6,
+    1.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "0.4kV低压柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "L4c",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 1.0,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    11.4,
+    1.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "0.4kV低压柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "typical",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRENCH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 14.5,
+     "y": 1.0,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    0.24,
+    4.8,
+    -1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电缆沟",
+     "Depth": "≥0.8m(典型)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013 5.10?",
+     "Clause": "电缆沟布置条文号待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+# BIM-IR 一核多后端适配器 —— 千界花园
+
+**主张**：AI 建筑生成不应绑定单一软件。本线定义一个**最小语义 IR**（楼层/构件/属性/几何引用/溯源），经**分层后端**落地：
+
+| 层 | 后端 | 理由 |
+|---|---|---|
+| T0 通用 | **IFC（IfcOpenShell）** | 写一次，覆盖 Bonsai / FreeCAD / Solibri / That Open Engine(web) / Blender——它们都原生读 IFC |
+| T1 保真 | **Revit API（C#）** | 商业管线现实标准；Revit↔IFC 复杂几何有文档化损耗，故需原生通道 |
+| T2 枢纽 | **Speckle（可选）** | 集线器式扇出，替代逐工具适配 |
+| ✗ 反模式 | 直接写 bpy/GDL/各工具私有 API | 维护陷阱；IFC 存在的意义就是避免它 |
+
+**可证伪判据（本线的研究内核）**：
+1. **往返一致**：IR→后端→回读→IR'，diff≤容差（几何体积/包围盒、属性集、构件类）；
+2. **IDS 合规**：产出模型过 IfcTester（机器可检交付标准）；
+3. **能力交集纪律**：IR 只承载公共语义层；后端专属特性走扩展槽位，缺失即声明，不静默降级。
+
+**诚实边界**：无实验室/无商业许可依赖——Revit 路径为"对接现实"，IFC 路径全免费可复现。教育版/试用版限制如实标注（Revit $3,005/年，学生免费，LT 无 API）。
+
+## 🔗 关联项目（千界花园）
+| 项目 | 关系 |
+|---|---|
+| [ai-revit-refactored](https://github.com/yimeng2026/ai-revit-refactored) | Revit 侧既有实现（T1 后端对接对象） |
+| [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) | "规则即数据"双向无损编解码的同构先例 |
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 判定五态口径 |
+| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+
+## 目录
+`ir/`（schema+示例）· `tools/`（校验器/自测）· `docs/`（立项/适配矩阵/往返协议）· `ledger/`

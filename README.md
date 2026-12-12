@@ -33,3 +33,6 @@
 - S1 IR→IFC 往返一致 ✅ 判定=通过（4/4 精确；demo.ifc 已修正 IFC4 关系属性顺序）
 - S2 IDS 合规（IfcTester）✅ 判定=通过（2/2 规格 0 fail；并抓出 S1 挂层关系反向的隐藏 bug）
 - S3 IR→Revit C# 生成器 ✅ 自测通过；**Revit 端执行待教育版安装**（判据已预注册，另立批次）
+
+## 应用包
+- [docs/PACKS.md](docs/PACKS.md)：储能预制舱/消防泵房/变电所三套可审计模块（往返+IDS 双绿，参数全带证据分级）

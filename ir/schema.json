@@ -1,0 +1,109 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "bim-ir v0",
+ "type": "object",
+ "required": [
+  "meta",
+  "storeys",
+  "elements"
+ ],
+ "properties": {
+  "meta": {
+   "type": "object",
+   "required": [
+    "project",
+    "units",
+    "provenance"
+   ],
+   "properties": {
+    "project": {
+     "type": "string"
+    },
+    "units": {
+     "type": "string"
+    },
+    "provenance": {
+     "type": "string"
+    }
+   }
+  },
+  "storeys": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "elevation"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "elevation": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "elements": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "ifc_class",
+     "storey",
+     "geom"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "ifc_class": {
+      "type": "string"
+     },
+     "storey": {
+      "type": "string"
+     },
+     "geom": {
+      "type": "object",
+      "required": [
+       "kind"
+      ],
+      "properties": {
+       "kind": {
+        "enum": [
+         "box",
+         "extrusion",
+         "polyline_prism",
+         "mesh_ref"
+        ]
+       },
+       "dims": {
+        "type": "object"
+       },
+       "profile": {
+        "type": "array"
+       },
+       "height": {
+        "type": "number"
+       },
+       "ref": {
+        "type": "string"
+       }
+      }
+     },
+     "psets": {
+      "type": "object"
+     },
+     "placement": {
+      "type": "array"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: structure
+        run: |
+          test -f README.md
+          test -f docs/立项说明书.md
+          test -f docs/后端适配矩阵.md
+          test -f docs/往返审计协议.md
+          test -f ir/schema.json
+          test -f ir/examples/demo_3storey.json
+          test -f ledger/ledger.csv
+      - name: validate
+        run: |
+          python -m compileall -q tools
+          python tools/ir_validate.py --selftest
+          python - <<'PY'
+import csv
+rows=list(csv.reader(open("ledger/ledger.csv",encoding="utf-8")))
+print("ledger OK (%d rows)"%(len(rows)-1))
+PY

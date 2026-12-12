@@ -1,0 +1,104 @@
+{
+ "ess_20ft": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 8,
+    "pass": 8,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 8,
+    "pass": 8,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "fire_pump_room": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "distribution_room": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ }
+}

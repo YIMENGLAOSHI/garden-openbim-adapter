@@ -1,0 +1,388 @@
+{
+ "meta": {
+  "project": "PACK-02 消防水泵房(自灌式)",
+  "units": "m",
+  "provenance": "GB 50974-2014 消防给水及消火栓系统技术规范"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "FLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "泵房布置; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "设备搬运门洞(留2.0m)",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    6.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "前墙",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "后墙",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "侧墙",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "侧墙",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    6.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4",
+     "Clause": "顶板; 耐火等级随建筑类别",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "P1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.0,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防主泵1",
+     "Q": "设计流量(待工程)",
+     "H": "设计扬程(待工程)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.1",
+     "Clause": "一用一备/一用二备配置(条文细节待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.0,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    4.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防主泵2"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.1",
+     "Clause": "同上",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.0,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    6.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "备用泵"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.1",
+     "Clause": "备用泵能力=最大工况",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PIT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.8,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    10.0,
+    6.0,
+    -1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排水/灌泵坑"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 5.4/5.1.12?",
+     "Clause": "有效容积条文号待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    10.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "水泵控制柜",
+     "Function": "自动巡检/远程启泵"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014 11.0.2?",
+     "Clause": "控制与报警线路条文号待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

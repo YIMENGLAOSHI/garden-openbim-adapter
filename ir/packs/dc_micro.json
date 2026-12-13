@@ -1,0 +1,499 @@
+{
+ "meta": {
+  "project": "PACK-04 数据中心微模块(A级,冷通道封闭)",
+  "units": "m",
+  "provenance": "GB 50174-2017 数据中心设计规范"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "DFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 6.2",
+     "Clause": "机房面积/净高按等级; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RAIS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    0.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 6.4?",
+     "Clause": "活动地板(条文号待核); 600x600防静电",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.2,
+     "z": 4.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 6.2?",
+     "Clause": "围护结构耐火随等级(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.2,
+     "z": 4.4
+    }
+   },
+   "placement": [
+    0.0,
+    11.8,
+    0.1
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 12.0,
+     "z": 4.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 12.0,
+     "z": 4.4
+    }
+   },
+   "placement": [
+    17.8,
+    0.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R11",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    3.0,
+    2.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜(冷通道侧第1列)"
+    },
+    "Pset_Source": {
+     "Std": "IEC 60297-2(19英寸)",
+     "Clause": "42U=1.867m可用高度; 柜体外形典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R12",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    3.0,
+    3.2,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R13",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    3.0,
+    4.4,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R21",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    6.5,
+    2.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜(第2列)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R22",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    6.5,
+    3.2,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "R23",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.07,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    6.5,
+    4.4,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "42U机柜"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRAH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.9,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    10.5,
+    2.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "列间空调",
+     "Q": "按机柜热密度设计(典型12.5kW/柜)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 7.2?",
+     "Clause": "制冷冗余N+X(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.9,
+     "z": 1.9
+    }
+   },
+   "placement": [
+    14.0,
+    2.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "UPS(2N配置之一)",
+     "P": "典型80kVA"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 12.2?",
+     "Clause": "A级供配电2N(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.9,
+     "z": 1.7
+    }
+   },
+   "placement": [
+    14.0,
+    4.0,
+    0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "UPS电池组"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CONT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.7,
+     "y": 4.0,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    3.0,
+    1.6,
+    2.3
+   ],
+   "psets": {
+    "Pset_Enclosure": {
+     "Item": "冷通道封闭顶板+端门",
+     "Width": "通道≥1.2m(布局待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017 7.4?",
+     "Clause": "气流组织(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

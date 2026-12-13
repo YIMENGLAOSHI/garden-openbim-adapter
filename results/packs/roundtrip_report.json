@@ -70,5 +70,17 @@
  "smoke_fan_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "bsl_pcr_lab": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "elevator_machine_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gas_gate_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

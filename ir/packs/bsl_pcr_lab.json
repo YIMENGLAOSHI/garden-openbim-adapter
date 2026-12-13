@@ -1,0 +1,613 @@
+{
+ "meta": {
+  "project": "PACK-19 检验科/PCR生物安全实验室(BSL-2, 基因扩增四区)",
+  "units": "m",
+  "provenance": "GB 19489-2007 / GB 50346-2011 生物安全实验室 / 临床基因扩增检验实验室管理办法"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "LFLS3",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "地面耐磨防渗易消毒; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "LW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 11.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    9.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    11.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    19.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 5.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    7.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 19489-2007",
+     "Clause": "核心工作间与缓冲间分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LZ2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    14.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "PCR管理办法",
+     "Clause": "基因扩增四区分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LRS3",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BSC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.9,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "II级生物安全柜(核心工作间)",
+     "Class": "A2/B2(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 19489-2007 / YY 0569",
+     "Clause": "BSC配置(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSC2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.9,
+     "z": 2.3
+    }
+   },
+   "placement": [
+    2.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "II级生物安全柜2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LAF1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    8.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "PCR试剂准备区超净台(正压)"
+    },
+    "Pset_Source": {
+     "Std": "PCR管理办法",
+     "Clause": "分区压差待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LAF2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    15.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "PCR扩增区超净/传递(防污染)"
+    },
+    "Pset_Source": {
+     "Std": "PCR管理办法",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AUTOCL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    4.5,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "高压蒸汽灭菌器(废弃物就地)"
+    },
+    "Pset_Source": {
+     "Std": "GB 19489-2007",
+     "Clause": "废弃物灭菌(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.8,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    12.0,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化空调/送排风(负压梯度)",
+     "ACH": "换气次数按级别(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011 / GB 50736",
+     "Clause": "压差与换气(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HEPA",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.9,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    19.0,
+    10.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排风高效过滤器(HEPA)箱"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "高效排放(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PASSW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    7.0,
+    3.0,
+    0.9
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "传递窗(气密互锁)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EYEWASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.4,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    6.5,
+    0.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "洗眼器/紧急喷淋"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "应急(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIFFP3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 0.05,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.3,
+    7.0,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压差/温湿度监测面板"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "压差梯度(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.1,
+     "z": 2.1
+    }
+   },
+   "placement": [
+    7.5,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气密门(互锁, 非手动)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346-2011",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

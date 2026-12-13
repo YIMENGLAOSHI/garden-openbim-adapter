@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-21 城镇燃气门站/调压计量站",
+  "units": "m",
+  "provenance": "GB 50028-2006 城镇燃气设计规范 / GB 50058 / GB 50057"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "GGBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "站区地坪/设备基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "GGW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    16.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50028",
+     "Clause": "控制/仪表间墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GGW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    16.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GGW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    16.24,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GGW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    23.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GGROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    16.0,
+    0.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "设备间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SEP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 1.8,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "过滤器/分离器(除尘除液)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "分离过滤(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "METER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 1.5,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    5.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "流量计(超声/涡轮计量)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "计量准确度(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "REG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.8,
+     "y": 1.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    9.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "调压撬(工作+监控+安全切断)",
+     "Pout": "出口压力按管网(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "调压与安全切断(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ESD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    13.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "紧急切断阀(ESD)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "联锁待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    1.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加臭装置(四氢噻吩)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "加臭量(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENTPIPE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.5,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    22.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "放散管(高点放散, 高度待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "放散高度(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "INSTR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    17.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压力/温度/差压仪表+SCADA"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "在线监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    17.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "控制柜/PLC/UPS"
+    },
+    "Pset_Source": {
+     "Std": "GB 50058",
+     "Clause": "防爆等级待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GRD2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    13.5,
+    12.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防雷接地+静电"
+    },
+    "Pset_Source": {
+     "Std": "GB 50057",
+     "Clause": "接地电阻待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIRE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    23.2,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "干粉/灭火器 + 可燃气体探测"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028 / GB 50140",
+     "Clause": "消防(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BARRIER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.2,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    0.0,
+    13.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "站区围墙(安全间距/防火)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "站区与安全间距(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

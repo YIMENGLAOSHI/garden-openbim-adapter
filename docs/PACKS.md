@@ -91,3 +91,16 @@ UPS 电池室为一级负荷配电“心脏”（承重/析氢/灭火三严）�
 4/4 reqs applicable 全 pass。
 
 可视化说明文档（第六批）：docs/packs_doc/PACK-16~18；渲染图 docs/img/endoscope_center|water_pump_station|smoke_fan_room_{iso,plan,elev}.png。
+
+## 第七批（v1.6 追加）
+| 包 | 内容 | 依据标准 | 元素数 | 往返 | IDS |
+|---|---|---|---|---|---|
+| PACK-19 `bsl_pcr_lab` | 检验科/PCR生物安全实验室（BSL-2四区/II级生物安全柜/负压梯度/HEPA排风/就地灭菌/气密互锁门/压差监测/洗眼） | GB 19489-2007, GB 50346-2011, PCR管理办法 | 20 | 通过 | 通过 |
+| PACK-20 `elevator_machine_room` | 曳引式电梯机房（主机/控制柜/限速器/承重梁/检修吊钩/通风5-40℃/双电源照明/接地/乙级防火门） | GB/T 10058, GB 50016, GB 50057, TSG T7001 | 16 | 通过 | 通过 |
+| PACK-21 `gas_gate_station` | 城镇燃气门站/调压计量站（过滤分离/计量/调压工作+监控+安全切断/加臭/高点放散/ESD/防雷防静电/安全间距围墙+控制间耐火墙） | GB 50028-2006, GB 50058, GB 50057 | 17 | 通过 | 通过 |
+
+批次7选题理由：PCR/BSL-2 为院感+生物安全双高危且审查最严的洁净单体、电梯机房为“小体量多强制”年检项、
+燃气门站为城市燃气安全等级最高/防爆放散最硬设施，均**公开可审计模型空白**。全部沿用同一验证链与 `packs.ids` 判据，
+4/4 reqs applicable 全 pass；门站含带耐火墙控制/仪表间以保证 IDS 墙-防火可检性。
+
+可视化说明文档（第七批）：docs/packs_doc/PACK-19~21；渲染图 docs/img/bsl_pcr_lab|elevator_machine_room|gas_gate_station_{iso,plan,elev}.png。

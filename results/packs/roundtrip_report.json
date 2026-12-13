@@ -142,5 +142,41 @@
  "commercial_kitchen": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "blood_transfusion_dept": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fire_water_tank_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "archive_dense_shelving": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "datacenter_liquid_cooling": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "hydrogen_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "waste_transfer_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "water_treatment_plant": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "cold_chain_hub": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "parking_stack_library": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

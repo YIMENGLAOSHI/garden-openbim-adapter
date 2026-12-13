@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "project": "PACK-39 档案馆/密集书库(恒温恒湿+气体灭火)",
+  "units": "m",
+  "provenance": "JGJ 25-2010 档案馆建筑设计 / GB 50370-2005 气体灭火 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ARFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 25-2010",
+     "Clause": "楼面按密集架重载现浇; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "ARW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / JGJ 25",
+     "Clause": "库区防火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ARW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    11.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ARW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ARW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    17.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ARZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 11.5,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    9.0,
+    0.24,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "防火分区/甲级门洞口(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ARRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 25-2010",
+     "Clause": "屋面(保温隔热)",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SHELVE1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 1.2,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "密集架(手动/电动, 列数按库容)",
+     "Load": "楼面荷载(待核)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 25 / DA/T",
+     "Clause": "密集架荷载(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SHELVE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 1.2,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "密集架2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SHELVE3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 1.2,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    11.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "密集架3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHVC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    11.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "恒温恒湿空调(温度/湿度范围)",
+     "Set": "如14-24℃/45-60%(待核)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 25-2010",
+     "Clause": "温湿度指标(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CYL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    16.0,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气体灭火储瓶(档案宜气体/细水雾)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "设计浓度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "THMON2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.15,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.4,
+    5.0,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "温湿度/漏水监控记录"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 25-2010",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 0.7,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    11.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防磁/特藏柜(磁介质/珍贵)"
+    },
+    "Pset_Source": {
+     "Std": "DA/T / JGJ 25",
+     "Clause": "防磁待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOOR2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.15,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    9.0,
+    0.24,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "甲级防火门/防光除尘缓冲"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "门等级待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

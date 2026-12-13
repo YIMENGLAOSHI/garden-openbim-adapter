@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-43 给水处理厂(混凝-沉淀-过滤-消毒)",
+  "units": "m",
+  "provenance": "GB 50013-2018 室外给水设计 / GB 5749-2022 饮用水 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "WTBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      18.0
+     ],
+     [
+      0,
+      18.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "厂区地坪/池底; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WTW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    22.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "加药间/控制间墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WTW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    22.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WTW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    22.24,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WTW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    29.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WTR",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    22.24,
+    0.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "加药/控制间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "MIX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "混合器(投加混凝剂PAC)",
+     "Dose": "按原水浊度(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "混合/投加(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FLOC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    4.0,
+    3.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "絮凝池(机械/隔板)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "絮凝时间待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SETTLE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 5.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    10.0,
+    3.0,
+    -3.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "沉淀池(平流/斜管)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "表面负荷待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FILTER2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 4.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    17.0,
+    3.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "V型滤池(快滤/气水反冲洗)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "滤速待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLEAR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 5.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.5,
+    8.0,
+    -4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "清水池(消毒接触+调蓄)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "接触时间/容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHLORINE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    24.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加氯消毒(液氯/次氯/ClO2+氨)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013 / GB 5749",
+     "Clause": "余氯限值(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOSE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    26.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加药系统(PAC/高锰酸钾/粉末炭)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "投加量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    28.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "二级送水泵房(变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "扬程流量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SLUDGE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    10.0,
+    12.0,
+    -2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排泥水收集/浓缩处理"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "排泥待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "QC2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    22.5,
+    12.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "在线水质(浊度/pH/余氯)+SCADA"
+    },
+    "Pset_Source": {
+     "Std": "GB 5749-2022",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BACKW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    17.0,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "反冲洗水回收/排空"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "回收待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

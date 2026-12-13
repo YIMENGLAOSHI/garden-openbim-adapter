@@ -1,0 +1,442 @@
+{
+ "meta": {
+  "project": "PACK-38 消防高位水箱间/水池+稳压",
+  "units": "m",
+  "provenance": "GB 50974-2014 消防给水及消火栓系统 / GB 50016 / GB 50015"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "TFLS2",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      10.0,
+      0
+     ],
+     [
+      10.0,
+      7.0
+     ],
+     [
+      0,
+      7.0
+     ]
+    ],
+    "height": 0.12
+   },
+   "placement": [
+    0,
+    0,
+    -0.12
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014",
+     "Clause": "水箱间地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.2,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50974",
+     "Clause": "水箱间分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.2,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    6.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 7.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 7.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    9.8,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRS2",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      10.0,
+      0
+     ],
+     [
+      10.0,
+      7.0
+     ],
+     [
+      0,
+      7.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TANKHIGH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "屋顶/高位消防水箱(10min初期)",
+     "Vol": "有效容积按建筑(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014",
+     "Clause": "高位水箱容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TANKMAIN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    5.0,
+    1.0,
+    -1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防水池(有效容积)",
+     "Vol": "火灾延续时间计算(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014",
+     "Clause": "水池容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STAB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    9.0,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "稳压泵+气压罐(稳压流量/扬程)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014",
+     "Clause": "稳压参数待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FEED",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    1.0,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补水/浮球阀/进水管(防倒流)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974 / GB 50015",
+     "Clause": "补水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISINF3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    3.0,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "水箱自洁消毒(氯/紫外线)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974 / GB 50015",
+     "Clause": "水质待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LEVEL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.2,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    9.5,
+    1.5,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "液位显示/远传报警(最高最低)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974-2014",
+     "Clause": "液位监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OVERFL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    9.5,
+    3.0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "溢流/泄空/排水(间接排水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "INSUL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.4,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    5.0,
+    6.3,
+    2.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "保温/防冻(寒冷地区管道)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974",
+     "Clause": "保温待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

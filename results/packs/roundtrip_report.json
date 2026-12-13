@@ -94,5 +94,17 @@
  "pv_inverter_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "stormwater_reuse": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "medical_waste_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gas_fire_cylinder_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

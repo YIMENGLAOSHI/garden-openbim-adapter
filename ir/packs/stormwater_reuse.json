@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "project": "PACK-25 建筑雨水收集回用机房(弃流-调蓄-处理-回用)",
+  "units": "m",
+  "provenance": "GB 50400-2016 建筑与小区雨水控制及利用 / GB 50335 / GB 50015"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "RFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "机房底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "机房分隔(待核); 门洞搬运",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FIRST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "雨水初期弃流装置",
+     "Vol": "弃流量按面(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "弃流(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TANK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.5,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    3.5,
+    1.0,
+    -1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "调蓄池/PP模块(清水)",
+     "Cap": "按径流与回用(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "调蓄容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FILTER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    7.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "多介质/石英砂过滤"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "滤速待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISINF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    9.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消毒(紫外/次氯)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "消毒剂量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    7.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "回用供水泵组(变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "扬程流量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    9.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "市政补水+液位联锁"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016",
+     "Clause": "补水(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    10.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "控制柜/在线水质(pH/浊度)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50400-2016 / GB 50054",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BACKWASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    10.0,
+    1.0,
+    -0.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "滤料反洗排水收集"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014 / GB 50400",
+     "Clause": "反洗水处置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -106,5 +106,17 @@
  "gas_fire_cylinder_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "eps_emergency_lighting": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gis_switchgear_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "linen_disinfection_center": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

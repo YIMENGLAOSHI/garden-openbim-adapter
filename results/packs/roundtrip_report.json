@@ -106,5 +106,41 @@
  "gas_fire_cylinder_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "eps_emergency_lighting": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gis_switchgear_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "linen_disinfection_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "underground_garage": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fume_hood_lab": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "pool_treatment_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "dental_clinic": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "cold_storage": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "commercial_kitchen": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "project": "PACK-35 医药/食品冷库(高温/低温分区)",
+  "units": "m",
+  "provenance": "GB 50072-2010 冷库设计 / GB 50457 医药冷链GSP / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "CFLS15",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072-2010",
+     "Clause": "库房地坪(防潮隔汽); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CWD1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.2,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "库体墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWD2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.2,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWD3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWD4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    15.8,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 9.6,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    8.0,
+    0.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072",
+     "Clause": "高温/低温库分区(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRS15",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    5.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "保温库顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "REF1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "制冷压缩机组(多用一备)",
+     "Refr": "制冷剂/工况按温区(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072-2010",
+     "Clause": "冷负荷/机组(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "REF2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "制冷压缩机组2(备)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EVAP1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    11.0,
+    1.5,
+    3.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷风机(高温库 0~5℃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072",
+     "Clause": "换热面积待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EVAP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    11.0,
+    4.0,
+    3.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷风机(低温库 -18~-25℃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072",
+     "Clause": "换热面积待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.3,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    8.0,
+    0.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "保温门+风幕/缓冲"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "THMON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.3,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    14.5,
+    6.5,
+    2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "温湿度监控/记录/报警(GSP)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457-2019",
+     "Clause": "GSP监测(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "POWER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    14.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "双回路供电+备用电源(GSP强制)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457 / GB 50052",
+     "Clause": "双电源(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DEFROST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    5.5,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "融霜(热气/水/电)+排水"
+    },
+    "Pset_Source": {
+     "Std": "GB 50072",
+     "Clause": "融霜待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

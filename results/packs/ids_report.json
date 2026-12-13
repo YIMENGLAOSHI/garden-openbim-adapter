@@ -169,6 +169,40 @@
   "verdict": "通过",
   "ids_overall": true
  },
+ "cold_chain_hub": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
  "cold_storage": {
   "reqs": [
    {
@@ -1087,6 +1121,40 @@
   "verdict": "通过",
   "ids_overall": true
  },
+ "parking_stack_library": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 4,
+    "pass": 4,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
  "pivas": {
   "reqs": [
    {
@@ -1421,6 +1489,40 @@
     "status": true,
     "applicable": 10,
     "pass": 10,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "water_treatment_plant": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 4,
+    "pass": 4,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
     "fail": 0
    }
   ],

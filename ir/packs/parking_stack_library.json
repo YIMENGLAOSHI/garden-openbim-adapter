@@ -1,0 +1,469 @@
+{
+ "meta": {
+  "project": "PACK-45 机械式立体停车库(升降横移/塔库)",
+  "units": "m",
+  "provenance": "GB 17908 机械式停车设备 / JGJ 100-2015 汽库设计 / GB 50067 防火"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "PSFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 100-2015",
+     "Clause": "车库地坪(设备基础); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PSW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067 / GB 50016",
+     "Clause": "库体防火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PSW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PSW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PSW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    15.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PSRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    8.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "STACK1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.0,
+     "z": 7.5
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "升降横移类停车设备(多层载车板)",
+     "Layers": "层数按净高(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 17908 / GB/T 26559",
+     "Clause": "设备型式/层数(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STACK2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.0,
+     "z": 7.5
+    }
+   },
+   "placement": [
+    8.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "巷道堆垛/塔库式(高密度)"
+    },
+    "Pset_Source": {
+     "Std": "GB 17908",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PALLET",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 2.4,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    1.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "载车板(规格/载重按车型)"
+    },
+    "Pset_Source": {
+     "Std": "GB 17908",
+     "Clause": "载重待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ENTRY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.0,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "出入口/取车大厅+车牌识别"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 100-2015",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SAFE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    14.0,
+    2.0,
+    1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防坠/限位/光电检测/急停安全装置"
+    },
+    "Pset_Source": {
+     "Std": "GB 17908",
+     "Clause": "安全装置强制(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COOLF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    14.0,
+    7.5,
+    6.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "通风/CO联动排风"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067",
+     "Clause": "换气待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SPRKL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    14.0,
+    5.0,
+    7.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "自动喷淋/感烟(车辆火灾)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067 / GB 50084",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    14.5,
+    8.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "设备控制柜/管理/收费"
+    },
+    "Pset_Source": {
+     "Std": "GB 17908",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PITD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    12.5,
+    8.5,
+    -0.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排水/集水坑(洗车间)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

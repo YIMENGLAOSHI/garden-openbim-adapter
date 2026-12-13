@@ -166,5 +166,17 @@
  "waste_transfer_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "water_treatment_plant": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "cold_chain_hub": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "parking_stack_library": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

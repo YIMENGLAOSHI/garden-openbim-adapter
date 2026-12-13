@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "project": "PACK-18 防烟排烟风机房(排烟+正压送风)",
+  "units": "m",
+  "provenance": "GB 51251-2017 建筑防烟排烟系统技术标准 / GB 50016 / GB 50116"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "SFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      9.0,
+      0
+     ],
+     [
+      9.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "机房地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 9.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 6.?/GB 51251",
+     "Clause": "风机房与其他部位分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    6.0,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    8.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      9.0,
+      0
+     ],
+     [
+      9.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SMOKEF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟风机(屋顶/机房)",
+     "Temp": "280℃连续(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "排烟量/风机(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRESSF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    1.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "正压送风机(楼梯间/前室加压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "送风量/余压待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FDAMPER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 1.2,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    3.0,
+    1.4,
+    1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟防火阀(280℃联动停风机)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "动作温度(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "Duct1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 0.9,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    3.6,
+    1.2,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟风管(机房段示意)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "耐火极限待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "Duct2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 0.7,
+     "z": 0.7
+    }
+   },
+   "placement": [
+    3.6,
+    4.2,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加压送风管(机房段示意)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SOFT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 1.0,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    2.7,
+    1.2,
+    0.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "风机软连接+减振"
+    },
+    "Pset_Source": {
+     "Std": "工程惯例",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHECK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.9,
+     "z": 0.7
+    }
+   },
+   "placement": [
+    2.7,
+    4.2,
+    0.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "止回阀(送风)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIRECTRL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    6.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防风机双电源配电/控制柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50116",
+     "Clause": "双电源切换(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    6.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "GB 51251-2017",
+     "Clause": "补风系统(待核)",
+     "Evidence": "needs-verification"
+    },
+    "Pset_Equipment": {
+     "Item": "补风机/补风口联动"
+    }
+   }
+  },
+  {
+   "id": "DAMPCTRL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    8.5,
+    3.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟阀/送风口联动控制"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116",
+     "Clause": "联动待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

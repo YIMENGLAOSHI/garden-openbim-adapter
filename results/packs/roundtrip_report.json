@@ -46,5 +46,53 @@
  "gas_boiler_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "cssd": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "wastewater_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ups_battery_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "endoscope_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "water_pump_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "smoke_fan_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "bsl_pcr_lab": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "elevator_machine_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gas_gate_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "hemodialysis_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "compressed_air_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "pv_inverter_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

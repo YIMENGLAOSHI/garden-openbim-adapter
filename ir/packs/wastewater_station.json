@@ -1,0 +1,580 @@
+{
+ "meta": {
+  "project": "PACK-14 污水处理站(生化+深度, 含设备间)",
+  "units": "m",
+  "provenance": "GB 50014-2021 室外排水设计标准 / GB 18918 / GB 50013"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "WWBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      18.0
+     ],
+     [
+      0,
+      18.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "场地/池底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HH1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50014",
+     "Clause": "鼓风机房/加药间墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HH2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HH3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.24,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HH4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    29.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    22.0,
+    0.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "设备间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SCREEN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.0,
+    2.0,
+    -1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械格栅+提升泵(粗/细格栅)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "格栅与提升(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EQUAL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    4.0,
+    2.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "调节池(均质均量)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "停留时间待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRIMARY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    10.5,
+    2.0,
+    -3.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "初沉池/预沉"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "表面负荷待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BIO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 5.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    15.5,
+    2.0,
+    -4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "生化池(A/O / MBR 曝气区)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021 / HJ 2010",
+     "Clause": "污泥负荷/曝气(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SECOND",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 5.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    15.5,
+    9.0,
+    -3.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "二沉池(泥水分离)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "表面负荷待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISINF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.0,
+     "z": 2.5
+    }
+   },
+   "placement": [
+    22.0,
+    9.0,
+    -2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消毒接触池(次氯/紫外/ClO2)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021 / GB 18918",
+     "Clause": "接触时间与余氯(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SLUDGE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.5,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    4.0,
+    9.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污泥浓缩池"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DEWAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    8.0,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污泥脱水机(叠螺/离心)+加药(PAM)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "含固率待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BLOW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    23.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "鼓风机(曝气供氧, 变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021 / HJ",
+     "Clause": "风量风压待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOSE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    26.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加药装置(碳源/PAC/消毒剂)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "投加量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MONITOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    27.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "出水在线监测(COD/NH3-N/pH/流量)"
+    },
+    "Pset_Source": {
+     "Std": "HJ 75 / GB 18918",
+     "Clause": "在线监测(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CONTROL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    23.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "PLC/配电控制柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 2.5
+    }
+   },
+   "placement": [
+    29.2,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "除臭系统(加盖收集+生物/化学)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021 / GB 14554",
+     "Clause": "除臭(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

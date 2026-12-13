@@ -46,5 +46,17 @@
  "gas_boiler_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "cssd": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "wastewater_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ups_battery_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

@@ -1,0 +1,640 @@
+{
+ "meta": {
+  "project": "PACK-13 医院消毒供应中心CSSD(三区两通道)",
+  "units": "m",
+  "provenance": "WS 310.1~3-2016 医院消毒供应中心 / GB 50016 / GB 50736"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "CFLS2",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      22.0,
+      0
+     ],
+     [
+      22.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "地面耐腐防滑; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    10.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 22.0,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    21.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    7.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "去污区与检查包装区分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CZ2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    15.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "无菌物品存放区分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRS2",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      22.0,
+      0
+     ],
+     [
+      22.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WASHER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "全自动清洗消毒机(去污区)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.2-2016",
+     "Clause": "清洗消毒设备(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ULTRA",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    2.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "超声波清洗槽(精密器械)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.2-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PWATER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    0.5,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "纯化水/软水制备(冲洗用水)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "水质要求(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STERI1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.1
+    }
+   },
+   "placement": [
+    9.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "脉动真空压力蒸汽灭菌器",
+     "Cycle": "132-134℃(待核)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.3-2016",
+     "Clause": "灭菌工艺(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STERI2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.1
+    }
+   },
+   "placement": [
+    12.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "低温灭菌器(过氧化氢/EO 精密耐热不耐湿热)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.3-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PACKT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    10.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "检查包装台/配包台"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.2-2016",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RACKS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.7,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    17.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "无菌物品存放架(离地离墙顶距)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.2-2016",
+     "Clause": "存放间距(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.6,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    4.0,
+    10.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化空调/新风(温湿度换气次数)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1 / GB 50736",
+     "Clause": "环境指标(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PASSB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    7.0,
+    4.0,
+    0.9
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "传递窗(洁污分流)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    0.5,
+    10.0,
+    2.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "去污区机械排风(负压/换气)"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1 / GB 50736",
+     "Clause": "负压与排风(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRAIN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    4.0,
+    3.0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "去污区废水收集/预处理"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014 / 院感",
+     "Clause": "废水处理(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MONITOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.1,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.3,
+    6.0,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "温湿度/压差监测面板"
+    },
+    "Pset_Source": {
+     "Std": "WS 310.1-2016",
+     "Clause": "监测(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

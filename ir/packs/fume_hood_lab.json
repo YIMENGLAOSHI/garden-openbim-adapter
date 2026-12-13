@@ -1,0 +1,553 @@
+{
+ "meta": {
+  "project": "PACK-32 理化实验室通风柜+VAV排风",
+  "units": "m",
+  "provenance": "JGJ 91-2019 科研建筑 / GB 50019-2015 工业通风 / JG/T 222 通风柜"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "FLS12",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      9.0
+     ],
+     [
+      0,
+      9.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 91-2019",
+     "Clause": "实验区地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.15,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.15,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    8.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 9.0,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 9.0,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    15.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FRS12",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      9.0
+     ],
+     [
+      0,
+      9.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.6
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HOOD1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.9,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.5,
+    0.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "通风柜1",
+     "Face": "面风速0.3-0.5m/s(待核)"
+    },
+    "Pset_Source": {
+     "Std": "JG/T 222 / JGJ 91-2019",
+     "Clause": "通风柜面风速(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HOOD2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.9,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    4.0,
+    0.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "通风柜2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HOOD3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.9,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    6.5,
+    0.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "通风柜3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BENCH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    10.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "实验边台/中央台"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 91-2019",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "VAV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    1.5,
+    3.2,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "VAV 变风量阀(支路)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019-2015",
+     "Clause": "风量控制待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DUCT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.7,
+     "z": 0.7
+    }
+   },
+   "placement": [
+    0.6,
+    5.0,
+    2.9
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排风主管(至屋顶)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019-2015",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RVF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    14.5,
+    7.5,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "屋顶排风机(耐腐)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019-2015",
+     "Clause": "风量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CANOPY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    10.0,
+    0.6,
+    2.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "万向排气罩(局部)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019-2015",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    14.5,
+    1.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补风系统(避免负压过大)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019-2015",
+     "Clause": "补风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SHOWER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    14.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "紧急冲淋+洗眼器"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 91-2019",
+     "Clause": "应急待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GASLINE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.15,
+     "z": 0.15
+    }
+   },
+   "placement": [
+    12.5,
+    8.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "实验气体管路+阀门"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019 / JGJ 91",
+     "Clause": "气路待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.1,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.4,
+    6.5,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "面风速/有害气体监控报警"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 91-2019",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

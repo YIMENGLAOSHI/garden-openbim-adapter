@@ -1,0 +1,958 @@
+{
+ "hide_skipped": false,
+ "title": "packs engineering-module IDS",
+ "date": "2026-12-13 20:26:25",
+ "filepath": "D:\\Synthesis\\garden-index\\packs\\packs.ids",
+ "filename": "packs.ids",
+ "specifications": [
+  {
+   "name": "Walls carry FireRating",
+   "description": "",
+   "instructions": "",
+   "status": true,
+   "is_skipped": false,
+   "is_ifc_version": true,
+   "total_applicable": 5,
+   "total_applicable_pass": 5,
+   "total_applicable_fail": 0,
+   "applicable_entities": [
+    {
+     "element": "#64=IfcWall('1mSh4Nx$fEU9WIpwryYwCW',$,'GFW1',$,$,#51,#63,$,$)",
+     "element_type": null,
+     "class": "IfcWall",
+     "predefined_type": null,
+     "name": "GFW1",
+     "description": null,
+     "id": 64,
+     "global_id": "1mSh4Nx$fEU9WIpwryYwCW",
+     "tag": null
+    },
+    {
+     "element": "#90=IfcWall('2xMF6Ut2j7Gf1dKOcmKijT',$,'GFW2',$,$,#77,#89,$,$)",
+     "element_type": null,
+     "class": "IfcWall",
+     "predefined_type": null,
+     "name": "GFW2",
+     "description": null,
+     "id": 90,
+     "global_id": "2xMF6Ut2j7Gf1dKOcmKijT",
+     "tag": null
+    },
+    {
+     "element": "#116=IfcWall('2hJ5LdUzn5FO6rvVXJiYod',$,'GFW3',$,$,#103,#115,$,$)",
+     "element_type": null,
+     "class": "IfcWall",
+     "predefined_type": null,
+     "name": "GFW3",
+     "description": null,
+     "id": 116,
+     "global_id": "2hJ5LdUzn5FO6rvVXJiYod",
+     "tag": null
+    },
+    {
+     "element": "#142=IfcWall('2V32LfzMn41R46SyidSF3N',$,'GFW4',$,$,#129,#141,$,$)",
+     "element_type": null,
+     "class": "IfcWall",
+     "predefined_type": null,
+     "name": "GFW4",
+     "description": null,
+     "id": 142,
+     "global_id": "2V32LfzMn41R46SyidSF3N",
+     "tag": null
+    },
+    {
+     "element": "#168=IfcWall('2I3w9wqSz9dOe5P3UozQtw',$,'GFZ1',$,$,#155,#167,$,$)",
+     "element_type": null,
+     "class": "IfcWall",
+     "predefined_type": null,
+     "name": "GFZ1",
+     "description": null,
+     "id": 168,
+     "global_id": "2I3w9wqSz9dOe5P3UozQtw",
+     "tag": null
+    }
+   ],
+   "percent_applicable_pass": 100,
+   "total_checks": 5,
+   "total_checks_pass": 5,
+   "total_checks_fail": 0,
+   "percent_checks_pass": 100,
+   "cardinality": "required",
+   "applicability": [
+    "All IfcWall data"
+   ],
+   "requirements": [
+    {
+     "facet_type": "Property",
+     "metadata": {
+      "propertySet": {
+       "simpleValue": "Pset_WallCommon"
+      },
+      "baseName": {
+       "simpleValue": "FireRating"
+      },
+      "@cardinality": "required"
+     },
+     "label": "Pset_WallCommon.FireRating",
+     "value": "",
+     "description": "FireRating data shall be provided in the dataset Pset_WallCommon",
+     "status": true,
+     "passed_entities": [
+      {
+       "element": "#168=IfcWall('2I3w9wqSz9dOe5P3UozQtw',$,'GFZ1',$,$,#155,#167,$,$)",
+       "element_type": null,
+       "class": "IfcWall",
+       "predefined_type": null,
+       "name": "GFZ1",
+       "description": null,
+       "id": 168,
+       "global_id": "2I3w9wqSz9dOe5P3UozQtw",
+       "tag": null
+      },
+      {
+       "element": "#116=IfcWall('2hJ5LdUzn5FO6rvVXJiYod',$,'GFW3',$,$,#103,#115,$,$)",
+       "element_type": null,
+       "class": "IfcWall",
+       "predefined_type": null,
+       "name": "GFW3",
+       "description": null,
+       "id": 116,
+       "global_id": "2hJ5LdUzn5FO6rvVXJiYod",
+       "tag": null
+      },
+      {
+       "element": "#64=IfcWall('1mSh4Nx$fEU9WIpwryYwCW',$,'GFW1',$,$,#51,#63,$,$)",
+       "element_type": null,
+       "class": "IfcWall",
+       "predefined_type": null,
+       "name": "GFW1",
+       "description": null,
+       "id": 64,
+       "global_id": "1mSh4Nx$fEU9WIpwryYwCW",
+       "tag": null
+      },
+      {
+       "element": "#142=IfcWall('2V32LfzMn41R46SyidSF3N',$,'GFW4',$,$,#129,#141,$,$)",
+       "element_type": null,
+       "class": "IfcWall",
+       "predefined_type": null,
+       "name": "GFW4",
+       "description": null,
+       "id": 142,
+       "global_id": "2V32LfzMn41R46SyidSF3N",
+       "tag": null
+      },
+      {
+       "element": "#90=IfcWall('2xMF6Ut2j7Gf1dKOcmKijT',$,'GFW2',$,$,#77,#89,$,$)",
+       "element_type": null,
+       "class": "IfcWall",
+       "predefined_type": null,
+       "name": "GFW2",
+       "description": null,
+       "id": 90,
+       "global_id": "2xMF6Ut2j7Gf1dKOcmKijT",
+       "tag": null
+      }
+     ],
+     "failed_entities": [],
+     "total_applicable": 5,
+     "total_pass": 5,
+     "total_fail": 0,
+     "percent_pass": 100
+    }
+   ]
+  },
+  {
+   "name": "Equipment declares Evidence",
+   "description": "",
+   "instructions": "",
+   "status": true,
+   "is_skipped": false,
+   "is_ifc_version": true,
+   "total_applicable": 14,
+   "total_applicable_pass": 14,
+   "total_applicable_fail": 0,
+   "applicable_entities": [
+    {
+     "element": "#194=IfcBuildingElementProxy('3zRn9o05X7nh6cY_7bYxP6',$,'FIREDOOR',$,$,#181,#193,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "FIREDOOR",
+     "description": null,
+     "id": 194,
+     "global_id": "3zRn9o05X7nh6cY_7bYxP6",
+     "tag": null
+    },
+    {
+     "element": "#219=IfcBuildingElementProxy('3BEWAjqZzAjgdViTNzFE8c',$,'COL1',$,$,#206,#218,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL1",
+     "description": null,
+     "id": 219,
+     "global_id": "3BEWAjqZzAjgdViTNzFE8c",
+     "tag": null
+    },
+    {
+     "element": "#244=IfcBuildingElementProxy('1FBTZfiar5zQ6ZG6k$qOiJ',$,'COL2',$,$,#231,#243,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL2",
+     "description": null,
+     "id": 244,
+     "global_id": "1FBTZfiar5zQ6ZG6k$qOiJ",
+     "tag": null
+    },
+    {
+     "element": "#269=IfcBuildingElementProxy('3ljmt$qmvA1hDhcqgfmgdu',$,'COL3',$,$,#256,#268,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL3",
+     "description": null,
+     "id": 269,
+     "global_id": "3ljmt$qmvA1hDhcqgfmgdu",
+     "tag": null
+    },
+    {
+     "element": "#294=IfcBuildingElementProxy('3$Lu8Kwxz2SfnX0J$pIlpb',$,'COL4',$,$,#281,#293,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL4",
+     "description": null,
+     "id": 294,
+     "global_id": "3$Lu8Kwxz2SfnX0J$pIlpb",
+     "tag": null
+    },
+    {
+     "element": "#319=IfcBuildingElementProxy('1GqRd0Nr1EgPSpl5Pv6bLe',$,'RAMP',$,$,#306,#318,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "RAMP",
+     "description": null,
+     "id": 319,
+     "global_id": "1GqRd0Nr1EgPSpl5Pv6bLe",
+     "tag": null
+    },
+    {
+     "element": "#345=IfcBuildingElementProxy('1f3QF6seX2D8NiBqxj6xcg',$,'SPRINK',$,$,#332,#344,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SPRINK",
+     "description": null,
+     "id": 345,
+     "global_id": "1f3QF6seX2D8NiBqxj6xcg",
+     "tag": null
+    },
+    {
+     "element": "#370=IfcBuildingElementProxy('3dbbNaUEL7s9QTOOdVVMFS',$,'ALARMVALVE',$,$,#357,#369,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "ALARMVALVE",
+     "description": null,
+     "id": 370,
+     "global_id": "3dbbNaUEL7s9QTOOdVVMFS",
+     "tag": null
+    },
+    {
+     "element": "#395=IfcBuildingElementProxy('0PblHgbd5FLQn62vQb7RBJ',$,'SMOKEF',$,$,#382,#394,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SMOKEF",
+     "description": null,
+     "id": 395,
+     "global_id": "0PblHgbd5FLQn62vQb7RBJ",
+     "tag": null
+    },
+    {
+     "element": "#420=IfcBuildingElementProxy('3kby6D1zX6QuOtJbMqp5z7',$,'MAKEUPAIR',$,$,#407,#419,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "MAKEUPAIR",
+     "description": null,
+     "id": 420,
+     "global_id": "3kby6D1zX6QuOtJbMqp5z7",
+     "tag": null
+    },
+    {
+     "element": "#445=IfcBuildingElementProxy('0s1w7$8JT12hZ_RZoxTaZw',$,'ESCALIER',$,$,#432,#444,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "ESCALIER",
+     "description": null,
+     "id": 445,
+     "global_id": "0s1w7$8JT12hZ_RZoxTaZw",
+     "tag": null
+    },
+    {
+     "element": "#470=IfcBuildingElementProxy('2o_2zHCUzBl8cYFNrnyMQU',$,'HYDRANT',$,$,#457,#469,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "HYDRANT",
+     "description": null,
+     "id": 470,
+     "global_id": "2o_2zHCUzBl8cYFNrnyMQU",
+     "tag": null
+    },
+    {
+     "element": "#495=IfcBuildingElementProxy('1a89T7uULFxxkYaAosj1II',$,'SUMP',$,$,#482,#494,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SUMP",
+     "description": null,
+     "id": 495,
+     "global_id": "1a89T7uULFxxkYaAosj1II",
+     "tag": null
+    },
+    {
+     "element": "#520=IfcBuildingElementProxy('1brKugBFTE$971GDYxZWDg',$,'BOLLARD',$,$,#507,#519,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "BOLLARD",
+     "description": null,
+     "id": 520,
+     "global_id": "1brKugBFTE$971GDYxZWDg",
+     "tag": null
+    }
+   ],
+   "percent_applicable_pass": 100,
+   "total_checks": 14,
+   "total_checks_pass": 14,
+   "total_checks_fail": 0,
+   "percent_checks_pass": 100,
+   "cardinality": "required",
+   "applicability": [
+    "All IfcBuildingElementProxy data"
+   ],
+   "requirements": [
+    {
+     "facet_type": "Property",
+     "metadata": {
+      "propertySet": {
+       "simpleValue": "Pset_Source"
+      },
+      "baseName": {
+       "simpleValue": "Evidence"
+      },
+      "@cardinality": "required"
+     },
+     "label": "Pset_Source.Evidence",
+     "value": "",
+     "description": "Evidence data shall be provided in the dataset Pset_Source",
+     "status": true,
+     "passed_entities": [
+      {
+       "element": "#244=IfcBuildingElementProxy('1FBTZfiar5zQ6ZG6k$qOiJ',$,'COL2',$,$,#231,#243,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL2",
+       "description": null,
+       "id": 244,
+       "global_id": "1FBTZfiar5zQ6ZG6k$qOiJ",
+       "tag": null
+      },
+      {
+       "element": "#420=IfcBuildingElementProxy('3kby6D1zX6QuOtJbMqp5z7',$,'MAKEUPAIR',$,$,#407,#419,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "MAKEUPAIR",
+       "description": null,
+       "id": 420,
+       "global_id": "3kby6D1zX6QuOtJbMqp5z7",
+       "tag": null
+      },
+      {
+       "element": "#294=IfcBuildingElementProxy('3$Lu8Kwxz2SfnX0J$pIlpb',$,'COL4',$,$,#281,#293,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL4",
+       "description": null,
+       "id": 294,
+       "global_id": "3$Lu8Kwxz2SfnX0J$pIlpb",
+       "tag": null
+      },
+      {
+       "element": "#370=IfcBuildingElementProxy('3dbbNaUEL7s9QTOOdVVMFS',$,'ALARMVALVE',$,$,#357,#369,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "ALARMVALVE",
+       "description": null,
+       "id": 370,
+       "global_id": "3dbbNaUEL7s9QTOOdVVMFS",
+       "tag": null
+      },
+      {
+       "element": "#520=IfcBuildingElementProxy('1brKugBFTE$971GDYxZWDg',$,'BOLLARD',$,$,#507,#519,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "BOLLARD",
+       "description": null,
+       "id": 520,
+       "global_id": "1brKugBFTE$971GDYxZWDg",
+       "tag": null
+      },
+      {
+       "element": "#445=IfcBuildingElementProxy('0s1w7$8JT12hZ_RZoxTaZw',$,'ESCALIER',$,$,#432,#444,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "ESCALIER",
+       "description": null,
+       "id": 445,
+       "global_id": "0s1w7$8JT12hZ_RZoxTaZw",
+       "tag": null
+      },
+      {
+       "element": "#269=IfcBuildingElementProxy('3ljmt$qmvA1hDhcqgfmgdu',$,'COL3',$,$,#256,#268,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL3",
+       "description": null,
+       "id": 269,
+       "global_id": "3ljmt$qmvA1hDhcqgfmgdu",
+       "tag": null
+      },
+      {
+       "element": "#395=IfcBuildingElementProxy('0PblHgbd5FLQn62vQb7RBJ',$,'SMOKEF',$,$,#382,#394,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SMOKEF",
+       "description": null,
+       "id": 395,
+       "global_id": "0PblHgbd5FLQn62vQb7RBJ",
+       "tag": null
+      },
+      {
+       "element": "#495=IfcBuildingElementProxy('1a89T7uULFxxkYaAosj1II',$,'SUMP',$,$,#482,#494,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SUMP",
+       "description": null,
+       "id": 495,
+       "global_id": "1a89T7uULFxxkYaAosj1II",
+       "tag": null
+      },
+      {
+       "element": "#219=IfcBuildingElementProxy('3BEWAjqZzAjgdViTNzFE8c',$,'COL1',$,$,#206,#218,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL1",
+       "description": null,
+       "id": 219,
+       "global_id": "3BEWAjqZzAjgdViTNzFE8c",
+       "tag": null
+      },
+      {
+       "element": "#470=IfcBuildingElementProxy('2o_2zHCUzBl8cYFNrnyMQU',$,'HYDRANT',$,$,#457,#469,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "HYDRANT",
+       "description": null,
+       "id": 470,
+       "global_id": "2o_2zHCUzBl8cYFNrnyMQU",
+       "tag": null
+      },
+      {
+       "element": "#194=IfcBuildingElementProxy('3zRn9o05X7nh6cY_7bYxP6',$,'FIREDOOR',$,$,#181,#193,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "FIREDOOR",
+       "description": null,
+       "id": 194,
+       "global_id": "3zRn9o05X7nh6cY_7bYxP6",
+       "tag": null
+      },
+      {
+       "element": "#319=IfcBuildingElementProxy('1GqRd0Nr1EgPSpl5Pv6bLe',$,'RAMP',$,$,#306,#318,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "RAMP",
+       "description": null,
+       "id": 319,
+       "global_id": "1GqRd0Nr1EgPSpl5Pv6bLe",
+       "tag": null
+      },
+      {
+       "element": "#345=IfcBuildingElementProxy('1f3QF6seX2D8NiBqxj6xcg',$,'SPRINK',$,$,#332,#344,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SPRINK",
+       "description": null,
+       "id": 345,
+       "global_id": "1f3QF6seX2D8NiBqxj6xcg",
+       "tag": null
+      }
+     ],
+     "failed_entities": [],
+     "total_applicable": 14,
+     "total_pass": 14,
+     "total_fail": 0,
+     "percent_pass": 100
+    }
+   ]
+  },
+  {
+   "name": "Slabs contained in storey",
+   "description": "",
+   "instructions": "",
+   "status": true,
+   "is_skipped": false,
+   "is_ifc_version": true,
+   "total_applicable": 1,
+   "total_applicable_pass": 1,
+   "total_applicable_fail": 0,
+   "applicable_entities": [
+    {
+     "element": "#39=IfcSlab('3Ju9$$hMT3ZhItq1s4M$tG',$,'GFLS11',$,$,#26,#38,$,$)",
+     "element_type": null,
+     "class": "IfcSlab",
+     "predefined_type": null,
+     "name": "GFLS11",
+     "description": null,
+     "id": 39,
+     "global_id": "3Ju9$$hMT3ZhItq1s4M$tG",
+     "tag": null
+    }
+   ],
+   "percent_applicable_pass": 100,
+   "total_checks": 1,
+   "total_checks_pass": 1,
+   "total_checks_fail": 0,
+   "percent_checks_pass": 100,
+   "cardinality": "required",
+   "applicability": [
+    "All IfcSlab data"
+   ],
+   "requirements": [
+    {
+     "facet_type": "PartOf",
+     "metadata": {
+      "@relation": "IFCRELCONTAINEDINSPATIALSTRUCTURE",
+      "@cardinality": "required",
+      "entity": {
+       "name": {
+        "simpleValue": "IFCBUILDINGSTOREY"
+       }
+      }
+     },
+     "label": "IFCRELCONTAINEDINSPATIALSTRUCTURE",
+     "value": "IFCBUILDINGSTOREY",
+     "description": "An element must have an IFCRELCONTAINEDINSPATIALSTRUCTURE relationship with an IFCBUILDINGSTOREY",
+     "status": true,
+     "passed_entities": [
+      {
+       "element": "#39=IfcSlab('3Ju9$$hMT3ZhItq1s4M$tG',$,'GFLS11',$,$,#26,#38,$,$)",
+       "element_type": null,
+       "class": "IfcSlab",
+       "predefined_type": null,
+       "name": "GFLS11",
+       "description": null,
+       "id": 39,
+       "global_id": "3Ju9$$hMT3ZhItq1s4M$tG",
+       "tag": null
+      }
+     ],
+     "failed_entities": [],
+     "total_applicable": 1,
+     "total_pass": 1,
+     "total_fail": 0,
+     "percent_pass": 100
+    }
+   ]
+  },
+  {
+   "name": "Proxies contained in storey",
+   "description": "",
+   "instructions": "",
+   "status": true,
+   "is_skipped": false,
+   "is_ifc_version": true,
+   "total_applicable": 14,
+   "total_applicable_pass": 14,
+   "total_applicable_fail": 0,
+   "applicable_entities": [
+    {
+     "element": "#194=IfcBuildingElementProxy('3zRn9o05X7nh6cY_7bYxP6',$,'FIREDOOR',$,$,#181,#193,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "FIREDOOR",
+     "description": null,
+     "id": 194,
+     "global_id": "3zRn9o05X7nh6cY_7bYxP6",
+     "tag": null
+    },
+    {
+     "element": "#219=IfcBuildingElementProxy('3BEWAjqZzAjgdViTNzFE8c',$,'COL1',$,$,#206,#218,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL1",
+     "description": null,
+     "id": 219,
+     "global_id": "3BEWAjqZzAjgdViTNzFE8c",
+     "tag": null
+    },
+    {
+     "element": "#244=IfcBuildingElementProxy('1FBTZfiar5zQ6ZG6k$qOiJ',$,'COL2',$,$,#231,#243,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL2",
+     "description": null,
+     "id": 244,
+     "global_id": "1FBTZfiar5zQ6ZG6k$qOiJ",
+     "tag": null
+    },
+    {
+     "element": "#269=IfcBuildingElementProxy('3ljmt$qmvA1hDhcqgfmgdu',$,'COL3',$,$,#256,#268,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL3",
+     "description": null,
+     "id": 269,
+     "global_id": "3ljmt$qmvA1hDhcqgfmgdu",
+     "tag": null
+    },
+    {
+     "element": "#294=IfcBuildingElementProxy('3$Lu8Kwxz2SfnX0J$pIlpb',$,'COL4',$,$,#281,#293,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "COL4",
+     "description": null,
+     "id": 294,
+     "global_id": "3$Lu8Kwxz2SfnX0J$pIlpb",
+     "tag": null
+    },
+    {
+     "element": "#319=IfcBuildingElementProxy('1GqRd0Nr1EgPSpl5Pv6bLe',$,'RAMP',$,$,#306,#318,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "RAMP",
+     "description": null,
+     "id": 319,
+     "global_id": "1GqRd0Nr1EgPSpl5Pv6bLe",
+     "tag": null
+    },
+    {
+     "element": "#345=IfcBuildingElementProxy('1f3QF6seX2D8NiBqxj6xcg',$,'SPRINK',$,$,#332,#344,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SPRINK",
+     "description": null,
+     "id": 345,
+     "global_id": "1f3QF6seX2D8NiBqxj6xcg",
+     "tag": null
+    },
+    {
+     "element": "#370=IfcBuildingElementProxy('3dbbNaUEL7s9QTOOdVVMFS',$,'ALARMVALVE',$,$,#357,#369,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "ALARMVALVE",
+     "description": null,
+     "id": 370,
+     "global_id": "3dbbNaUEL7s9QTOOdVVMFS",
+     "tag": null
+    },
+    {
+     "element": "#395=IfcBuildingElementProxy('0PblHgbd5FLQn62vQb7RBJ',$,'SMOKEF',$,$,#382,#394,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SMOKEF",
+     "description": null,
+     "id": 395,
+     "global_id": "0PblHgbd5FLQn62vQb7RBJ",
+     "tag": null
+    },
+    {
+     "element": "#420=IfcBuildingElementProxy('3kby6D1zX6QuOtJbMqp5z7',$,'MAKEUPAIR',$,$,#407,#419,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "MAKEUPAIR",
+     "description": null,
+     "id": 420,
+     "global_id": "3kby6D1zX6QuOtJbMqp5z7",
+     "tag": null
+    },
+    {
+     "element": "#445=IfcBuildingElementProxy('0s1w7$8JT12hZ_RZoxTaZw',$,'ESCALIER',$,$,#432,#444,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "ESCALIER",
+     "description": null,
+     "id": 445,
+     "global_id": "0s1w7$8JT12hZ_RZoxTaZw",
+     "tag": null
+    },
+    {
+     "element": "#470=IfcBuildingElementProxy('2o_2zHCUzBl8cYFNrnyMQU',$,'HYDRANT',$,$,#457,#469,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "HYDRANT",
+     "description": null,
+     "id": 470,
+     "global_id": "2o_2zHCUzBl8cYFNrnyMQU",
+     "tag": null
+    },
+    {
+     "element": "#495=IfcBuildingElementProxy('1a89T7uULFxxkYaAosj1II',$,'SUMP',$,$,#482,#494,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "SUMP",
+     "description": null,
+     "id": 495,
+     "global_id": "1a89T7uULFxxkYaAosj1II",
+     "tag": null
+    },
+    {
+     "element": "#520=IfcBuildingElementProxy('1brKugBFTE$971GDYxZWDg',$,'BOLLARD',$,$,#507,#519,$,$)",
+     "element_type": null,
+     "class": "IfcBuildingElementProxy",
+     "predefined_type": null,
+     "name": "BOLLARD",
+     "description": null,
+     "id": 520,
+     "global_id": "1brKugBFTE$971GDYxZWDg",
+     "tag": null
+    }
+   ],
+   "percent_applicable_pass": 100,
+   "total_checks": 14,
+   "total_checks_pass": 14,
+   "total_checks_fail": 0,
+   "percent_checks_pass": 100,
+   "cardinality": "required",
+   "applicability": [
+    "All IfcBuildingElementProxy data"
+   ],
+   "requirements": [
+    {
+     "facet_type": "PartOf",
+     "metadata": {
+      "@relation": "IFCRELCONTAINEDINSPATIALSTRUCTURE",
+      "@cardinality": "required",
+      "entity": {
+       "name": {
+        "simpleValue": "IFCBUILDINGSTOREY"
+       }
+      }
+     },
+     "label": "IFCRELCONTAINEDINSPATIALSTRUCTURE",
+     "value": "IFCBUILDINGSTOREY",
+     "description": "An element must have an IFCRELCONTAINEDINSPATIALSTRUCTURE relationship with an IFCBUILDINGSTOREY",
+     "status": true,
+     "passed_entities": [
+      {
+       "element": "#244=IfcBuildingElementProxy('1FBTZfiar5zQ6ZG6k$qOiJ',$,'COL2',$,$,#231,#243,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL2",
+       "description": null,
+       "id": 244,
+       "global_id": "1FBTZfiar5zQ6ZG6k$qOiJ",
+       "tag": null
+      },
+      {
+       "element": "#420=IfcBuildingElementProxy('3kby6D1zX6QuOtJbMqp5z7',$,'MAKEUPAIR',$,$,#407,#419,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "MAKEUPAIR",
+       "description": null,
+       "id": 420,
+       "global_id": "3kby6D1zX6QuOtJbMqp5z7",
+       "tag": null
+      },
+      {
+       "element": "#294=IfcBuildingElementProxy('3$Lu8Kwxz2SfnX0J$pIlpb',$,'COL4',$,$,#281,#293,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL4",
+       "description": null,
+       "id": 294,
+       "global_id": "3$Lu8Kwxz2SfnX0J$pIlpb",
+       "tag": null
+      },
+      {
+       "element": "#370=IfcBuildingElementProxy('3dbbNaUEL7s9QTOOdVVMFS',$,'ALARMVALVE',$,$,#357,#369,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "ALARMVALVE",
+       "description": null,
+       "id": 370,
+       "global_id": "3dbbNaUEL7s9QTOOdVVMFS",
+       "tag": null
+      },
+      {
+       "element": "#520=IfcBuildingElementProxy('1brKugBFTE$971GDYxZWDg',$,'BOLLARD',$,$,#507,#519,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "BOLLARD",
+       "description": null,
+       "id": 520,
+       "global_id": "1brKugBFTE$971GDYxZWDg",
+       "tag": null
+      },
+      {
+       "element": "#445=IfcBuildingElementProxy('0s1w7$8JT12hZ_RZoxTaZw',$,'ESCALIER',$,$,#432,#444,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "ESCALIER",
+       "description": null,
+       "id": 445,
+       "global_id": "0s1w7$8JT12hZ_RZoxTaZw",
+       "tag": null
+      },
+      {
+       "element": "#269=IfcBuildingElementProxy('3ljmt$qmvA1hDhcqgfmgdu',$,'COL3',$,$,#256,#268,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL3",
+       "description": null,
+       "id": 269,
+       "global_id": "3ljmt$qmvA1hDhcqgfmgdu",
+       "tag": null
+      },
+      {
+       "element": "#395=IfcBuildingElementProxy('0PblHgbd5FLQn62vQb7RBJ',$,'SMOKEF',$,$,#382,#394,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SMOKEF",
+       "description": null,
+       "id": 395,
+       "global_id": "0PblHgbd5FLQn62vQb7RBJ",
+       "tag": null
+      },
+      {
+       "element": "#495=IfcBuildingElementProxy('1a89T7uULFxxkYaAosj1II',$,'SUMP',$,$,#482,#494,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SUMP",
+       "description": null,
+       "id": 495,
+       "global_id": "1a89T7uULFxxkYaAosj1II",
+       "tag": null
+      },
+      {
+       "element": "#219=IfcBuildingElementProxy('3BEWAjqZzAjgdViTNzFE8c',$,'COL1',$,$,#206,#218,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "COL1",
+       "description": null,
+       "id": 219,
+       "global_id": "3BEWAjqZzAjgdViTNzFE8c",
+       "tag": null
+      },
+      {
+       "element": "#470=IfcBuildingElementProxy('2o_2zHCUzBl8cYFNrnyMQU',$,'HYDRANT',$,$,#457,#469,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "HYDRANT",
+       "description": null,
+       "id": 470,
+       "global_id": "2o_2zHCUzBl8cYFNrnyMQU",
+       "tag": null
+      },
+      {
+       "element": "#194=IfcBuildingElementProxy('3zRn9o05X7nh6cY_7bYxP6',$,'FIREDOOR',$,$,#181,#193,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "FIREDOOR",
+       "description": null,
+       "id": 194,
+       "global_id": "3zRn9o05X7nh6cY_7bYxP6",
+       "tag": null
+      },
+      {
+       "element": "#319=IfcBuildingElementProxy('1GqRd0Nr1EgPSpl5Pv6bLe',$,'RAMP',$,$,#306,#318,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "RAMP",
+       "description": null,
+       "id": 319,
+       "global_id": "1GqRd0Nr1EgPSpl5Pv6bLe",
+       "tag": null
+      },
+      {
+       "element": "#345=IfcBuildingElementProxy('1f3QF6seX2D8NiBqxj6xcg',$,'SPRINK',$,$,#332,#344,$,$)",
+       "element_type": null,
+       "class": "IfcBuildingElementProxy",
+       "predefined_type": null,
+       "name": "SPRINK",
+       "description": null,
+       "id": 345,
+       "global_id": "1f3QF6seX2D8NiBqxj6xcg",
+       "tag": null
+      }
+     ],
+     "failed_entities": [],
+     "total_applicable": 14,
+     "total_pass": 14,
+     "total_fail": 0,
+     "percent_pass": 100
+    }
+   ]
+  }
+ ],
+ "status": true,
+ "total_specifications": 4,
+ "total_specifications_pass": 4,
+ "total_specifications_fail": 0,
+ "percent_specifications_pass": 100,
+ "total_requirements": 4,
+ "total_requirements_pass": 4,
+ "total_requirements_fail": 0,
+ "percent_requirements_pass": 100,
+ "total_checks": 34,
+ "total_checks_pass": 34,
+ "total_checks_fail": 0,
+ "percent_checks_pass": 100
+}

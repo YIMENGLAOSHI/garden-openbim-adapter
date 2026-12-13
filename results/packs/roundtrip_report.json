@@ -10,5 +10,17 @@
  "distribution_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "dc_micro": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ev_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "clean_or": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

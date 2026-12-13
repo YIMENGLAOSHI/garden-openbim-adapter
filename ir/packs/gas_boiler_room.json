@@ -1,0 +1,586 @@
+{
+ "meta": {
+  "project": "PACK-10 燃气锅炉房(热水/蒸汽 2用1备)",
+  "units": "m",
+  "provenance": "GB 50041-2020 锅炉房设计标准 / GB 50016-2014(2018) / GB 50028 / GB 50116"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "BFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020",
+     "Clause": "房基; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020 / GB 50016",
+     "Clause": "与相邻部位2h分隔+泄爆(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    15.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GW",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 6.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    12.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "调压计量间独立分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    5.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BLR1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.5,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "燃气锅炉(常用1)",
+     "Cap": "按负荷选型(典型4t/h)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020",
+     "Clause": "锅炉房容量选择(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BLR2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.5,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    1.5,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "燃气锅炉(常用2)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BLR3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.5,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    7.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "备用锅炉"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020",
+     "Clause": "备用设置(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 1.0,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    13.5,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分汽缸/集水器"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FEED",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    12.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "软化水/给水泵组"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020 / GB 50235",
+     "Clause": "给水水质(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CKT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.3
+    }
+   },
+   "placement": [
+    12.5,
+    9.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "循环水泵"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GAS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 3.0,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    13.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "燃气调压计量装置(调压间内)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028-2006",
+     "Clause": "调压计量间(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.9,
+     "y": 0.6,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    14.5,
+    8.5,
+    3.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "事故排风(换气次数待核)",
+     "Cap": "防爆型"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020 / GB 50019",
+     "Clause": "事故通风(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 0.15,
+     "z": 0.2
+    }
+   },
+   "placement": [
+    0.6,
+    0.6,
+    2.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "可燃气体探测+联锁切断"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116 / GB 50028",
+     "Clause": "报警联锁(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHIM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    15.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "钢烟囱/烟道(排出屋面上4m)",
+     "Cap": "高度按环保(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50041-2020 / GB 13271",
+     "Clause": "烟囱(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BCRANE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.3,
+     "z": 0.45
+    }
+   },
+   "placement": [
+    1.0,
+    9.2,
+    4.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "检修吊杆",
+     "Cap": "最大设备1.2倍(待核)"
+    },
+    "Pset_Source": {
+     "Std": "工程惯例",
+     "Clause": "吊点(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

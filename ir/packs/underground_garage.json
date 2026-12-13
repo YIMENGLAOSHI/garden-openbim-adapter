@@ -1,0 +1,596 @@
+{
+ "meta": {
+  "project": "PACK-31 地下汽车库(单双层, 防火分区+喷淋+排烟)",
+  "units": "m",
+  "provenance": "GB 50067-2014 汽车库防火 / JGJ 100-2015 汽库建筑设计 / GB 50084"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "GFLS11",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      40.0,
+      24.0
+     ],
+     [
+      0,
+      24.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 100-2015",
+     "Clause": "车库楼板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "GFW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.3,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "外围墙/防火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.3,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    23.7,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 24.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 24.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    39.7,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 23.4,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    20.0,
+    0.3,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "防火分区隔墙(分区面积待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIREDOOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 2.4,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    20.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "甲级防火门(分区洞口)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "耐火等级待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COL1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 3.85
+    }
+   },
+   "placement": [
+    10.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "结构柱(网格按停车布置)"
+    },
+    "Pset_Source": {
+     "Std": "结构",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 3.85
+    }
+   },
+   "placement": [
+    30.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "结构柱2"
+    },
+    "Pset_Source": {
+     "Std": "结构",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COL3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 3.85
+    }
+   },
+   "placement": [
+    10.0,
+    16.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "结构柱3"
+    },
+    "Pset_Source": {
+     "Std": "结构",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COL4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 3.85
+    }
+   },
+   "placement": [
+    30.0,
+    16.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "结构柱4"
+    },
+    "Pset_Source": {
+     "Std": "结构",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RAMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 7.0,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    36.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "汽车坡道(直线, 坡度按规范)",
+     "Slope": "纵坡(待核)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 100-2015",
+     "Clause": "坡道坡度/宽度(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SPRINK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.4,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    4.0,
+    3.0,
+    3.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "自动喷淋主干管"
+    },
+    "Pset_Source": {
+     "Std": "GB 50084-2017",
+     "Clause": "喷淋强度(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ALARMVALVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    2.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "湿式报警阀组"
+    },
+    "Pset_Source": {
+     "Std": "GB 50084-2017",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SMOKEF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.4,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    36.0,
+    20.0,
+    3.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟风机(CO联动)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "排烟量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUPAIR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    30.0,
+    20.0,
+    3.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补风/送风系统"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "补风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ESCALIER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.5,
+     "z": 3.85
+    }
+   },
+   "placement": [
+    2.0,
+    18.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "疏散楼梯/前室"
+    },
+    "Pset_Source": {
+     "Std": "GB 50067-2014",
+     "Clause": "疏散距离待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HYDRANT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    8.0,
+    1.0,
+    1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "室内消火栓箱"
+    },
+    "Pset_Source": {
+     "Std": "GB 50974",
+     "Clause": "布置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SUMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    38.0,
+    22.0,
+    -0.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "集水井+潜污泵(排水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BOLLARD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 0.2,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    3.0,
+    0.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防撞柱/限速/标识"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 100-2015",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  }
+ ]
+}

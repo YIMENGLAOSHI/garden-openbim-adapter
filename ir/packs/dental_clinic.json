@@ -1,0 +1,555 @@
+{
+ "meta": {
+  "project": "PACK-34 口腔门诊诊室(牙椅+综合治疗机+院感)",
+  "units": "m",
+  "provenance": "GB 51039-2015 综合医院建筑 / WS/T 582-2018 口腔诊疗器械消毒 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "DFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039-2015",
+     "Clause": "诊室地面防滑耐污; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "DW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "诊室分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    7.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    7.0,
+    7.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    11.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DWZ",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 5.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    8.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039",
+     "Clause": "污洗/消毒间分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CHAIR1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.4,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "牙科综合治疗机(牙椅)",
+     "Clear": "单位牙椅使用面积(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039-2015",
+     "Clause": "牙椅间距(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHAIR2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.4,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    4.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "牙科综合治疗机2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LIGHT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    1.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "牙科无影/ LED手术灯"
+    },
+    "Pset_Source": {
+     "Std": "厂商典型",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SUCK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    4.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "负压吸引(强/弱吸)+三用枪"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039",
+     "Clause": "吸引机组待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GAS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 0.1,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    0.6,
+    5.5,
+    1.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医用气体终端(氧气/压缩空气/负压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50751 / GB 51039",
+     "Clause": "气源待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "XRAY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.5,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    10.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "口腔影像(牙片/ CBCT)+防护"
+    },
+    "Pset_Source": {
+     "Std": "GBZ 130",
+     "Clause": "放射防护屏蔽待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STERIL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 0.9,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    9.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "口腔器械清洗/灭菌(WS/T582)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 582-2018",
+     "Clause": "消毒灭菌流程(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.6,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    8.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "非手动洗手池/污洗池"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 582",
+     "Clause": "洗手待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MWASTE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.5,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    8.5,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医疗废物分类收集(损伤性/感染性)"
+    },
+    "Pset_Source": {
+     "Std": "医疗废物条例",
+     "Clause": "医废待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    10.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "空调通风(诊室温湿度/换气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

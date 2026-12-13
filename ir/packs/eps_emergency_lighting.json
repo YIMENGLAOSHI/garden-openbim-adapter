@@ -1,0 +1,442 @@
+{
+ "meta": {
+  "project": "PACK-28 消防应急照明与疏散+EPS应急电源间",
+  "units": "m",
+  "provenance": "GB 51309-2018 消防应急照明和疏散指示系统 / GB 50016 / GB 50116"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "EFLS5",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      8.0,
+      0
+     ],
+     [
+      8.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "EPS间地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EPW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "配电/EPS间耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    5.0,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    7.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      8.0,
+      0
+     ],
+     [
+      8.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EPS1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "EPS应急电源(照明/动力型)",
+     "Dur": "持续供电时间按建筑(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "应急电源配置(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EPSBAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 0.9,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    3.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "EPS蓄电池组(承重/通风)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "电池容量(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ALBOX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    5.8,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "应急照明配电箱/集中电源回路"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LIGHTING",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 0.6,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    1.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "疏散指示/应急照明灯具(集中电源A型, 回路)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "布灯与照度(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BYPASS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.5,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    5.8,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "充电/维护旁路开关"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309-2018",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT7",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    7.0,
+    5.0,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械通风(电池换气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.4,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.0,
+    3.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "应急照明控制器/联动"
+    },
+    "Pset_Source": {
+     "Std": "GB 51309 / GB 50116",
+     "Clause": "联动待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "meta": {
+  "project": "PACK-30 医用织物洗涤中心(洁污分流)",
+  "units": "m",
+  "provenance": "WS/T 508-2016 医疗机构医用织物洗涤消毒 / GB 50016 / GB 50014"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "LFLS10",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.12
+   },
+   "placement": [
+    0,
+    0,
+    -0.12
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "防渗耐水地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "LW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 14.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    10.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    23.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 10.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    12.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "污染区与清洁区分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LRS10",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RECEIVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 1.5,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污染织物接收/分拣(污染区)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "分拣与标识(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASHER1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    6.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "工业洗脱机(普通织物)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ISOWASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    6.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "隔离式洗脱机(感染性织物, 双面门)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "感染性织物单独洗涤(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.9
+    }
+   },
+   "placement": [
+    14.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "烘干机"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "IRON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.6,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    16.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "烫平机+折叠机(床单/衣物)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISINF2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    14.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消毒(热力/化学)设施"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "消毒温度时间(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STORE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    20.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "清洁/发放存放区"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508-2016",
+     "Clause": "清洁存放待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STEAM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    20.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "蒸汽/软化水接口(洗涤加热)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508 / GB 50015",
+     "Clause": "公用介质待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASTW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.5,
+    8.0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "洗涤废水收集/预处理"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014 / 院感",
+     "Clause": "废水处置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT8",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    0.4,
+    5.0,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污染区机械排风(负压/除湿)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 508 / GB 50736",
+     "Clause": "负压通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

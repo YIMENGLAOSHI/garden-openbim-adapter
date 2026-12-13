@@ -34,5 +34,17 @@
  "diesel_gen_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "chiller_plant_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "pivas": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "gas_boiler_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

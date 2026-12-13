@@ -54,3 +54,16 @@ pset 中文值写出后回读变空。修复：写前 \X2\ UTF-16BE 转义 + 落
 IDS 判据（墙 FireRating / 设备 Evidence / 挂层强制），4/4 reqs applicable 全 pass。
 
 可视化说明文档（第三批）：docs/packs_doc/PACK-07~09；渲染图 docs/img/heat_exchange|med_gas_station|diesel_gen_room_{iso,plan,elev}.png。
+
+## 第四批（v1.3 追加）
+| 包 | 内容 | 依据标准 | 元素数 | 往返 | IDS |
+|---|---|---|---|---|---|
+| PACK-10 `gas_boiler_room` | 燃气锅炉房（锅炉2用1备/调压计量间/分汽缸/给水软化/循环泵/烟囱/事故排风+可燃气体联锁/检修吊杆） | GB 50041-2020, GB 50016, GB 50028, GB 50116 | 19 | 通过 | 通过 |
+| PACK-11 `chiller_plant_room` | 制冷机房/冷冻站（电制冷机组2用1备/冷冻泵/冷却泵/分集水器/定压补水/软化水/群控柜/制冷剂泄漏探测+事故排风/吊杆） | GB 50736-2012, GB/T 9237, GB 50016 | 22 | 通过 | 通过 |
+| PACK-12 `pivas` | 静脉用药调配中心（万级背景局部百级/水平层流洁净台/危害药负压间+生物安全柜/净化空调/气闸缓冲/传递窗/压差面板/高压灭菌） | 国卫办医函〔2010〕781号, GB 50073-2013, GB 50457-2019 | 21 | 通过 | 通过 |
+
+批次4选题理由：锅炉房/冷冻站为**动力与暖通工艺单体、防爆防火或管线综合最复杂、验收高频返工、
+公开可审计模型空白**；PIVAS 静配中心为医院里工艺-净化-感控三方耦合、审查最严的洁净单体，
+贴合编制人医学背景。全部沿用同一验证链与 `packs.ids` 判据，4/4 reqs applicable 全 pass。
+
+可视化说明文档（第四批）：docs/packs_doc/PACK-10~12；渲染图 docs/img/gas_boiler_room|chiller_plant_room|pivas_{iso,plan,elev}.png。

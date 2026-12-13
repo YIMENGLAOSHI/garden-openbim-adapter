@@ -509,6 +509,40 @@
   "verdict": "通过",
   "ids_overall": true
  },
+ "electronics_cleanroom": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 4,
+    "pass": 4,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 3,
+    "pass": 3,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
  "elevator_machine_room": {
   "reqs": [
    {
@@ -1257,6 +1291,40 @@
   "verdict": "通过",
   "ids_overall": true
  },
+ "radiotherapy_center": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
  "smoke_fan_room": {
   "reqs": [
    {
@@ -1387,6 +1455,40 @@
     "status": true,
     "applicable": 11,
     "pass": 11,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "utility_tunnel": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 6,
+    "pass": 6,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 9,
+    "pass": 9,
     "fail": 0
    }
   ],

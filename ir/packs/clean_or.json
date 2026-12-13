@@ -1,0 +1,418 @@
+{
+ "meta": {
+  "project": "PACK-06 洁净手术室(I级整体式,含辅房)",
+  "units": "m",
+  "provenance": "GB 50333-2013 医院洁净手术部建筑技术规范"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "OFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 5.1?",
+     "Clause": "手术部平面(条文待核); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "OW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 6.2?",
+     "Clause": "围护结构气密/耐火(待核); 留气密门洞",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.7,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    9.3,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    7.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.7,
+     "y": 0.15,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    9.3,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "辅房隔墙(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    3.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 6.2?",
+     "Clause": "吊顶(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LAYR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.6,
+     "y": 2.6,
+     "z": 0.35
+    }
+   },
+   "placement": [
+    2.2,
+    1.7,
+    2.85
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "H14层流送风天花",
+     "Face": "3.0x2.6m满布(典型)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 7.2/表2.0.1",
+     "Clause": "I级手术室0.25-0.3m/s送风(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ORTB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    3.2,
+    3.0,
+    0.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "麻醉塔+腔镜吊塔",
+     "Load": "悬吊荷载待核"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 8?",
+     "Clause": "设备带/吊塔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OGT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.6,
+     "y": 3.4,
+     "z": 2.5
+    }
+   },
+   "placement": [
+    8.6,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Space": {
+     "Item": "辅助间(刷手/器械)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 5.1",
+     "Clause": "手术部用房配置(面积按级)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    8.6,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化空调机组(直膨/二次回风)",
+     "Filter": "三级过滤(H14末端)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 7.3?",
+     "Clause": "净化空调系统(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRES",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    5.0,
+    0.2,
+    2.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压差/温湿度显示面板",
+     "DeltaP": "I级>8Pa(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333-2013 表2.0.1?",
+     "Clause": "静压差(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

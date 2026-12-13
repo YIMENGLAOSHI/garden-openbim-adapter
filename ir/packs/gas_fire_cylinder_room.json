@@ -1,0 +1,498 @@
+{
+ "meta": {
+  "project": "PACK-27 气体灭火钢瓶间(七氟丙烷/IG541 组合分配)",
+  "units": "m",
+  "provenance": "GB 50370-2005 气体灭火系统设计规范 / GB 50116 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "GFFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      5.0
+     ],
+     [
+      0,
+      5.0
+     ]
+    ],
+    "height": 0.12
+   },
+   "placement": [
+    0,
+    0,
+    -0.12
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "储瓶间地面(重载); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "GFW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50370",
+     "Clause": "储瓶间耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    4.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 0.24,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    5.0,
+    4.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 5.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 5.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    6.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GFRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      5.0
+     ],
+     [
+      0,
+      5.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CYL1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    0.6,
+    0.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "灭火剂储瓶组(七氟丙烷/IG541)",
+     "P": "储存压力按药剂(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "药剂用量/瓶组(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CYL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    3.3,
+    0.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "灭火剂储瓶组2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRIVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    0.6,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "驱动气瓶(N2)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MANI",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.4,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    1.6,
+    3.0,
+    1.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "集流管+单向阀"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SELVALVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    5.2,
+    3.2,
+    1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "选择阀(组合分配防护区)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "分区待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRESSAL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    6.3,
+    1.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "低/高压力报警开关"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005 / GB 50116",
+     "Clause": "压力监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RELIEF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.3,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    6.5,
+    3.5,
+    2.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防护区泄压口(设置于外墙)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005",
+     "Clause": "泄压口面积待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.5,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    3.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气体灭火控制器/联动盘"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116-2013",
+     "Clause": "联动待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT6",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.5,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    6.3,
+    4.3,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储瓶间通风(温度/换气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370-2005 / GB 50736",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

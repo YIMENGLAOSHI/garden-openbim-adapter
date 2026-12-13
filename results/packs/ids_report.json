@@ -100,5 +100,107 @@
   ],
   "verdict": "通过",
   "ids_overall": true
+ },
+ "dc_micro": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 4,
+    "pass": 4,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "ev_station": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 4,
+    "pass": 4,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 3,
+    "pass": 3,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "clean_or": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 6,
+    "pass": 6,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
  }
 }

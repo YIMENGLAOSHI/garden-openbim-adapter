@@ -1,0 +1,616 @@
+{
+ "meta": {
+  "project": "PACK-05 公共充电站(4枪直流+顶棚)",
+  "units": "m",
+  "provenance": "GB 50966-2014 电动汽车充电站设计规范 / GB/T 18487.1"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "EFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 5.2?",
+     "Clause": "站区布置(条文待核); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    2.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "60kW直流桩(双枪)",
+     "U": "DC 200-750V"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 18487.1-2015",
+     "Clause": "直流充电机通用要求; 功率=典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    7.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "60kW直流桩"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "C3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    12.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "120kW直流桩(双枪)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "C4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    17.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "120kW直流桩"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 2.6,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    3.4,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Space": {
+     "Item": "充电车位1",
+     "Clear": "车位≥5.3m×2.4m(布置待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 5.3?",
+     "Clause": "车位尺寸(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 2.6,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    8.4,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Space": {
+     "Item": "充电车位2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 2.6,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    13.4,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Space": {
+     "Item": "充电车位3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "P4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 2.6,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    18.4,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Space": {
+     "Item": "充电车位4"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CANT",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      9.0
+     ],
+     [
+      0,
+      9.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 6.4?",
+     "Clause": "棚下净高≥4.5m(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EC1",
+   "ifc_class": "IfcColumn",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.35,
+     "y": 0.35,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    1.0,
+    8.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "结构布置",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EC2",
+   "ifc_class": "IfcColumn",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.35,
+     "y": 0.35,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    11.5,
+    8.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "结构布置",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EC3",
+   "ifc_class": "IfcColumn",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.35,
+     "y": 0.35,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.6,
+    8.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "结构布置",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 0.2,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    0.6,
+    0.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_Site": {
+     "Item": "防撞柱(桩前)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 6.3?",
+     "Clause": "防护设施(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FBX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    21.5,
+    0.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "箱变/配电柜",
+     "Fire": "与充电设备距离待核"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 8.2?",
+     "Clause": "供配电布置(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.12,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    21.0,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 4.3?",
+     "Clause": "值班/监控室(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.12,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    21.0,
+    11.88,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.12,
+     "y": 3.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    21.0,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.12,
+     "y": 3.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    23.88,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      3.0,
+      0
+     ],
+     [
+      3.0,
+      3.0
+     ],
+     [
+      0,
+      3.0
+     ]
+    ],
+    "height": 0.12
+   },
+   "placement": [
+    21.0,
+    9.0,
+    3.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50966-2014 4.3?",
+     "Clause": "值班棚顶板",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

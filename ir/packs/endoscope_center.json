@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "project": "PACK-16 内镜清洗消毒中心(软式内镜五步流程)",
+  "units": "m",
+  "provenance": "WS 507-2016 软式内镜清洗消毒技术规范 / GB 50333 / GB 50736"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "EFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "地面耐腐防滑排水; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    9.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 10.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 10.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    17.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 7.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    12.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "清洗消毒间与储镜间分隔(条号待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ERS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "AUTO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "全自动内镜清洗消毒机(小型)",
+     "Agent": "邻苯二甲醛/过氧乙酸(待核)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "清洗消毒流程(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SINKS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 0.7,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    1.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "手工清洗槽(预处理/测漏/粗洗/精洗/漂洗)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISINF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 0.9,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    6.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消毒槽(浸泡时间按消毒剂)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "接触时间待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    6.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "干燥台/高压气枪+酒精冲洗"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 0.7,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    13.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储镜柜(垂直存放,时间/温湿度)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "存放与效期(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WATER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    9.5,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "纯水/消毒原液供给"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "水质待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRACE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.7,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    9.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "追溯系统工作站(患者-镜-流程)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TRANS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.7,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    9.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "内镜转运车(密闭)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    0.4,
+    8.5,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械排风(戊二醛/EA挥发,换气次数)",
+     "ACH": "按规范(待核)"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016 / GB 50736",
+     "Clause": "通风(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.1,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.3,
+    5.0,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "温湿度/浓度监测面板"
+    },
+    "Pset_Source": {
+     "Std": "WS 507-2016",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

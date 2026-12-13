@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "project": "PACK-17 生活给水加压泵房/二次供水(变频)",
+  "units": "m",
+  "provenance": "GB 50013-2018 室外给水设计标准 / GB 50015-2019 / GB 17051"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "WPLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018",
+     "Clause": "泵房底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WP1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "与相邻部位分隔(待核); 门洞设备搬运",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WP1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WP2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WP3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WP4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WPRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TANK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.5,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "不锈钢生活水箱(调蓄)",
+     "Cap": "按高峰时用水量(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50013-2018 / GB 17051",
+     "Clause": "水箱容积/卫生(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMP1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.3
+    }
+   },
+   "placement": [
+    5.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "变频加压泵(并联多用一备)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015-2019",
+     "Clause": "泵组扬程流量(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.3
+    }
+   },
+   "placement": [
+    5.5,
+    2.4,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "变频加压泵2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STAB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    7.2,
+    1.7,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "稳流/负压消除罐"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015-2019",
+     "Clause": "叠压供水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.5,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    9.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "紫外线消毒器(出水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 17051 / CJ/T 104",
+     "Clause": "消毒剂量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SELF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    2.0,
+    5.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "水箱自洁消毒器(臭氧/次氯)"
+    },
+    "Pset_Source": {
+     "Std": "GB 17051",
+     "Clause": "自洁消毒待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    10.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "变频控制柜/PLC"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "METER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    10.5,
+    5.0,
+    1.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "在线水质(浊度/余氯)+压力流量"
+    },
+    "Pset_Source": {
+     "Std": "GB 17051 / GB 5749",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    10.5,
+    6.8,
+    3.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械通风/除湿"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015/GB50736",
+     "Clause": "换气待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PIT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    3.0,
+    6.5,
+    -0.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "集水坑+潜污泵(泵房排水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

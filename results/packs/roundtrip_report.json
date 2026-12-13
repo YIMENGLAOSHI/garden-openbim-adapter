@@ -58,5 +58,17 @@
  "ups_battery_room": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "endoscope_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "water_pump_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "smoke_fan_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

@@ -1,0 +1,553 @@
+{
+ "meta": {
+  "project": "PACK-33 游泳池循环水处理机房",
+  "units": "m",
+  "provenance": "CJJ 122-2017 游泳池给水排水工程技术规程 / GB 37488-2019"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "PFLS13",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "机房底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "机房分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    7.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRS13",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HAIR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.0,
+    1.5,
+    -0.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "毛发聚集器(预过滤)"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EQBUF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 2.5,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    3.0,
+    1.5,
+    -0.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "平衡水箱(容积按循环量)"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "平衡容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CIRC1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.3
+    }
+   },
+   "placement": [
+    6.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "循环水泵(多用一备)"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "循环流量/换水时间(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CIRC2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.3
+    }
+   },
+   "placement": [
+    6.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "循环水泵2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FILTER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    8.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压力式石英砂/硅藻土过滤器"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "滤速待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HEAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    8.5,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "池水加热(热泵/板换/燃气)"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "加热量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DOSE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    2.5,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加药消毒(次氯/ClO2)+pH调节"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017 / GB 37488",
+     "Clause": "余氯/pH限值(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.5,
+     "z": 0.7
+    }
+   },
+   "placement": [
+    4.5,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "紫外/臭氧辅助消毒"
+    },
+    "Pset_Source": {
+     "Std": "GB 37488-2019",
+     "Clause": "辅助消毒待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MKSUP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    10.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补水(软化)+液位"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "补水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BWASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    10.5,
+    1.5,
+    -0.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "滤池反冲洗排水收集"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 122-2017",
+     "Clause": "反洗水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL5",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    0.8,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "在线水质(pH/余氯/浊度/ORP)+控制"
+    },
+    "Pset_Source": {
+     "Std": "GB 37488-2019",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

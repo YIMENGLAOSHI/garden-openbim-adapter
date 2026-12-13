@@ -36,3 +36,6 @@
 
 ## 应用包
 - [docs/PACKS.md](docs/PACKS.md)：储能预制舱/消防泵房/变电所三套可审计模块（往返+IDS 双绿，参数全带证据分级）
+<img id="packs-iso-banner" src="docs/img/ess_20ft_iso.png" width="480"> <img src="docs/img/fire_pump_room_iso.png" width="300"> <img src="docs/img/distribution_room_iso.png" width="300">
+
+三套工程模块包的**可视化说明文档**（中文，含三视图/构件溯源表/验证报告）：[PACK-01](docs/packs_doc/PACK-01_ESS_Prefab_Cabin.docx) · [PACK-02](docs/packs_doc/PACK-02_Fire_Pump_Room.docx) · [PACK-03](docs/packs_doc/PACK-03_Substation_10_04kV.docx)

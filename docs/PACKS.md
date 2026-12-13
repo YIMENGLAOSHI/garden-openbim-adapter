@@ -41,3 +41,16 @@ pset 中文值写出后回读变空。修复：写前 \X2\ UTF-16BE 转义 + 落
 处置为**补真实存在的值班棚**（非改判据），复跑 4/4 全 applicable 通过。
 
 可视化说明文档（第二批）：docs/packs_doc/PACK-04~06；渲染图 docs/img/*_iso/plan/elev.png。
+
+## 第三批（v1.2 追加）
+| 包 | 内容 | 依据标准 | 元素数 | 往返 | IDS |
+|---|---|---|---|---|---|
+| PACK-07 `heat_exchange` | 间接连接换热站（板换2用1备/循环泵2用1备/定压补水/软水箱/除污器/PLC柜/检修吊杆） | GB 55010-2021, CJJ 34 | 17 | 通过 | 通过 |
+| PACK-08 `med_gas_station` | 医用气体站（PSA制氧1用1备/缓冲罐/钢瓶汇流排/真空泵/无油空压机/区域阀门箱+报警/氧气间排风） | GB 50751-2012, GB 50016, TSG 21 | 15 | 通过 | 通过 |
+| PACK-09 `diesel_gen_room` | 柴油发电机房（2×800kW常用+备/日用油箱+围堰/储油间/散热器/进风百叶/桥架/吊杆/CO探测） | GB 50052-2009, GB 50016-2014(2018), GB 50116 | 17 | 通过 | 通过 |
+
+批次3选题理由：换热站/医用气体站/柴发机房均为**机电工艺单体、单价高、专业打架多、
+公开可审计参考模型接近空白**；其中医用气体站贴合编制人医学背景。全部沿用同一验证链与
+IDS 判据（墙 FireRating / 设备 Evidence / 挂层强制），4/4 reqs applicable 全 pass。
+
+可视化说明文档（第三批）：docs/packs_doc/PACK-07~09；渲染图 docs/img/heat_exchange|med_gas_station|diesel_gen_room_{iso,plan,elev}.png。

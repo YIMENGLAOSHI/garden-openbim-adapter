@@ -36,8 +36,11 @@
 - S2 IDS 合规（IfcTester）✅ 判定=通过（2/2 规格 0 fail；并抓出 S1 挂层关系反向的隐藏 bug）
 - S3 IR→Revit C# 生成器 ✅ 自测通过；**Revit 端执行待教育版安装**（判据已预注册，另立批次）
 
-## 应用包
-- [docs/PACKS.md](docs/PACKS.md)：储能预制舱/消防泵房/变电所三套可审计模块（往返+IDS 双绿，参数全带证据分级）
+## 应用包（9 套市场稀缺工程模块包）
+- [docs/PACKS.md](docs/PACKS.md)：储能预制舱/消防泵房/变电所/数据中心微模块/充电站/洁净手术室/换热站/医用气体站/柴发机房，9 套可审计 IFC（往返+IDS 双绿，参数全带证据分级）
 <img id="packs-iso-banner" src="docs/img/ess_20ft_iso.png" width="480"> <img src="docs/img/fire_pump_room_iso.png" width="300"> <img src="docs/img/distribution_room_iso.png" width="300">
 
-三套工程模块包的**可视化说明文档**（中文，含三视图/构件溯源表/验证报告）：[PACK-01](docs/packs_doc/PACK-01_ESS_Prefab_Cabin.docx) · [PACK-02](docs/packs_doc/PACK-02_Fire_Pump_Room.docx) · [PACK-03](docs/packs_doc/PACK-03_Substation_10_04kV.docx)
+9 套工程模块包的**可视化说明文档**（中文，含三视图/构件溯源表/验证报告）：
+[PACK-01](docs/packs_doc/PACK-01_ESS_Prefab_Cabin.docx) · [PACK-02](docs/packs_doc/PACK-02_Fire_Pump_Room.docx) · [PACK-03](docs/packs_doc/PACK-03_Substation_10_04kV.docx) · [PACK-04](docs/packs_doc/PACK-04_DataCenter_MicroModule.docx) · [PACK-05](docs/packs_doc/PACK-05_EV_Charging_Station.docx) · [PACK-06](docs/packs_doc/PACK-06_Clean_Operating_Room.docx) · [PACK-07](docs/packs_doc/PACK-07_Heat_Exchange_Station.docx) · [PACK-08](docs/packs_doc/PACK-08_Medical_Gas_Station.docx) · [PACK-09](docs/packs_doc/PACK-09_Diesel_Generator_Room.docx)
+
+交互式 3D 网页 viewer（9 套全量，含证据徽标）：https://4rlxd9zm.qwenwork.host/ ｜ Zenodo：https://doi.org/10.5281/zenodo.25142555

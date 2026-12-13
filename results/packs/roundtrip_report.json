@@ -22,5 +22,17 @@
  "clean_or": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "heat_exchange": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "med_gas_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "diesel_gen_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

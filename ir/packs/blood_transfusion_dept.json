@@ -1,0 +1,526 @@
+{
+ "meta": {
+  "project": "PACK-37 输血科/储血库",
+  "units": "m",
+  "provenance": "《临床输血技术规范》/ GB 18469-2012 全血成分血质量要求 / GB 19489借用"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "BDFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "临床输血技术规范",
+     "Clause": "地面防滑耐污; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BDW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.15,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BDW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.15,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    7.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BDW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.15,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    7.0,
+    7.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BDW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BDW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 8.0,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    11.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BDRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.4
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RBCFRIDGE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储血冰箱(全血/红细胞 2-6℃)",
+     "Temp": "温度与报警(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18469-2012",
+     "Clause": "储血温度(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PLAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.9,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    3.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "血小板恒温振荡保存箱(20-24℃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18469-2012",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FFP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "低温冰箱(血浆-20/-30℃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18469-2012",
+     "Clause": "储存温度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CENT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.9,
+     "y": 0.7,
+     "z": 1.1
+    }
+   },
+   "placement": [
+    5.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "血型/配血离心机"
+    },
+    "Pset_Source": {
+     "Std": "临床输血技术规范",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CROSS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    7.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "交叉配血/血型检测仪(生物安全)"
+    },
+    "Pset_Source": {
+     "Std": "GB 19489 借用",
+     "Clause": "检测/防护待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ISSUE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.7,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    9.8,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "发血窗口/核对(应急发血)"
+    },
+    "Pset_Source": {
+     "Std": "临床输血技术规范",
+     "Clause": "发血核对待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COLDMON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    9.8,
+    4.5,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷链温度监控/记录/报警(双路)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18469 / 临床输血技术规范",
+     "Clause": "温度连续监控(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASHD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.6,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    0.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "洗手/污洗池(非手动)"
+    },
+    "Pset_Source": {
+     "Std": "临床输血技术规范",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "MWD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.5,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    0.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医疗废物/锐器分类收集"
+    },
+    "Pset_Source": {
+     "Std": "医疗废物条例",
+     "Clause": "医废待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    10.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "空调通风(室温恒定 2-8℃区独立)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

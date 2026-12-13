@@ -142,5 +142,17 @@
  "commercial_kitchen": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "blood_transfusion_dept": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fire_water_tank_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "archive_dense_shelving": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

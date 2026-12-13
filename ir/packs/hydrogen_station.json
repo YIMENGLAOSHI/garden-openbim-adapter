@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "project": "PACK-41 加氢站(含控制间)",
+  "units": "m",
+  "provenance": "GB 50516-2010 加氢站技术 / GB 50156-2021 加油加气加氢站 / GB 50058"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "HYBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516-2010",
+     "Clause": "站区地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HYW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    14.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "控制/仪表间耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HYW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.76,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    14.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HYW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.76,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    14.24,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HYW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    20.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HYROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      5.76,
+      0
+     ],
+     [
+      5.76,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    14.24,
+    0.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "控制间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "STOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 2.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储氢容器(瓶组/罐, 高压)",
+     "P": "工作压力(如45/90MPa, 待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516-2010",
+     "Clause": "储氢压力/容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COMPR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    6.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "氢气压缩机(隔膜/离子液)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516-2010",
+     "Clause": "压缩能力待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    9.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "卸气柱+顺序控制盘"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516-2010",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    12.0,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加氢机(35/70MPa)",
+     "Flow": "加注能力待核"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516-2010",
+     "Clause": "加氢机参数(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.5,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.5,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "放散管(高点, 安全距离)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516 / GB 50156",
+     "Clause": "放散高度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GASDET",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 0.3,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    13.5,
+    0.4,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "可燃气体探测+紧急切断联锁"
+    },
+    "Pset_Source": {
+     "Std": "GB 50516 / GB 50116",
+     "Clause": "探测切断待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SPRAY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    18.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "水喷淋/消防冷却"
+    },
+    "Pset_Source": {
+     "Std": "GB 50156 / GB 50974",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    16.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "控制室SCADA/仪表(防爆)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50058-2014",
+     "Clause": "防爆区域划分(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BOOTH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    19.0,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "站房围墙/安全间距/卸车防护"
+    },
+    "Pset_Source": {
+     "Std": "GB 50156-2021",
+     "Clause": "安全间距(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

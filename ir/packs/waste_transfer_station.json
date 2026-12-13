@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "project": "PACK-42 生活垃圾转运站(压缩式)",
+  "units": "m",
+  "provenance": "GB 50869-2013 转运站技术 / CJJ 47-2016 运行维护 / GB 14554 恶臭"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "WSFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      16.0
+     ],
+     [
+      0,
+      16.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869-2013",
+     "Clause": "车间防渗地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WSW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.3,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "转运车间耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WSW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.3,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    15.7,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WSW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 16.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WSW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 16.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    23.7,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WSRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      16.0
+     ],
+     [
+      0,
+      16.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    8.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HOPPER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.0,
+     "z": 5.5
+    }
+   },
+   "placement": [
+    1.5,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "卸料/受料斗+卸料门(垃圾进入)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869-2013",
+     "Clause": "卸料能力(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COMPACT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 2.5,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    1.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "水平压缩设备(压缩比/循环)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869-2013",
+     "Clause": "压缩能力待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CONTAINER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 2.5,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    6.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压缩箱体/转运集装箱"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869-2013",
+     "Clause": "容积待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODOUR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    15.0,
+    12.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "除臭系统(生物/化学/离子)"
+    },
+    "Pset_Source": {
+     "Std": "GB 14554 / GB 50869",
+     "Clause": "除臭风量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LEACH2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 3.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    15.0,
+    3.0,
+    -1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "渗滤液收集池/处理(或纳管)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869 / GB 16889",
+     "Clause": "渗滤液待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASHS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    20.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "车间/车辆冲洗+消毒"
+    },
+    "Pset_Source": {
+     "Std": "CJJ 47-2016",
+     "Clause": "冲洗待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DUST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    20.0,
+    12.5,
+    4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "除尘/机械通风(负压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019 / GB 50869",
+     "Clause": "换气待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SCALE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 2.5,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    10.0,
+    14.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "地磅(车辆计量)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869",
+     "Clause": "计量设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CTRL3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    22.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "控制/计量/监控系统"
+    },
+    "Pset_Source": {
+     "Std": "GB 50869",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIRE4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.4,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    0.5,
+    6.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防设施(灭火器/消防给水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

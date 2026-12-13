@@ -1,0 +1,554 @@
+{
+ "meta": {
+  "project": "PACK-24 光伏发电站逆变器/升压并网室",
+  "units": "m",
+  "provenance": "GB/T 50797-2012 光伏发电站设计 / GB 50053 / GB 50057"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "PVBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50797-2012",
+     "Clause": "设备基础/地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PVW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "逆变器/配电间墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PVW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PVW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    8.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PVW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PVW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    15.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PVROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "INV1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.0,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    1.2,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "组串式/集中式逆变器1",
+     "P": "额定功率按组串(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50797-2012",
+     "Clause": "逆变器选型(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "INV2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.0,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    1.2,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "逆变器2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    3.8,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "直流汇流箱"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50797-2012",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRANS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.2,
+     "y": 2.4,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    6.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "升压变压器/箱变(0.69/10-35kV)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053 / GB/T 50797",
+     "Clause": "升压比容量(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SVG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    6.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "无功补偿/SVG"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50797-2012",
+     "Clause": "功率因数待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HVSW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    10.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "高压开关柜/并网柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50060 / GB 50053",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LVSW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    10.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "低压柜/站用变/UPS"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SCADA",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.7,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    13.8,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "监控/通信(气象站/发电数据)"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50797-2012",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "GRD3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    14.5,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防雷接地(光伏方阵/建筑)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50057",
+     "Clause": "接地电阻待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIRE3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.4,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    13.8,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防(灭火器/逆变器室气体)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50140 / GB 50370",
+     "Clause": "配置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRAY3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 14.0,
+     "y": 0.5,
+     "z": 0.25
+    }
+   },
+   "placement": [
+    0.5,
+    8.5,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电缆桥架(交/直流分层)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "敷设待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

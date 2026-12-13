@@ -712,5 +712,107 @@
   ],
   "verdict": "通过",
   "ids_overall": true
+ },
+ "hemodialysis_center": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 7,
+    "pass": 7,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "compressed_air_station": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 10,
+    "pass": 10,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
+ },
+ "pv_inverter_room": {
+  "reqs": [
+   {
+    "spec": "Walls carry FireRating",
+    "status": true,
+    "applicable": 5,
+    "pass": 5,
+    "fail": 0
+   },
+   {
+    "spec": "Equipment declares Evidence",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   },
+   {
+    "spec": "Slabs contained in storey",
+    "status": true,
+    "applicable": 2,
+    "pass": 2,
+    "fail": 0
+   },
+   {
+    "spec": "Proxies contained in storey",
+    "status": true,
+    "applicable": 11,
+    "pass": 11,
+    "fail": 0
+   }
+  ],
+  "verdict": "通过",
+  "ids_overall": true
  }
 }

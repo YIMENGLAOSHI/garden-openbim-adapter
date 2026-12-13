@@ -1,0 +1,528 @@
+{
+ "meta": {
+  "project": "PACK-23 压缩空气站(螺杆 多用一备)",
+  "units": "m",
+  "provenance": "GB 50029-2014 压缩空气站设计规范 / TSG 21 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "CAFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "站房基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CAW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "站房分隔(待核); 门洞设备搬运",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CAR6",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "COMP1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.2,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "螺杆空压机(多用一备)",
+     "P": "排气压力/排气量按用户(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "机组容量台数(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COMP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "螺杆空压机2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RECV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.8,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    4.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储气罐(安全阀/压力表)",
+     "P": "容积压力按调节(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014 / TSG 21",
+     "Clause": "容积与安全附件(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRYER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.9
+    }
+   },
+   "placement": [
+    7.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷冻式干燥机",
+     "Dew": "压力露点5-10℃(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ADRY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    7.5,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "吸附式干燥机(高品质/微热)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "露点等级待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FILTER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    9.8,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "精密过滤器(除尘除油 分级)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "等级待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COOL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    4.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷却系统(风/水冷)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "冷却方式待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    10.5,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "配电/联控柜(加卸载)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENT4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    10.8,
+    7.2,
+    2.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械通风(排除余热 换气次数)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014 / GB 50736",
+     "Clause": "余热通风(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRAIN2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    4.5,
+    6.5,
+    -0.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷凝水排放/处理"
+    },
+    "Pset_Source": {
+     "Std": "GB 50029-2014",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -104,3 +104,16 @@ UPS 电池室为一级负荷配电“心脏”（承重/析氢/灭火三严）�
 4/4 reqs applicable 全 pass；门站含带耐火墙控制/仪表间以保证 IDS 墙-防火可检性。
 
 可视化说明文档（第七批）：docs/packs_doc/PACK-19~21；渲染图 docs/img/bsl_pcr_lab|elevator_machine_room|gas_gate_station_{iso,plan,elev}.png。
+
+## 第八批（v1.7 追加）
+| 包 | 内容 | 依据标准 | 元素数 | 往返 | IDS |
+|---|---|---|---|---|---|
+| PACK-22 `hemodialysis_center` | 血液透析中心（治疗区/水处理间RO+EDI/透析机+CRRT/中心供液配液/内瘘评估/隔离缓冲/废水消毒/监控呼叫） | 血液净化SOP(2021), GB 5749, GB 50736 | 20 | 通过 | 通过 |
+| PACK-23 `compressed_air_station` | 压缩空气站（螺杆多用一备/储气罐TSG21/冷冻+吸附干燥/分级过滤/冷却/联控/通风排余热/冷凝水） | GB 50029-2014, TSG 21, GB 50016 | 17 | 通过 | 通过 |
+| PACK-24 `pv_inverter_room` | 光伏电站逆变器/升压并网室（逆变器/汇流箱/升压箱变/SVG/高压并网柜/低压站用UPS/监控通信/防雷接地/消防/桥架） | GB/T 50797-2012, GB 50053, GB 50057 | 18 | 通过 | 通过 |
+
+批次8选题理由：血透中心为肾病/ICU 支持核心且水质感控双高危、压缩空气为工厂“第四公用介质”能耗大户、
+光伏为双碳新增装机最大电源类型，均**公开可审计模型空白**。全部沿用同一验证链与 `packs.ids` 判据，
+4/4 reqs applicable 全 pass。
+
+可视化说明文档（第八批）：docs/packs_doc/PACK-22~24；渲染图 docs/img/hemodialysis_center|compressed_air_station|pv_inverter_room_{iso,plan,elev}.png。

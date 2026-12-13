@@ -1,0 +1,612 @@
+{
+ "meta": {
+  "project": "PACK-22 血液透析中心(治疗区+透析用水处理)",
+  "units": "m",
+  "provenance": "血液净化标准操作规程(2021) / GB 5749 / GB 50736 / GB 50333(借用)"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "HFLS4",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "治疗区地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HW1a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "治疗区围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HW1b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    14.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 30.0,
+     "y": 0.15,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    13.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    29.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    24.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "水处理间/配液间分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HZ2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 0.1,
+     "z": 3.2
+    }
+   },
+   "placement": [
+    8.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "隔离透析/缓冲区(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HRS4",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "DIAL1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "血液透析机(治疗单元)",
+     "Ratio": "床位比按规范(待核)"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "透析机配置(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIAL2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    4.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "血液透析机2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIAL3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.9,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    7.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "血液透析机3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRRT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.9,
+     "y": 0.8,
+     "z": 1.7
+    }
+   },
+   "placement": [
+    2.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "CRRT 连续净化机(危重)"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 1.6,
+     "z": 1.9
+    }
+   },
+   "placement": [
+    25.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "透析用水处理(砂滤/炭滤/软水/反渗RO/EDI)"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP / GB 5749",
+     "Clause": "透析用水水质(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TANKRO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    27.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "纯水箱+供水泵(环路消毒)"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "水路消毒待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MIX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    25.5,
+    5.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "中心供液/透析液配制桶"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "配液待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    12.0,
+    10.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "内瘘评估/治疗车/称重"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SEPTANK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    28.5,
+    6.0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医疗废水消毒收集"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014 / 院感",
+     "Clause": "废水处理待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.8,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    15.0,
+    11.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "空调通风(温湿度/换气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736 / 血液净化SOP",
+     "Clause": "环境指标待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MONITOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.1,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    14.2,
+    5.0,
+    1.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "中心监控/呼叫(水位/压力/漏电)"
+    },
+    "Pset_Source": {
+     "Std": "血液净化SOP",
+     "Clause": "监测待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

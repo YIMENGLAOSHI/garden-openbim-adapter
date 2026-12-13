@@ -82,5 +82,17 @@
  "gas_gate_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "hemodialysis_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "compressed_air_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "pv_inverter_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

@@ -190,5 +190,17 @@
  "utility_tunnel": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "hyperbaric_oxygen": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fire_command_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "lpg_storage_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

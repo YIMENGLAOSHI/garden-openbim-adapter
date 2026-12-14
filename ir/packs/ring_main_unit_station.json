@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "project": "PACK-65 10kV 开闭所/环网室",
+  "units": "m",
+  "provenance": "GB 50053-2013 20kV及以下变电所 / GB 50059 / GB 50057"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "RMFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013",
+     "Clause": "开闭所基础/电缆层; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RMW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50053",
+     "Clause": "开闭所墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RMW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    7.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RMW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RMW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    11.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RMRS2",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      0,
+      8.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RMU",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "环网柜RMU(进线/出线/计量/PT)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013",
+     "Clause": "柜体选型(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "XFMR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.4,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    8.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "配电变压器(若合建)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053-2013",
+     "Clause": "容量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.2,
+     "y": 1.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    8.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "低压配电柜/出线"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CABLE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.6,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    0.5,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电缆进出线/接线方案"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053 / GB 50217",
+     "Clause": "敷设待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DCOP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    1.0,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "直流/操作电源(UPS/蓄电池)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50059 / DL/T",
+     "Clause": "操作电源待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PROT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    3.5,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "继电保护/测控柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50062",
+     "Clause": "保护配置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GRD4",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    11.5,
+    6.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "接地网/防雷(接触/跨步电压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50057 / GB 50065",
+     "Clause": "接地电阻待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RMVENT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.6,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    11.5,
+    1.0,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "通风/电缆层防小动物"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIREP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.4,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    11.5,
+    3.5,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "灭火器材/防火封堵/安全距离/应急照明"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50140",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

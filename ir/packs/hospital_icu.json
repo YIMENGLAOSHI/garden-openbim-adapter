@@ -1,0 +1,555 @@
+{
+ "meta": {
+  "project": "PACK-67 医院重症监护病房ICU(床位单元+负压隔离)",
+  "units": "m",
+  "provenance": "重症医学科建设与管理指南 / GB 51039 / GB 50333借用"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ICUFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      22.0,
+      0
+     ],
+     [
+      22.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039-2015",
+     "Clause": "ICU地面耐污易消毒; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "ICUW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 22.0,
+     "y": 0.15,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护/隔离区分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICUW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 22.0,
+     "y": 0.15,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    13.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICUW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICUW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    21.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICUZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 9.0,
+     "z": 3.6
+    }
+   },
+   "placement": [
+    15.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "负压隔离病房分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICURS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      22.0,
+      0
+     ],
+     [
+      22.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.6
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BED1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "重症监护床位单元(床单位使用面积)",
+     "Area": "每床净使用面积(待核)"
+    },
+    "Pset_Source": {
+     "Std": "重症医学科建设指南 / GB 51039",
+     "Clause": "床位数与面积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BED2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    5.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "监护床位单元2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BED3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    9.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "监护床位单元3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BRIDGE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.5,
+     "y": 0.6,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    2.0,
+    1.5,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "设备带/吊塔(治疗带/中心供气/电源/呼叫)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50751 / 建设指南",
+     "Clause": "吊塔配置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "NEGROOM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    16.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "负压隔离病房(前室+卫生间)",
+     "P": "相对走廊负压(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333 / 建设指南",
+     "Clause": "负压与换气(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "NURSE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 3.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    16.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "护士站/中心监护台"
+    },
+    "Pset_Source": {
+     "Std": "建设指南",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "AIRLOCK2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    14.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "缓冲间/气闸(隔离入口)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "压差待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HEPA2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.9,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    21.0,
+    12.0,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化空调/排风高效(换气次数)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333 / GB 50736",
+     "Clause": "净化排风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GAS2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 0.1,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    0.4,
+    6.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医用气体终端(氧/负压/压缩空气/废气吸引)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50751",
+     "Clause": "气源待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIFF2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 0.05,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.4,
+    10.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压差/温湿度监测面板"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "压差监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.0,
+    11.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "抢救区(除颤/呼吸机等)"
+    },
+    "Pset_Source": {
+     "Std": "建设指南",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  }
+ ]
+}

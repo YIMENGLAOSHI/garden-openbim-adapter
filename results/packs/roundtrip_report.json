@@ -262,5 +262,17 @@
  "incineration_flue_gas": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "hospital_icu": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "metro_station_ee": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "hvdc_power_room": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

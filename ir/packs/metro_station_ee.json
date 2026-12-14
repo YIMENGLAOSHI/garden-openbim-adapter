@@ -1,0 +1,497 @@
+{
+ "meta": {
+  "project": "PACK-68 地铁地下车站设备管理区(环控/屏蔽门/排水/变电/消防)",
+  "units": "m",
+  "provenance": "GB 50157-2013 地铁设计 / GB 50116 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "MTFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      40.0,
+      20.0
+     ],
+     [
+      0,
+      20.0
+     ]
+    ],
+    "height": 0.3
+   },
+   "placement": [
+    0,
+    0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157-2013",
+     "Clause": "车站结构底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "MTW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.4,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50157",
+     "Clause": "设备区/防火墙(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MTW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.4,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    19.6,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MTW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 20.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MTW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 20.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    39.6,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MTZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 19.2,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    20.0,
+    0.4,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "设备区/公共区防火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MTRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      40.0,
+      20.0
+     ],
+     [
+      0,
+      20.0
+     ]
+    ],
+    "height": 0.3
+   },
+   "placement": [
+    0,
+    0,
+    6.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TVS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "环控电控室/隧道通风(TVF/UPE)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157-2013",
+     "Clause": "通风系统(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ECC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 5.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    1.0,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "环控机房(组合空调/回排风)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / GB 50736",
+     "Clause": "风量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PSD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.3,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    12.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "站台屏蔽门(含应急门/端门)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "联动待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SUBSTN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 4.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    20.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "降压变电所(动力变/牵引变/开关柜)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / GB 50059",
+     "Clause": "变电所(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPS2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    29.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "UPS/EPS应急电源室"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "应急电源待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMPSTN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 3.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    30.0,
+    15.0,
+    -2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污水/废水泵房+集水坑(排水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / GB 50014",
+     "Clause": "排水待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIREM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    30.0,
+    4.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气体灭火/消防泵房+报警主机"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370借用 / GB 50116",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BAS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 2.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    12.0,
+    15.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "综合监控BAS/EMCS/通信设备室"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "VENTSTN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 2.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    36.0,
+    15.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "活塞风井/冷却塔/新风井(地面连通)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "风井待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -202,5 +202,53 @@
  "lpg_storage_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "commercial_kitchen_exhaust": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "landfill_leachate_treatment": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "air_separation_unit": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fever_infectious_clinic": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "demin_water_plant": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "bess_storage_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "telecom_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ice_rink_arena": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "drainage_pump_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "rehabilitation_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fueling_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "cooling_water_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

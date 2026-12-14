@@ -1,0 +1,555 @@
+{
+ "meta": {
+  "project": "PACK-55 发热门诊/感染性疾病科(三区两通道负压)",
+  "units": "m",
+  "provenance": "发热门诊建设指南 / GB 50736 负压换气 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "FVFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "地面耐污易消毒; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FVW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.15,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护/三区分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.15,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    11.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    19.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    6.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "污染区/半污染区分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVZ2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    13.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "清洁区(医护)分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FVRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TRIAGE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 1.1
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "预检分诊台(独立入口)"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "分诊流程待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLINIC1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 2.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    3.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "诊室1(污染区)"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLINIC2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 2.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    3.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "诊室2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LAB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.6,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    8.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "检验/采样窗口(防护)"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "采样防护待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RESCUE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.4,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    8.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "抢救室(负压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333借用",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBSERVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 2.4,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    15.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "留观/隔离病房(负压病房)",
+     "ACH": "换气次数(待核)"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置 / GB 50736",
+     "Clause": "负压与换气(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AIRLOCK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    14.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "缓冲间/气闸(两通道)"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "压差梯度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HEPAF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.9,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    19.0,
+    9.0,
+    2.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排风高效过滤(HEPA)+定向气流"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736 / 发热门诊设置",
+     "Clause": "高效排放待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASHF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    19.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医护更衣/淋浴+污洗消毒"
+    },
+    "Pset_Source": {
+     "Std": "发热门诊设置",
+     "Clause": "卫生通过待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIFFF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 0.05,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.4,
+    6.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压差/温湿度监测面板"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "压差监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

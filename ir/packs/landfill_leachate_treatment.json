@@ -1,0 +1,524 @@
+{
+ "meta": {
+  "project": "PACK-53 垃圾填埋场渗滤液处理站(预处理+生化+NF/RO)",
+  "units": "m",
+  "provenance": "GB 16889-2020 填埋污染控制 / GB/T 50934 / GB 50014"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "LLBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 16889-2020",
+     "Clause": "防渗地坪/池底; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "LLW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    16.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "设备间墙体耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LLW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    16.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LLW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    16.24,
+    5.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LLW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 6.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    23.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LLROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    16.24,
+    0.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "设备间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EQUALLL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    1.0,
+    2.0,
+    -4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "调节池(均质均量, 防渗)"
+    },
+    "Pset_Source": {
+     "Std": "GB 16889-2020",
+     "Clause": "停留时间待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.5,
+     "z": 5.5
+    }
+   },
+   "placement": [
+    7.0,
+    2.0,
+    -5.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "生化池(A/O, 脱氮)"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50934",
+     "Clause": "污泥负荷待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MBR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    7.0,
+    8.0,
+    -4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "MBR膜生物反应器"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50934",
+     "Clause": "通量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "NFRO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    12.0,
+    8.0,
+    -2.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "GB/T 50934",
+     "Clause": "截留率待核",
+     "Evidence": "needs-verification"
+    },
+    "Pset_Equipment": {
+     "Item": "纳滤NF/反渗透RO膜系统"
+    }
+   }
+  },
+  {
+   "id": "CONC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    12.0,
+    3.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "浓缩液处理(回灌/蒸发/固化)"
+    },
+    "Pset_Source": {
+     "Std": "GB 16889-2020",
+     "Clause": "浓缩液处置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    17.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "提升/循环/高压泵组"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014",
+     "Clause": "泵参数待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BLOW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    19.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "鼓风机(曝气, 变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 50934",
+     "Clause": "风量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODOUR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.4,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    21.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加盖除臭(生物/化学)"
+    },
+    "Pset_Source": {
+     "Std": "GB 14554",
+     "Clause": "除臭风量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DISCHG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 1.0,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    17.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "出水在线监测(COD/NH3-N/pH)+纳管"
+    },
+    "Pset_Source": {
+     "Std": "GB 16889 / HJ 75",
+     "Clause": "限值待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SLUDGELL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    19.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污泥脱水+泥饼外运"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014",
+     "Clause": "含水率待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLLL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.8,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    21.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "PLC控制柜/配电"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "project": "PACK-47 电子/半导体洁净厂房(无尘车间)",
+  "units": "m",
+  "provenance": "GB 50073-2013 洁净厂房设计 / 微振/AMC / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "EFFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      20.0
+     ],
+     [
+      0,
+      20.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "生产层地坪(防静电); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "EFW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 30.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "洁净围护/防火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EFW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 30.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    19.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EFW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 20.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EFW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 20.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    29.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EFTECH",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      20.0
+     ],
+     [
+      0,
+      20.0
+     ]
+    ],
+    "height": 0.3
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073",
+     "Clause": "上技术层(回风/管线); 高度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EFRET",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      20.0
+     ],
+     [
+      0,
+      20.0
+     ]
+    ],
+    "height": 0.3
+   },
+   "placement": [
+    0,
+    0,
+    -1.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073",
+     "Clause": "下技术层/高架地板回风(微振独立基础)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AHU_E",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 2.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    2.0,
+    2.0,
+    4.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "组合式空调机组AHU/MAU(新风+循环)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "风量/洁净度(待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FFU",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 6.0,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    20.0,
+    10.0,
+    3.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "FFU风机过滤单元阵列(满布率)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "FFU满布率待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HEPAE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    6.0,
+    2.0,
+    4.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "高效/超高效过滤器(末端)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "效率等级待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VIB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    2.0,
+    10.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "微振控制(独立基础/防振台, 光刻区)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073 / 半导体规范",
+     "Clause": "微振限值(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "AMC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    10.0,
+    2.0,
+    4.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分子污染AMC控制(化学过滤)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073 / ISO 14644",
+     "Clause": "AMC限值待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SHOWER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 2.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    27.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "风淋室/货淋(人身/物料净化)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GASG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    27.0,
+    10.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "大宗气体/化学品供应间(特气/废气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073 / GB 16912",
+     "Clause": "特气安全(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 2.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    27.0,
+    15.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "超纯水/废水(工艺上下水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073",
+     "Clause": "电阻率待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DCC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.3,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    24.0,
+    5.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "DCC监控(温湿度/压差/微振/粒子)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50073-2013",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

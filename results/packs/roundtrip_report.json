@@ -178,5 +178,29 @@
  "parking_stack_library": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "radiotherapy_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "electronics_cleanroom": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "utility_tunnel": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "hyperbaric_oxygen": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fire_command_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "lpg_storage_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

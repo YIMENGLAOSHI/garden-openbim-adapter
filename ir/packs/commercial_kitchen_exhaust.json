@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-52 大型商业厨房排油烟净化系统",
+  "units": "m",
+  "provenance": "GB 51354-2019 饮食建筑 / GB 50016 防火 / GB 18483 油烟排放"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "KXFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51354-2019",
+     "Clause": "设备层地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "KXW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "厨房/设备间防火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "KXW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "KXW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "KXW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    15.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "KXRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    5.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HOOD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 1.6,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排烟罩(运水烟罩/挡油板)",
+     "Vel": "罩口风速(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51354-2019",
+     "Clause": "罩面风速(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DUCTOIL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 1.0,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    1.0,
+    3.2,
+    3.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排油烟风管(耐油/防火, 坡度集油)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "防火/坡度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PURIFY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    9.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "油烟净化器(静电/湿式/UV)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18483-2001",
+     "Clause": "净化效率/排放(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FAN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    12.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排油烟风机(耐高温/变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51354-2019",
+     "Clause": "风量风压待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    12.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补风系统(灶区送风, 补风比)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50019",
+     "Clause": "补风比待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIREX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    14.0,
+    1.2,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "灶台自动灭火+排烟防火阀(150℃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / 厨房灭火",
+     "Clause": "动作温度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GREASEP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    9.0,
+    -1.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "隔油池(含油废水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50015",
+     "Clause": "容积待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    14.0,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "排油烟电控/联动"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "NOISE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    9.5,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消声/减振/噪声治理"
+    },
+    "Pset_Source": {
+     "Std": "GB 50118",
+     "Clause": "噪声限值待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    4.5,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化器/风管清洗检修口+废油收集"
+    },
+    "Pset_Source": {
+     "Std": "GB 51354",
+     "Clause": "清洗维护待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GASALM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 0.2,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    0.5,
+    5.5,
+    2.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "燃气泄漏报警+事故排风联锁"
+    },
+    "Pset_Source": {
+     "Std": "GB 50028 / GB 50116",
+     "Clause": "联锁待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

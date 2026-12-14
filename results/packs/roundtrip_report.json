@@ -202,5 +202,17 @@
  "lpg_storage_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "commercial_kitchen_exhaust": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "landfill_leachate_treatment": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "air_separation_unit": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

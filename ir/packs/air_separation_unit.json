@@ -1,0 +1,582 @@
+{
+ "meta": {
+  "project": "PACK-54 深冷空分制氧制氮装置(PSA/深冷)",
+  "units": "m",
+  "provenance": "GB 50030-2013 氧气站设计 / GB 50779 隔振 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ASBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "装置基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "ASW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030 / GB 50016",
+     "Clause": "压缩机房隔墙耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASW2a",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 10.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    13.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASW2b",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.24,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    12.0,
+    13.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 14.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 14.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    23.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    6.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "COMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 2.5,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "原料空气压缩机(离心/螺杆)",
+     "P": "压力按系统(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "压缩机组选型(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PURI",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 2.5,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    6.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分子筛纯化系统(除CO2/H2O/烃)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "切换周期待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAINEX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.6,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    10.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "板换/冷损待核",
+     "Evidence": "typical-needs-verification"
+    },
+    "Pset_Equipment": {
+     "Item": "主换热器(板翅式)"
+    }
+   }
+  },
+  {
+   "id": "COLTWR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 6.5
+    }
+   },
+   "placement": [
+    13.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分馏塔(上塔/下塔, 冷箱内)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "塔板/精馏(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXPAND",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    6.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "透平膨胀机(制冷量)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "制冷量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "O2STOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    17.5,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "氧气储罐(低温液体/球罐)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030 / TSG 21",
+     "Clause": "储存压力(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "N2STOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    17.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "氮气储罐/液氮储槽"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VAPOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.8,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    21.5,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "汽化器/加热器(液态产品气化)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "汽化能力待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRODCOMP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.4,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    21.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "产品氧气/氮气压缩机(后备)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030-2013",
+     "Clause": "后备氧源(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PLC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    10.0,
+    10.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "仪控PLC/在线分析(O2/N2纯度)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030",
+     "Clause": "纯度控制待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VIBISO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "压缩机隔振基础(微振控制)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50779-2012",
+     "Clause": "隔振待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "O2VENT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    1.5,
+    11.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "氧气放散/安全阀(禁油/阻火)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50030",
+     "Clause": "放散安全待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

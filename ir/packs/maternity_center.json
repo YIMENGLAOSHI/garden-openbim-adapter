@@ -1,0 +1,500 @@
+{
+ "meta": {
+  "project": "PACK-70 医院产房/母婴护理中心(待产/分娩/手术室/新生儿)",
+  "units": "m",
+  "provenance": "GB 51039-2015 综合医院建筑 / 助产技术管理规范 / GB 50333借用"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "OBFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039-2015",
+     "Clause": "地面耐污防滑; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "OBW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.15,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护/分娩区洁净分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 24.0,
+     "y": 0.15,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    0.0,
+    13.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 14.0,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    23.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 9.0,
+     "z": 3.8
+    }
+   },
+   "placement": [
+    16.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "分娩区/手术室洁净分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "OBRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      24.0,
+      0
+     ],
+     [
+      24.0,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.8
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "LABOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "待产/分娩一体化房间(LDR)",
+     "Area": "每间使用面积(待核)"
+    },
+    "Pset_Source": {
+     "Std": "助产技术管理规范 / GB 51039",
+     "Clause": "分娩室指标(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DELIV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    8.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分娩室(产床/辐射保暖/抢救)"
+    },
+    "Pset_Source": {
+     "Std": "助产技术管理规范",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CESAREAN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.5,
+     "y": 5.0,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    16.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "剖宫产手术室(洁净)",
+     "Class": "洁净度等级(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "手术部洁净(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "NNCU",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    16.5,
+    7.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "新生儿监护/母婴同室单元",
+     "Temp": "室温与保暖(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039 / 助产规范",
+     "Clause": "新生儿单元(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "INCUB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    17.0,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "婴儿培养箱/辐射抢救台"
+    },
+    "Pset_Source": {
+     "Std": "厂商典型",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SCRUB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.4,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    16.5,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "刷手/医护更衣/缓冲"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333",
+     "Clause": "卫生通过待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PURIF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.5,
+    11.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "净化空调/产房空调(温湿度/换气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50333 / GB 50736",
+     "Clause": "净化参数待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MEDGAS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 0.1,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    0.4,
+    4.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "医用气体终端(氧/负压吸引/笑气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50751",
+     "Clause": "气源待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASHOB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    4.5,
+    11.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "污洗/器械消毒/婴儿洗浴"
+    },
+    "Pset_Source": {
+     "Std": "助产技术管理规范",
+     "Clause": "消毒待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

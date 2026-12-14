@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "project": "PACK-71 地铁车辆段/停车场检修库",
+  "units": "m",
+  "provenance": "GB 50157-2013 地铁设计 / 车辆基地工艺 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "DPFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      60.0,
+      30.0
+     ],
+     [
+      0,
+      30.0
+     ]
+    ],
+    "height": 0.25
+   },
+   "placement": [
+    0,
+    0,
+    -0.25
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157-2013",
+     "Clause": "检修库地坪/轨道基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "DPW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 60.0,
+     "y": 0.3,
+     "z": 9.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "检修库大跨围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DPW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 60.0,
+     "y": 0.3,
+     "z": 9.0
+    }
+   },
+   "placement": [
+    0.0,
+    29.7,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DPW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 30.0,
+     "z": 9.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DPW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 30.0,
+     "z": 9.0
+    }
+   },
+   "placement": [
+    59.7,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DPRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      60.0,
+      30.0
+     ],
+     [
+      0,
+      30.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    9.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TRACK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 55.0,
+     "y": 5.0,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    2.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "检查坑轨道(月检/定修位, 列位)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "线间距/检查坑(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LIFT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 5.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    2.0,
+    14.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "架车机/固定式升降(车体架起检修)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "举升能力待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRANE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 35.0,
+     "y": 0.4,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    20.0,
+    3.0,
+    7.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "桥式起重机(吊装转向架/部件)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / 起重",
+     "Clause": "起重量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PAINT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 6.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    40.0,
+    20.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "轮对/转向架/部件检修+喷漆(废气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / 环保",
+     "Clause": "检修工艺待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WHEEL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 5.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    20.0,
+    20.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "不落轮镟床(车轮镟修)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STG",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 5.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    2.0,
+    22.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "停放/吹扫/洗车线"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPSHP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 4.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    52.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "牵引/降压变电 + 接触网/第三轨开关柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50157 / GB 50059",
+     "Clause": "供电待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENTDP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.6,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    30.0,
+    8.0,
+    7.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械通风/排烟(喷漆房/检修)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50736",
+     "Clause": "通风待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIREDP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.5,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    52.0,
+    22.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防泵房/水池/报警(车辆火灾)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 50974",
+     "Clause": "消防待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

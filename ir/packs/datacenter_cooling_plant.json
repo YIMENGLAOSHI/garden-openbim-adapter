@@ -1,0 +1,471 @@
+{
+ "meta": {
+  "project": "PACK-72 数据中心冷源站(冷机+冷却塔+蓄冷)",
+  "units": "m",
+  "provenance": "GB 50174-2017 数据中心设计 / GB 50736 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "CLFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017",
+     "Clause": "冷源站基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CLW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "冷冻站/钢平台耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    19.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CLRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    5.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CHILLER1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.2,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "离心/磁悬浮冷水机组(N+1)",
+     "Q": "单机制冷量(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017",
+     "Clause": "冷机选型/冗余(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHILLER2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.5,
+     "y": 2.2,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    1.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷水机组2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 5.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    15.0,
+    2.0,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷却塔(屋面/钢平台, 逼近度)",
+     "Cap": "散热能力(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174 / GB 50736",
+     "Clause": "冷却能力待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHWP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    7.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷冻水泵(变频, N+1)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174",
+     "Clause": "流量扬程待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    7.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷却水泵(N+1)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COLLECT2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 0.9,
+     "z": 1.5
+    }
+   },
+   "placement": [
+    9.5,
+    2.0,
+    1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分/集水器"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TANKSTOR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 3.5,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    9.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "蓄冷罐(应急/峰谷, 容积按后备时间)",
+     "Vol": "蓄冷量(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174-2017",
+     "Clause": "蓄冷容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MAKEUPC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    16.0,
+    9.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "补水定压+水处理加药(缓蚀/阻垢/杀菌)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174 / GB 50050",
+     "Clause": "水质待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    18.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷站群控/BA/在线能效(PUE)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

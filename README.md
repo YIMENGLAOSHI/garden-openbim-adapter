@@ -1,47 +1,98 @@
 # BIM-IR 一核多后端适配器 —— 千界花园
 
+
+
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-13 · 110 次提交 · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142555.svg)](https://doi.org/10.5281/zenodo.25142555)
+
+
 
 **主张**：AI 建筑生成不应绑定单一软件。本线定义一个**最小语义 IR**（楼层/构件/属性/几何引用/溯源），经**分层后端**落地：
 
+
+
 | 层 | 后端 | 理由 |
+
 |---|---|---|
+
 | T0 通用 | **IFC（IfcOpenShell）** | 写一次，覆盖 Bonsai / FreeCAD / Solibri / That Open Engine(web) / Blender——它们都原生读 IFC |
+
 | T1 保真 | **Revit API（C#）** | 商业管线现实标准；Revit↔IFC 复杂几何有文档化损耗，故需原生通道 |
+
 | T2 枢纽 | **Speckle（可选）** | 集线器式扇出，替代逐工具适配 |
+
 | ✗ 反模式 | 直接写 bpy/GDL/各工具私有 API | 维护陷阱；IFC 存在的意义就是避免它 |
 
+
+
 **可证伪判据（本线的研究内核）**：
+
 1. **往返一致**：IR→后端→回读→IR'，diff≤容差（几何体积/包围盒、属性集、构件类）；
+
 2. **IDS 合规**：产出模型过 IfcTester（机器可检交付标准）；
+
 3. **能力交集纪律**：IR 只承载公共语义层；后端专属特性走扩展槽位，缺失即声明，不静默降级。
+
+
 
 **诚实边界**：无实验室/无商业许可依赖——Revit 路径为"对接现实"，IFC 路径全免费可复现。教育版/试用版限制如实标注（Revit $3,005/年，学生免费，LT 无 API）。
 
+
+
 ## 🔗 关联项目（千界花园）
+
 | 项目 | 关系 |
+
 |---|---|
+
 | [ai-revit-refactored](https://github.com/yimeng2026/ai-revit-refactored) | Revit 侧既有实现（T1 后端对接对象） |
+
 | [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) | "规则即数据"双向无损编解码的同构先例 |
+
 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 判定五态口径 |
+
 | [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
 
+
+
 ## 目录
+
 `ir/`（schema+示例）· `tools/`（校验器/自测）· `docs/`（立项/适配矩阵/往返协议）· `ledger/`
 
 
+
+
+
 ## 进度
+
 - S0 IR schema v0 + 校验器 ✅（CI）
+
 - S1 IR→IFC 往返一致 ✅ 判定=通过（4/4 精确；demo.ifc 已修正 IFC4 关系属性顺序）
+
 - S2 IDS 合规（IfcTester）✅ 判定=通过（2/2 规格 0 fail；并抓出 S1 挂层关系反向的隐藏 bug）
+
 - S3 IR→Revit C# 生成器 ✅ 自测通过；**Revit 端执行待教育版安装**（判据已预注册，另立批次）
 
+
+
 ## 应用包（45 套市场稀缺工程模块包）
+
 - [docs/PACKS.md](docs/PACKS.md)：储能预制舱/消防泵房/变电所/数据中心微模块/充电站/洁净手术室/换热站/医用气体站/柴发机房/燃气锅炉房/制冷机房/静配中心PIVAS/消毒供应中心CSSD/污水处理站/UPS电池室/内镜清洗消毒中心/生活给水加压泵房/防烟排烟风机房/PCR生物安全实验室/电梯机房/燃气门站/血液透析中心/压缩空气站/光伏逆变器升压室/雨水收集回用机房/医疗废物暂存处置间/气体灭火钢瓶间/消防应急照明EPS/GIS户内配电装置室/医用织物洗涤中心/地下汽车库/理化实验室通风柜/游泳池循环水处理机房/口腔门诊诊室/医药食品冷库/职工食堂热加工间/输血科储血库/消防高位水箱间/档案馆密集书库/数据中心液冷CDU/加氢站/垃圾转运站/给水处理厂/冷链物流基地/机械立体停车库，45 套可审计 IFC（往返+IDS 双绿，参数全带证据分级）
+
 <img id="packs-iso-banner" src="docs/img/ess_20ft_iso.png" width="480"> <img src="docs/img/fire_pump_room_iso.png" width="300"> <img src="docs/img/distribution_room_iso.png" width="300">
 
+
+
 45 套工程模块包的**可视化说明文档**（中文，含三视图/构件溯源表/验证报告）：
+
 [PACK-01](docs/packs_doc/PACK-01_ESS_Prefab_Cabin.docx) · [PACK-02](docs/packs_doc/PACK-02_Fire_Pump_Room.docx) · [PACK-03](docs/packs_doc/PACK-03_Substation_10_04kV.docx) · [PACK-04](docs/packs_doc/PACK-04_DataCenter_MicroModule.docx) · [PACK-05](docs/packs_doc/PACK-05_EV_Charging_Station.docx) · [PACK-06](docs/packs_doc/PACK-06_Clean_Operating_Room.docx) · [PACK-07](docs/packs_doc/PACK-07_Heat_Exchange_Station.docx) · [PACK-08](docs/packs_doc/PACK-08_Medical_Gas_Station.docx) · [PACK-09](docs/packs_doc/PACK-09_Diesel_Generator_Room.docx) · [PACK-10](docs/packs_doc/PACK-10_Gas_Boiler_Room.docx) · [PACK-11](docs/packs_doc/PACK-11_Chiller_Plant_Room.docx) · [PACK-12](docs/packs_doc/PACK-12_PIVAS_Compounding.docx) · [PACK-13](docs/packs_doc/PACK-13_CSSD_Sterilization.docx) · [PACK-14](docs/packs_doc/PACK-14_Wastewater_Treatment.docx) · [PACK-15](docs/packs_doc/PACK-15_UPS_Battery_Room.docx) · [PACK-16](docs/packs_doc/PACK-16_Endoscope_Reprocessing.docx) · [PACK-17](docs/packs_doc/PACK-17_Water_Pump_Station.docx) · [PACK-18](docs/packs_doc/PACK-18_Smoke_Control_Fan_Room.docx) · [PACK-19](docs/packs_doc/PACK-19_BSL2_PCR_Lab.docx) · [PACK-20](docs/packs_doc/PACK-20_Elevator_Machine_Room.docx) · [PACK-21](docs/packs_doc/PACK-21_Gas_Gate_Station.docx) · [PACK-22](docs/packs_doc/PACK-22_Hemodialysis_Center.docx) · [PACK-23](docs/packs_doc/PACK-23_Compressed_Air_Station.docx) · [PACK-24](docs/packs_doc/PACK-24_PV_Inverter_Room.docx) · [PACK-25](docs/packs_doc/PACK-25_Stormwater_Reuse.docx) · [PACK-26](docs/packs_doc/PACK-26_Medical_Waste_Room.docx) · [PACK-27](docs/packs_doc/PACK-27_Gas_Fire_Cylinder_Room.docx) · [PACK-28](docs/packs_doc/PACK-28_EPS_Emergency_Lighting.docx) · [PACK-29](docs/packs_doc/PACK-29_GIS_Switchgear_Room.docx) · [PACK-30](docs/packs_doc/PACK-30_Medical_Linen_Laundry.docx) · [PACK-31](docs/packs_doc/PACK-31_Underground_Garage.docx) · [PACK-32](docs/packs_doc/PACK-32_Fume_Hood_Lab.docx) · [PACK-33](docs/packs_doc/PACK-33_Pool_Treatment_Room.docx) · [PACK-34](docs/packs_doc/PACK-34_Dental_Clinic.docx) · [PACK-35](docs/packs_doc/PACK-35_Cold_Storage.docx) · [PACK-36](docs/packs_doc/PACK-36_Commercial_Kitchen.docx) · [PACK-37](docs/packs_doc/PACK-37_Blood_Transfusion_Dept.docx) · [PACK-38](docs/packs_doc/PACK-38_Fire_Water_Tank_Room.docx) · [PACK-39](docs/packs_doc/PACK-39_Archive_Dense_Shelving.docx) · [PACK-40](docs/packs_doc/PACK-40_Datacenter_Liquid_Cooling.docx) · [PACK-41](docs/packs_doc/PACK-41_Hydrogen_Station.docx) · [PACK-42](docs/packs_doc/PACK-42_Waste_Transfer_Station.docx) · [PACK-43](docs/packs_doc/PACK-43_Water_Treatment_Plant.docx) · [PACK-44](docs/packs_doc/PACK-44_Cold_Chain_Hub.docx) · [PACK-45](docs/packs_doc/PACK-45_Parking_Stack_Library.docx)
 
+
+
 交互式 3D 网页 viewer（45 套全量，含证据徽标）：https://4rlxd9zm.qwenwork.host/
+
 Zenodo：第一辑（PACK-01~24）概念 https://doi.org/10.5281/zenodo.25142555 ｜ 第二辑（PACK-25 起）概念 https://doi.org/10.5281/zenodo.25152879

@@ -286,5 +286,17 @@
  "datacenter_cooling_plant": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "pharma_gmp_workshop": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "hospital_pathology": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "pharma_water_system": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

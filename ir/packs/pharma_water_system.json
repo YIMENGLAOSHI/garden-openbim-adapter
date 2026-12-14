@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "project": "PACK-75 制药纯化水/注射用水(WFI)制备间",
+  "units": "m",
+  "provenance": "GB 50457-2019 / 中国药典 / ASME BPE借用"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "WFBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      9.0
+     ],
+     [
+      0,
+      9.0
+     ]
+    ],
+    "height": 0.12
+   },
+   "placement": [
+    0,
+    0,
+    -0.12
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457-2019",
+     "Clause": "制备间耐腐地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WFW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.2,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "制备间分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WFW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 12.0,
+     "y": 0.2,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    8.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WFW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 9.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WFW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 9.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    11.8,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WFROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      12.0,
+      0
+     ],
+     [
+      12.0,
+      9.0
+     ],
+     [
+      0,
+      9.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "MULTI",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.6,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "多介质/活性炭过滤器"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457-2019",
+     "Clause": "预处理待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RO1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    3.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "一级反渗透RO"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457",
+     "Clause": "脱盐率待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EDI",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.0,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    5.2,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "连续电除盐EDI(产纯化水)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457 / 中国药典",
+     "Clause": "纯化水电导率(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.6,
+     "y": 1.6,
+     "z": 2.8
+    }
+   },
+   "placement": [
+    7.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "多效蒸馏水机(产注射用水WFI)"
+    },
+    "Pset_Source": {
+     "Std": "中国药典 / ASME BPE",
+     "Clause": "WFI内毒素(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PWTANK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 2.2,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "GB 50457",
+     "Clause": "氮封/循环待核",
+     "Evidence": "needs-verification"
+    },
+    "Pset_Equipment": {
+     "Item": "纯化水储罐"
+    }
+   }
+  },
+  {
+   "id": "WFITANK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.2,
+     "y": 2.2,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    4.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "注射用水储罐(80-90℃保温/循环)"
+    },
+    "Pset_Source": {
+     "Std": "中国药典 / ASME BPE",
+     "Clause": "热保存/循环(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LOOP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    7.0,
+    4.0,
+    1.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "供水/回水循环管路(3D规则/坡向)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457-2019",
+     "Clause": "循环流速/无死角(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SANI",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.4,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    7.0,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "巴氏消毒/纯蒸汽灭菌(系统消毒)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457 / 药典",
+     "Clause": "消毒周期待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMPS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    10.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "供水泵/加压泵(变频)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50457",
+     "Clause": "泵参数待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ONLINE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.3,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    10.5,
+    5.5,
+    1.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "在线监测(电导率/TOC/微生物)"
+    },
+    "Pset_Source": {
+     "Std": "中国药典 / GMP",
+     "Clause": "水质连续监测(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

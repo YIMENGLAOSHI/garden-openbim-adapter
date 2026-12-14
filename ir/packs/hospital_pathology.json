@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-74 医院病理科(取材-脱水-包埋-切片-分子)",
+  "units": "m",
+  "provenance": "GB 50346借用 / WS/T 723 / GB 15603危化 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "PAFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51039-2015",
+     "Clause": "耐腐防渗地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PAW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "围护分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PAW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 20.0,
+     "y": 0.15,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.85,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PAW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PAW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.15,
+     "y": 12.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    19.85,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PAZ1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.1,
+     "y": 8.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    14.0,
+    0.15,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346",
+     "Clause": "分子/PCR区分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PARS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      20.0,
+      0
+     ],
+     [
+      20.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "吊顶",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "GROSS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    1.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "大体取材室(防腐台面+强通风/甲醛)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 723 / 病原生物安全",
+     "Clause": "取材通风(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIX",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 2.5,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    1.5,
+    7.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "标本固定/储存(甲醛, 防泄漏)"
+    },
+    "Pset_Source": {
+     "Std": "GB 15603 / 危化",
+     "Clause": "甲醛储存(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PROCESS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 3.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    7.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "脱水机+包埋机(二甲苯/石蜡废气)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346",
+     "Clause": "废气处理待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MICROT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 3.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    7.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "切片机/冷冻切片(轮转+恒冷)"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 723",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STAIN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 1.4
+    }
+   },
+   "placement": [
+    12.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "染色/免疫组化/特殊染色"
+    },
+    "Pset_Source": {
+     "Std": "WS/T 723",
+     "Clause": "试剂废液待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MOL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    15.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分子病理(FISH/PCR, 分区+负压)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346 / PCR规范",
+     "Clause": "分子分区(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSC3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.9,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    12.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "生物安全柜(感染标本)"
+    },
+    "Pset_Source": {
+     "Std": "GB 19489",
+     "Clause": "防护待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXHF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.9,
+     "y": 0.8,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    19.0,
+    9.0,
+    2.8
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "全面通风/局部排风(甲醛/二甲苯)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "换气次数待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASTEP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    19.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "病理废液/危废收集(含甲醛二甲苯)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18596 / 危化",
+     "Clause": "危废处置待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MONP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.1,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    0.4,
+    9.5,
+    2.4
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "温湿度/有害气体监测报警"
+    },
+    "Pset_Source": {
+     "Std": "GB 50346",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

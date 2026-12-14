@@ -1,0 +1,496 @@
+{
+ "meta": {
+  "project": "PACK-58 通信机房/运营商机房",
+  "units": "m",
+  "provenance": "YD 5003-2014 通信建筑工程 / YD/T 1051 局站电源 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "TLFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    -0.15
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003-2014",
+     "Clause": "机房承重现浇; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TLW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 4.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / YD 5003",
+     "Clause": "机房耐火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TLW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 16.0,
+     "y": 0.24,
+     "z": 4.2
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TLW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.2
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TLW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 4.2
+    }
+   },
+   "placement": [
+    15.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TLRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      16.0,
+      0
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    4.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RACK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.0,
+     "y": 1.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "传输/核心网设备机柜"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003-2014",
+     "Clause": "机柜布置待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "ODF光纤配线架/DDF"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003-2014",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PS48",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 1.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    8.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "高频开关电源(-48V整流组合)"
+    },
+    "Pset_Source": {
+     "Std": "YD/T 1051-2018",
+     "Clause": "电源系统(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BATTEL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.6,
+     "y": 1.6,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    8.0,
+    4.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "蓄电池组(后备时长按等级)"
+    },
+    "Pset_Source": {
+     "Std": "YD/T 1051 / GB 50016",
+     "Clause": "后备时间/承重(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PRECAC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.4,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    12.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机房精密空调(N+1)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174借用",
+     "Clause": "显热/风量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    12.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "UPS(保障设备)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50174",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "MON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    14.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "动环监控(温湿度/漏水/电源)"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003-2014",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FIRET",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.4,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    14.5,
+    5.0,
+    1.6
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气体灭火(预作用/气溶胶)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50370借用 / GB 50116",
+     "Clause": "灭火待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BRIDGE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 13.0,
+     "y": 0.5,
+     "z": 0.3
+    }
+   },
+   "placement": [
+    1.0,
+    8.5,
+    3.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "走线架/电缆桥架(强弱电分离)"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003",
+     "Clause": "敷设待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GRDT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.6,
+     "y": 0.6,
+     "z": 0.6
+    }
+   },
+   "placement": [
+    14.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "联合接地/防雷(接地电阻)"
+    },
+    "Pset_Source": {
+     "Std": "YD 5003 / GB 50057",
+     "Clause": "接地电阻待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

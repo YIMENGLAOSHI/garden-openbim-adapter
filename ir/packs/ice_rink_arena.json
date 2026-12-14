@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "project": "PACK-59 冰上运动馆/制冰机房",
+  "units": "m",
+  "provenance": "JGJ 31-2003 体育建筑 / 制冰除湿 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "ICBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      40.0,
+      30.0
+     ],
+     [
+      0,
+      30.0
+     ]
+    ],
+    "height": 0.25
+   },
+   "placement": [
+    0,
+    0,
+    -0.25
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31-2003",
+     "Clause": "冰面基础(制冷盘管); 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "ICW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.3,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "大空间围护耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 40.0,
+     "y": 0.3,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    29.7,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 30.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.3,
+     "y": 30.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    39.7,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICZR",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 8.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    8.0,
+    0.3,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "制冰机房分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ICRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      40.0,
+      30.0
+     ],
+     [
+      0,
+      30.0
+     ]
+    ],
+    "height": 0.25
+   },
+   "placement": [
+    0,
+    0,
+    8.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板(保温防潮)",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "RINK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 30.0,
+     "y": 15.0,
+     "z": 0.2
+    }
+   },
+   "placement": [
+    10.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冰面(混凝土+加热隔冻+制冷盘管)",
+     "Temp": "冰面温度按项目(待核)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31 / 制冰规范",
+     "Clause": "冰面做法(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "IRRMACH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 4.0
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "制冷机房(氨/氟蒸发冷凝机组)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31 / GB 50072借用",
+     "Clause": "制冷量/氨安全(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DEHUM",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.5,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    30.0,
+    26.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "除湿系统(防冰面结雾, 转轮/热泵)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31 / 冰场规范",
+     "Clause": "露点控制待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "RESURF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 2.5,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    1.5,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "浇冰/整冰车库+设备"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31-2003",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BOARD",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 30.0,
+     "y": 0.2,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    10.0,
+    5.5,
+    0.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "界墙/板墙+防护玻璃"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "HEATREC",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.0,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    1.5,
+    18.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷凝热回收(融雪/生活热水)"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31 / 节能规范",
+     "Clause": "热回收待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SEAT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 28.0,
+     "y": 4.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    10.0,
+    24.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "观众席/休息/更衣"
+    },
+    "Pset_Source": {
+     "Std": "JGJ 31-2003",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "AMRISK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    1.5,
+    23.0,
+    1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "氨制冷安全(泄漏探测/事故排风/喷淋)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 28009",
+     "Clause": "氨安全(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

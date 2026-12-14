@@ -226,5 +226,17 @@
  "bess_storage_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "telecom_room": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ice_rink_arena": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "drainage_pump_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

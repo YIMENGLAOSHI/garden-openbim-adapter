@@ -1,0 +1,469 @@
+{
+ "meta": {
+  "project": "PACK-60 市政排水泵站(雨水/污水提升)",
+  "units": "m",
+  "provenance": "GB 50014-2021 室外排水 / GB 50318 城市排水 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "PMBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      14.0,
+      0
+     ],
+     [
+      14.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.3
+   },
+   "placement": [
+    0,
+    0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "集水井/泵房底板; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "PMW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 14.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "泵房/配电分隔耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PMW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 14.0,
+     "y": 0.24,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    9.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PMW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PMW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 10.0,
+     "z": 5.0
+    }
+   },
+   "placement": [
+    13.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI60",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PMRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      14.0,
+      0
+     ],
+     [
+      14.0,
+      10.0
+     ],
+     [
+      0,
+      10.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    5.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "WETWELL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 4.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    1.5,
+    2.0,
+    -3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "集水/湿井(有效容积按泵启停)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "调蓄容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SCREEN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 3.5
+    }
+   },
+   "placement": [
+    1.5,
+    7.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械格栅/粉碎型格栅"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "栅条间隙待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PUMPP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.4,
+     "y": 2.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    6.5,
+    2.0,
+    -2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "潜水排污泵(多用一备)",
+     "Q": "流量扬程按设计流量(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "泵组选型(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VALVE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 1.0,
+     "z": 1.0
+    }
+   },
+   "placement": [
+    9.5,
+    2.0,
+    1.5
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "出水压力管+止回阀+闸阀"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014-2021",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HOIST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 4.0,
+     "y": 0.4,
+     "z": 0.5
+    }
+   },
+   "placement": [
+    6.5,
+    7.0,
+    4.2
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电动葫芦/起重(泵/格栅检修)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014",
+     "Clause": "起重量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODOURP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.5,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    11.5,
+    7.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "除臭系统(加盖收集+生物/化学)"
+    },
+    "Pset_Source": {
+     "Std": "GB 14554 / GB 50014",
+     "Clause": "除臭风量待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENTP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.0,
+     "z": 1.2
+    }
+   },
+   "placement": [
+    12.0,
+    2.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "机械通风(换气/防爆)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014 / GB 50736",
+     "Clause": "换气待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLP6",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    11.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "配电/软启/变频+液位SCADA"
+    },
+    "Pset_Source": {
+     "Std": "GB 50052 / GB 50014",
+     "Clause": "监控待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "WASH3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 0.8,
+     "z": 0.8
+    }
+   },
+   "placement": [
+    1.5,
+    9.0,
+    -0.3
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "地面冲洗/格栅渣收集"
+    },
+    "Pset_Source": {
+     "Std": "GB 50014",
+     "Clause": "冲洗待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

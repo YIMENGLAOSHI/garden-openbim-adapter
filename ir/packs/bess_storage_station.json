@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-57 电化学储能电站(集装箱BESS)",
+  "units": "m",
+  "provenance": "GB 51048-2025 电化学储能电站设计 / GB/T 36547 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "BSBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0
+     ],
+     [
+      30.0,
+      18.0
+     ],
+     [
+      0,
+      18.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048-2025",
+     "Clause": "场区基础/地坪; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BSW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 7.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "中控/配电间耐火(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.0,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    22.24,
+    6.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 7.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    29.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BSROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.0,
+      7.0
+     ],
+     [
+      0,
+      7.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    22.24,
+    0.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "中控间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "BATT1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.1,
+     "y": 2.4,
+     "z": 2.9
+    }
+   },
+   "placement": [
+    1.0,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电池预制舱(磷酸铁锂, BMS/温控/消防)",
+     "Cap": "容量MWh按项目(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048-2025",
+     "Clause": "电池舱/间距(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BATT2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.1,
+     "y": 2.4,
+     "z": 2.9
+    }
+   },
+   "placement": [
+    1.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电池预制舱2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BATT3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 6.1,
+     "y": 2.4,
+     "z": 2.9
+    }
+   },
+   "placement": [
+    1.0,
+    11.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电池预制舱3"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PCS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 2.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    8.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储能变流器PCS"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 36547-2018",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TRAFO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.4,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    8.5,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "升压变压器/箱变(接入电压等级)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048 / GB 50053",
+     "Clause": "升压比待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "HVSW",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 1.6,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    12.5,
+    6.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "35kV开关柜/接入系统"
+    },
+    "Pset_Source": {
+     "Std": "GB 50053 / GB 50059",
+     "Clause": "并网待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EMSB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    23.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "EMS能量管理/监控/消防控制"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048-2025",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FIREB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    26.5,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防(舱级气溶胶/水消防+可燃探测)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048 / GB 50116",
+     "Clause": "消防配置(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STATION",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    23.5,
+    5.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "站用变/UPS/接地"
+    },
+    "Pset_Source": {
+     "Std": "GB 50052",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SPACER",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    15.5,
+    14.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防火隔墙/围堰/消防通道/安全间距"
+    },
+    "Pset_Source": {
+     "Std": "GB 51048 / GB 50016",
+     "Clause": "间距与防火(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LIGHTB",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.8,
+     "y": 0.8,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    29.2,
+    12.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "防雷接地+站区照明"
+    },
+    "Pset_Source": {
+     "Std": "GB 50057",
+     "Clause": "接地待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

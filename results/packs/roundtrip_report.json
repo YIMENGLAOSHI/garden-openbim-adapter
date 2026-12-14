@@ -214,5 +214,17 @@
  "air_separation_unit": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "fever_infectious_clinic": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "demin_water_plant": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "bess_storage_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

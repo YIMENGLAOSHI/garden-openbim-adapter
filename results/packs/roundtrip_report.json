@@ -238,5 +238,17 @@
  "drainage_pump_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "rehabilitation_center": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "fueling_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "cooling_water_station": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

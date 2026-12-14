@@ -1,0 +1,524 @@
+{
+ "meta": {
+  "project": "PACK-66 生活垃圾焚烧烟气净化系统(SNCR+半干+布袋)",
+  "units": "m",
+  "provenance": "GB 18485-2014 焚烧污染控制 / HJ 179 除尘 / HJ 563 脱硝"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "FLBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485-2014",
+     "Clause": "设备基础/防渗; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FLW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.24,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "烟气间耐火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FLW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 18.0,
+     "y": 0.24,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    11.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FLW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FLW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 12.0,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    17.76,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FLROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      18.0,
+      0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    8.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "屋面板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "SNCR",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 2.0,
+     "z": 3.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    4.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "SNCR/SCR 脱硝(尿素/氨喷射)"
+    },
+    "Pset_Source": {
+     "Std": "HJ 563 / GB 18485",
+     "Clause": "脱硝效率(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SDA",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 3.0,
+     "z": 6.5
+    }
+   },
+   "placement": [
+    4.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "半干式反应塔(消石灰浆脱酸)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485 / HJ 179",
+     "Clause": "脱酸(HCl/SO2)效率(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DRYINJ",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.5,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    4.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "干法喷射(消石灰/活性炭)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485",
+     "Clause": "喷射量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ACINJ",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.4,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    7.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "活性炭喷射(二噁英/重金属)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485-2014",
+     "Clause": "二噁英控制(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BAGHOUSE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 4.0,
+     "z": 6.0
+    }
+   },
+   "placement": [
+    9.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "布袋除尘器(覆膜滤料)"
+    },
+    "Pset_Source": {
+     "Std": "HJ 179 / GB 18485",
+     "Clause": "粉尘排放待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "IDFAN",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    15.5,
+    2.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "引风机(耐温防腐)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485",
+     "Clause": "风量待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "STACK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.8,
+     "y": 1.8,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    15.5,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Source": {
+     "Std": "GB 18485-2014",
+     "Clause": "烟囱高度待核",
+     "Evidence": "needs-verification"
+    },
+    "Pset_Equipment": {
+     "Item": "烟囱(高度按环评)"
+    }
+   }
+  },
+  {
+   "id": "CEMS",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.0,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    9.5,
+    2.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "烟气在线监测CEMS(HCl/SO2/NOx/粉尘/二噁英)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485 / HJ 75",
+     "Clause": "监测因子与限值(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ASH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.5,
+     "y": 1.8,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    4.5,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "飞灰/消石灰收集(固化/危废)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485 / GB 50854",
+     "Clause": "飞灰危废处置(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SLURRY",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.6,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    7.5,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "浆液制备/供水(消石灰)"
+    },
+    "Pset_Source": {
+     "Std": "GB 18485",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DCSF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.2,
+     "z": 2.4
+    }
+   },
+   "placement": [
+    10.5,
+    9.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "DCS控制/烟气净化联锁"
+    },
+    "Pset_Source": {
+     "Std": "HJ 179",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  }
+ ]
+}

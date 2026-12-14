@@ -250,5 +250,17 @@
  "cooling_water_station": {
   "roundtrip": "通过",
   "fails": []
+ },
+ "ground_source_heat_pump": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "ring_main_unit_station": {
+  "roundtrip": "通过",
+  "fails": []
+ },
+ "incineration_flue_gas": {
+  "roundtrip": "通过",
+  "fails": []
  }
 }

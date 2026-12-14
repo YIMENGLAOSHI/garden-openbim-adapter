@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "project": "PACK-50 消防控制室",
+  "units": "m",
+  "provenance": "GB 25506-2010 消防控制室 / GB 50116-2013 / GB 50016"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "FCFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      8.0,
+      0
+     ],
+     [
+      8.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.1
+   },
+   "placement": [
+    0,
+    0,
+    -0.1
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 25506-2010",
+     "Clause": "地面; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FCW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.2,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "控制室2h防火分隔(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FCW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 8.0,
+     "y": 0.2,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    5.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FCW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 6.0,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FCW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.2,
+     "y": 6.0,
+     "z": 3.4
+    }
+   },
+   "placement": [
+    7.8,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FCRS",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      8.0,
+      0
+     ],
+     [
+      8.0,
+      6.0
+     ],
+     [
+      0,
+      6.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0,
+    0,
+    3.4
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "FACP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.7,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "火灾报警控制器(联动型)"
+    },
+    "Pset_Source": {
+     "Std": "GB 25506 / GB 50116",
+     "Clause": "报警联动(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GRAPH",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.7,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    3.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防图形显示装置/联动控制台"
+    },
+    "Pset_Source": {
+     "Std": "GB 25506-2010",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PHONE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    1.0,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防专用电话总机"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116-2013",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "BROADCAST",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    3.0,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "应急广播主机(强制切换)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116 / GB 50016",
+     "Clause": "广播待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "POWERMON",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.6,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    5.0,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "消防电源监控+配电(双电源)"
+    },
+    "Pset_Source": {
+     "Std": "GB 25506-2010",
+     "Clause": "电源监测(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "UPS2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    5.0,
+    3.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "UPS/备用电源(控制室)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50116",
+     "Clause": "持续供电待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXIT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.15,
+     "z": 2.1
+    }
+   },
+   "placement": [
+    0.2,
+    4.8,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "疏散门(直通室外/安全出口)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016 / GB 25506",
+     "Clause": "直通出口要求(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DESK",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.4,
+     "y": 0.8,
+     "z": 0.9
+    }
+   },
+   "placement": [
+    6.5,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "24h值班台/记录/管理制度"
+    },
+    "Pset_Source": {
+     "Std": "GB 25506",
+     "Clause": "设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "ACHV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 0.8,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    6.5,
+    1.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "空调通风"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  }
+ ]
+}

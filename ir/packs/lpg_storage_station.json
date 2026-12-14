@@ -1,0 +1,525 @@
+{
+ "meta": {
+  "project": "PACK-51 液化石油气LPG储配站",
+  "units": "m",
+  "provenance": "GB 51142-2015 液化石油气供应工程 / GB 50028 / GB 50058"
+ },
+ "storeys": [
+  {
+   "id": "L1",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "LGBASE",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      26.0,
+      0
+     ],
+     [
+      26.0,
+      16.0
+     ],
+     [
+      0,
+      16.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0,
+    0,
+    -0.2
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142-2015",
+     "Clause": "站区地坪/基础; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "LGW1",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 7.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    18.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "灌瓶间/实瓶库防爆墙(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LGW2",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.76,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    18.24,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LGW3",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 7.76,
+     "y": 0.24,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    18.24,
+    6.76,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LGW4",
+   "ifc_class": "IfcWall",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.24,
+     "y": 7.0,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    26.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI200",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "LGROOF",
+   "ifc_class": "IfcSlab",
+   "storey": "L1",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      7.76,
+      0
+     ],
+     [
+      7.76,
+      7.0
+     ],
+     [
+      0,
+      7.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    18.24,
+    0.0,
+    4.5
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "灌瓶间顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "TANK1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.5,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    1.5,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "LPG储罐(球罐/卧罐)",
+     "P": "设计压力/容积按规模(待核)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142 / TSG 21",
+     "Clause": "储罐压力容积(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "TANK2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.5,
+     "y": 3.5,
+     "z": 4.5
+    }
+   },
+   "placement": [
+    6.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "LPG储罐2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FILL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 3.0,
+     "y": 2.5,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    19.0,
+    1.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "灌装机(瓶秤/灌鹤)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142-2015",
+     "Clause": "灌装能力待核",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COMP3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 2.0,
+     "y": 1.6,
+     "z": 2.0
+    }
+   },
+   "placement": [
+    11.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "烃泵/压缩机(装卸)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VAP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    14.0,
+    3.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "气化器(若需)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "ODOUR2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 1.2,
+     "z": 1.8
+    }
+   },
+   "placement": [
+    11.0,
+    6.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "加臭装置"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142",
+     "Clause": "加臭待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "FULLSTORE",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 5.0,
+     "y": 2.0,
+     "z": 2.6
+    }
+   },
+   "placement": [
+    20.0,
+    4.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "实瓶库/空瓶库(分区)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142-2015",
+     "Clause": "瓶库分区/间距(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "GASDET2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.4
+    }
+   },
+   "placement": [
+    17.5,
+    0.4,
+    3.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "可燃气体探测+紧急切断联锁"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142 / GB 50116",
+     "Clause": "探测切断待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SPRAY2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.2,
+     "y": 1.2,
+     "z": 1.6
+    }
+   },
+   "placement": [
+    1.5,
+    8.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "储罐水喷淋冷却"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142",
+     "Clause": "消防冷却待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "VENTPIPE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 0.5,
+     "y": 0.5,
+     "z": 8.0
+    }
+   },
+   "placement": [
+    25.5,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "放散管(高点)"
+    },
+    "Pset_Source": {
+     "Std": "GB 51142",
+     "Clause": "放散高度待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CTRLP5",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "L1",
+   "geom": {
+    "kind": "box",
+    "dims": {
+     "x": 1.6,
+     "y": 0.8,
+     "z": 2.2
+    }
+   },
+   "placement": [
+    24.0,
+    8.5,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "控制计量/防爆电气/SCADA"
+    },
+    "Pset_Source": {
+     "Std": "GB 50058-2014",
+     "Clause": "防爆区域划分(条文待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

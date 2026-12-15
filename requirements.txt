@@ -1,0 +1,7 @@
+# Runtime dependency for the IFC round-trip tooling (tools/roundtrip.py,
+# tools/ir_to_ifc.py). Conservative lower bound; not pinned to an exact version.
+#
+# NOTE: tools/dynamo_import.py additionally needs `pythonnet`/`clr` and the
+# Autodesk Revit API, which are Windows-only and cannot be installed on the
+# Linux CI runner. Those paths are NOT_VERIFIED on Linux.
+ifcopenshell>=0.7

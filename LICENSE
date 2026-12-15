@@ -1,1 +1,51 @@
-MIT（代码）/ CC BY 4.0（文档）
+本仓库按内容类型采用双许可（dual license）。以下两段分别说明各自适用范围。
+
+代码部分 —— MIT License
+适用范围：源代码、脚本与测试等代码内容
+==============================================================================
+
+MIT License
+
+Copyright (c) 2026 yimeng2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+
+第一部分：文档与模板 —— CC BY 4.0
+适用范围：README、docs/ 等文档内容
+==============================================================================
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 yimeng2026
+
+本作品采用 Creative Commons Attribution 4.0 International（CC BY 4.0）许可。
+依据该许可，您可以自由地共享（以任何媒介或格式复制、发行本作品）与改编
+（重塑、转换或以本作品为基础进行创作），包括用于商业目的。
+
+署名要求：您必须给出适当的署名，提供指向本许可的链接，并说明是否作出了
+修改。署名应保留作者 "yimeng2026" 及来源仓库信息，且不得以任何方式暗示
+许可人为您或您的使用背书。您不得附加法律条款或技术措施，从法律上限制
+他人做本许可所允许的事情。
+
+完整法律条款（canonical）：
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-4.0

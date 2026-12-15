@@ -30,9 +30,33 @@
 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 判定五态口径 |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
 
-## 目录
-`ir/`（schema+示例）· `tools/`（校验器/自测）· `docs/`（立项/适配矩阵/往返协议）· `ledger/`
+## 目录说明
 
+| 目录 | 用途 |
+|---|---|
+| `ir/` | 最小语义 IR：`schema.json`、`examples/` 演示模型、`packs/` 75 套工程模块 |
+| `tools/` | IR 校验、IR→IFC、IR→Revit C#、IFC 往返与三方一致性比较 |
+| `ids/` | IDS 规格（IfcTester 交付标准） |
+| `results/` | 生成的 IFC、IDS 报告、往返报告（产物，不手改） |
+| `docs/` | 立项说明书、后端适配矩阵、往返审计协议、PACKS 与批次结果 |
+| `ledger/` | 往返 / IDS 判定台账 |
+
+## 复现命令
+
+```bash
+# IR 校验器自测 + Revit C# 生成器自测
+python3 tools/ir_validate.py --selftest
+python3 tools/ir_to_revit_csharp.py --selftest
+
+# IR→IFC 与往返比较需要 ifcopenshell
+python3 -m pip install -r requirements.txt
+python3 tools/ir_to_ifc.py ir/examples/demo_3storey.json /tmp/demo.ifc
+python3 tools/roundtrip.py ir/examples/demo_3storey.json /tmp/demo.ifc
+```
+
+**未在本机验证**：
+- `tools/ir_to_ifc.py`、`tools/roundtrip.py`、`tools/revit_roundtrip.py` 依赖 `ifcopenshell`，本机未安装，**未在本机验证**（CI 装依赖后也只做导入冒烟与 `ir_validate --selftest`）。
+- `tools/dynamo_import.py` 依赖 Windows + Revit API（`clr` / pythonnet），Linux 无法运行，记 **NOT_VERIFIED**。
 
 ## 进度
 - S0 IR schema v0 + 校验器 ✅（CI）

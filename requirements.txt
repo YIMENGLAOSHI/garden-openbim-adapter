@@ -4,4 +4,4 @@
 # NOTE: tools/dynamo_import.py additionally needs `pythonnet`/`clr` and the
 # Autodesk Revit API, which are Windows-only and cannot be installed on the
 # Linux CI runner. Those paths are NOT_VERIFIED on Linux.
-ifcopenshell>=0.7
+ifcopenshell>=0.9.0.post1

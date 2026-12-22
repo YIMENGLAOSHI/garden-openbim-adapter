@@ -1,0 +1,34 @@
+{
+ "schema": "garden-receipt/v0",
+ "record_id": "S6-ADP",
+ "date": "2026-12-22",
+ "project": "garden-openbim-adapter",
+ "batch": "S6-ADP",
+ "operator": "QwenWork(author-directed)",
+ "ir_meta": {
+  "project": "demo-3storey",
+  "units": "m",
+  "provenance": "garden-openbim-adapter S0 selftest"
+ },
+ "files": [
+  {
+   "path": "ir/examples/demo_3storey.json",
+   "sha256": "248f2b3b10d1cc7aba7dd9d0c87e1c69081c24bf1b38ac9e583010f477aa271d",
+   "bytes": 1615
+  },
+  {
+   "path": "tools/slicer_adapter.py",
+   "sha256": "bb982b3acbe5a6ade9a8036fc732de7d8fde9073a0e79b2840f199cb749ebf75",
+   "bytes": 5078
+  },
+  {
+   "path": "tools/quote_adapter.py",
+   "sha256": "b90b663be37304bbb45ee55845cb7e907cc1dd944462aa6c1c6854da6e448495",
+   "bytes": 6153
+  }
+ ],
+ "verdict": "通过",
+ "evidence_level": "machine_checked",
+ "r4_disclaimer": "flag is a triage request, not a verdict of misconduct",
+ "notes": "slicer 4/4 (Orca 2.5.4 detected, headless profile gap declared NOT_VERIFIED); quote 8/8 (SandboxVendor deterministic + JLCPCB credential-gated skeleton, no fabrication)"
+}

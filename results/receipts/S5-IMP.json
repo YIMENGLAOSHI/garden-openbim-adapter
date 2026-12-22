@@ -1,0 +1,34 @@
+{
+ "schema": "garden-receipt/v0",
+ "record_id": "S5-IMP",
+ "date": "2026-12-22",
+ "project": "garden-openbim-adapter",
+ "batch": "S5-IMP",
+ "operator": "QwenWork(author-directed)",
+ "ir_meta": {
+  "project": "PACK-11 制冷机房/冷冻站(电制冷 2用1备)",
+  "units": "m",
+  "provenance": "GB 50736-2012 暖通空调设计规范 / GB 50016 / GB/T 9237 制冷安全技术"
+ },
+ "files": [
+  {
+   "path": "ir/packs/chiller_plant_room.json",
+   "sha256": "97e7b9a9de3decc2d93c64625460a0f9dfef6bda5ebf148be712d3284f5a93c8",
+   "bytes": 11203
+  },
+  {
+   "path": "results/import_sweep.json",
+   "sha256": "ea257781d0783497aae9cd5dc711f144fa09985c201da1168c3ab22a602db6a9",
+   "bytes": 114
+  },
+  {
+   "path": "results/import_chiller_roundtrip.json",
+   "sha256": "03e67038d410dedf2636e3c19e404009e1964c7f2ba0ff0faa27247eba07fe55",
+   "bytes": 14082
+  }
+ ],
+ "verdict": "通过",
+ "evidence_level": "machine_checked",
+ "r4_disclaimer": "flag is a triage request, not a verdict of misconduct",
+ "notes": "input layer: IFC/DXF/STL/OBJ/3MF to IR; 75/75 packs exact id-match; proxy-loss bug caught+fixed+fixture"
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "garden-receipt/v0",
+ "record_id": "S4-EXP",
+ "date": "2026-12-22",
+ "project": "garden-openbim-adapter",
+ "batch": "S4-EXP",
+ "operator": "QwenWork(author-directed)",
+ "ir_meta": {
+  "project": "demo-3storey",
+  "units": "m",
+  "provenance": "garden-openbim-adapter S0 selftest"
+ },
+ "files": [
+  {
+   "path": "ir/examples/demo_3storey.json",
+   "sha256": "248f2b3b10d1cc7aba7dd9d0c87e1c69081c24bf1b38ac9e583010f477aa271d",
+   "bytes": 1615
+  },
+  {
+   "path": "results/demo_3storey.dxf",
+   "sha256": "75e63ba1daff81ee55c7eef4a147a4b7f586be0c9a54dbd78e371d59504ed053",
+   "bytes": 1118
+  }
+ ],
+ "verdict": "通过",
+ "evidence_level": "machine_checked",
+ "r4_disclaimer": "flag is a triage request, not a verdict of misconduct",
+ "notes": "IR->DXF R12 + evidence receipt (P0); unit-tracked INSUNITS"
+}

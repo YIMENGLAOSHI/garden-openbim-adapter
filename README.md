@@ -12,7 +12,7 @@
 |---|---|---|
 | T0 通用 | **IFC（IfcOpenShell）** | 写一次，覆盖 Bonsai / FreeCAD / Solibri / That Open Engine(web) / Blender——它们都原生读 IFC |
 | T1 保真 | **Revit API（C#）** | 商业管线现实标准；Revit↔IFC 复杂几何有文档化损耗，故需原生通道 |
-| T2 枢纽 | **Speckle（可选）** | 集线器式扇出，替代逐工具适配 |
+| T2 枢纽 | **Speckle（规划中，未实现）** | 集线器式扇出，替代逐工具适配；2026.9 起需走 `operations.receive3`/BundleBuilder。**当前代码无实现**，挂账见 `ledger/ledger.csv` GAP-SPECKLE |
 | ✗ 反模式 | 直接写 bpy/GDL/各工具私有 API | 维护陷阱；IFC 存在的意义就是避免它 |
 
 **可证伪判据（本线的研究内核）**：

@@ -35,7 +35,7 @@
 | 目录 | 用途 |
 |---|---|
 | `ir/` | 最小语义 IR：`schema.json`、`examples/` 演示模型、`packs/` 75 套工程模块 |
-| `tools/` | IR 校验、IR→IFC、IR→Revit C#、IFC 往返与三方一致性比较 |
+| `tools/` | IR 校验、**IR←外部格式导入（ir_import：IFC/DXF/STL/OBJ/3MF/GLB/PLY，零依赖）**、IR→IFC、IR→Revit C#、IR→DXF、IFC 往返与三方一致性比较、终端协议适配（contracts/receipt/device_adapter） |
 | `ids/` | IDS 规格（IfcTester 交付标准） |
 | `results/` | 生成的 IFC、IDS 报告、往返报告（产物，不手改） |
 | `docs/` | 立项说明书、后端适配矩阵、往返审计协议、PACKS 与批次结果 |
@@ -52,17 +52,38 @@ python3 tools/ir_to_revit_csharp.py --selftest
 python3 -m pip install -r requirements.txt
 python3 tools/ir_to_ifc.py ir/examples/demo_3storey.json /tmp/demo.ifc
 python3 tools/roundtrip.py ir/examples/demo_3storey.json /tmp/demo.ifc
+
+# 输入层（零依赖，本机全绿）
+python3 tools/ir_import.py selftest
+python3 tools/ir_import.py results/packs/chiller_plant_room.ifc /tmp/back.json
 ```
 
 **未在本机验证**：
 - `tools/ir_to_ifc.py`、`tools/roundtrip.py`、`tools/revit_roundtrip.py` 依赖 `ifcopenshell`，本机未安装，**未在本机验证**（CI 装依赖后也只做导入冒烟与 `ir_validate --selftest`）。
 - `tools/dynamo_import.py` 依赖 Windows + Revit API（`clr` / pythonnet），Linux 无法运行，记 **NOT_VERIFIED**。
 
+## 输入层（源头格式，零依赖）
+
+`tools/ir_import.py` 把"只出不进"的 IR 核补上进料口，**不依赖 ifcopenshell**：
+
+| 格式 | 还原为 | 边界（缺失即声明） |
+|---|---|---|
+| `.ifc`（本仓 ir_to_ifc 子集） | extrusion 元素 + 楼层 + placement + psets | CSG/B样条/NURBS → 计入 `NOT_SUPPORTED`，不近似 |
+| `.dxf`（R12 闭合 POLYLINE） | extrusion（高度为申报的合成参数） | 2D 源不含高度；LINE/ARC/CIRCLE 记 issues |
+| `.stl` / `.obj` / `.3mf` | 单 `mesh_ref` 元素 + bbox/计数/sha256 | **不假装转 B-rep**（is_parametric_brep=False） |
+| `.glb`（glTF 2 二进制） | 每 mesh 一个 `mesh_ref`（POSITION accessor 直读） | 材质/动画 NOT_PARSED，只取几何 |
+| `.ply`（ascii / binary_little_endian） | `mesh_ref` 点集+面数 | 头无单位→如实 `undeclared`；big_endian NOT_SUPPORTED |
+
+每条 IR 的 `meta.provenance` 带源文件 sha256。实证：75 套 pack 的 IFC 全量回读
+**逐元素 id 精确匹配 75/75（1,252 构件，0 降级，~300 文件/秒）**，见 `results/import_sweep.json`；
+IR→DXF→IR' 足迹面积闭环与 proxy 类不静默丢失均已固化为自检夹具（22/22）。
+
 ## 进度
 - S0 IR schema v0 + 校验器 ✅（CI）
 - S1 IR→IFC 往返一致 ✅ 判定=通过（4/4 精确；demo.ifc 已修正 IFC4 关系属性顺序）
 - S2 IDS 合规（IfcTester）✅ 判定=通过（2/2 规格 0 fail；并抓出 S1 挂层关系反向的隐藏 bug）
 - S3 IR→Revit C# 生成器 ✅ 自测通过；**Revit 端执行待教育版安装**（判据已预注册，另立批次）
+- S5-IMP 输入层（IFC/DXF/STL/OBJ/3MF/GLB/PLY→IR，零依赖 7 格式）✅ 判定=通过（75/75 包逐元素 id 精确匹配，1,252 构件，0 降级；交叉核对抓出并修复 proxy 静默丢失，固化为夹具；自检 22/22）
 
 ## 应用包（75 套市场稀缺工程模块包）
 - [docs/PACKS.md](docs/PACKS.md)：20ft、消防水泵房、10、数据中心微模块、公共电动汽车充电站、I级洁净手术室模块、间接连接换热站、医用气体站、柴油发电机房、燃气锅炉房、制冷机房、静脉用药调配中心、医院消毒供应中心、污水处理站、UPS、内镜清洗消毒中心、生活给水加压泵房、防烟排烟风机房、检验科、曳引式电梯机房、城镇燃气门站、血液透析中心、压缩空气站、光伏发电站逆变器、建筑雨水收集回用机房、医疗废物暂存与处置间、气体灭火钢瓶间、消防应急照明与疏散、35、医用织物洗涤中心、地下汽车库、理化实验室通风柜、游泳池循环水处理机房、口腔门诊诊室、医药、职工食堂热加工间、输血科、消防高位水箱间、档案馆、数据中心液冷、加氢站、生活垃圾转运站、给水处理厂、冷链物流配送中心、机械式立体停车库、医院放射治疗中心、电子、城市综合管廊、高压氧医学中心、消防控制室、液化石油气、大型商业厨房排油烟净化系统、垃圾填埋场渗滤液处理站、深冷空分制氧制氮装置、发热门诊、工业锅炉补给水除盐水处理、电化学储能电站、通信机房、冰上运动馆、市政排水泵站、康复医学中心、汽车加油加气合建站、工业循环冷却水站、地源热泵机房、10kV、生活垃圾焚烧烟气净化系统、医院重症监护病房、地铁地下车站设备管理区、数据中心、医院产房、地铁车辆段、数据中心冷源站、制药、医院病理科、制药纯化水，75 套可审计 IFC（往返+IDS 双绿，参数全带证据分级）

@@ -1,0 +1,947 @@
+{
+ "meta": {
+  "project": "imported-from-ifc",
+  "units": "m",
+  "provenance": "ir_import IFC sha256=0e8bb5806c5bdfcad51611442ba3342e474387180934cac4c8292aae36abbb4f subset=extruded-prisms"
+ },
+ "storeys": [
+  {
+   "id": "S_22",
+   "elevation": 0.0,
+   "name": "Level 01"
+  }
+ ],
+ "elements": [
+  {
+   "id": "CFLS",
+   "ifc_class": "IfcSlab",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      18.0,
+      0.0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "height": 0.15
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "机房基座; 尺寸=设计输入",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CW1a",
+   "ifc_class": "IfcWall",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      6.0,
+      0.0
+     ],
+     [
+      6.0,
+      0.24
+     ],
+     [
+      0.0,
+      0.24
+     ]
+    ],
+    "height": 5.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "GB 50016",
+     "Clause": "机房与其他部位分隔(待核); 门洞留设备搬运",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW1b",
+   "ifc_class": "IfcWall",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      10.0,
+      0.0
+     ],
+     [
+      10.0,
+      0.24
+     ],
+     [
+      0.0,
+      0.24
+     ]
+    ],
+    "height": 5.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW2",
+   "ifc_class": "IfcWall",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      18.0,
+      0.0
+     ],
+     [
+      18.0,
+      0.24
+     ],
+     [
+      0.0,
+      0.24
+     ]
+    ],
+    "height": 5.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW3",
+   "ifc_class": "IfcWall",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.24,
+      0.0
+     ],
+     [
+      0.24,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "height": 5.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CW4",
+   "ifc_class": "IfcWall",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.24,
+      0.0
+     ],
+     [
+      0.24,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "height": 5.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_WallCommon": {
+     "FireRating": "EI120",
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRS",
+   "ifc_class": "IfcSlab",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      18.0,
+      0.0
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_SlabCommon": {
+     "LoadBearing": "TRUE"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "顶板",
+     "Evidence": "design-input"
+    }
+   }
+  },
+  {
+   "id": "CHR1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      2.2
+     ],
+     [
+      0.0,
+      2.2
+     ]
+    ],
+    "height": 2.6
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电制冷冷水机组(常用1)",
+     "Cap": "按冷负荷选型(典型400RT)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "机组容量台数(条文待核)",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHR2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      2.2
+     ],
+     [
+      0.0,
+      2.2
+     ]
+    ],
+    "height": 2.6
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "电制冷冷水机组(常用2)"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHR3",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      2.2
+     ],
+     [
+      0.0,
+      2.2
+     ]
+    ],
+    "height": 2.6
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "备用冷水机组"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "备用(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHWP1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.2,
+      0.0
+     ],
+     [
+      1.2,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷冻水泵(2用1备)"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CHWP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.2,
+      0.0
+     ],
+     [
+      1.2,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷冻水泵2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWP1",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.2,
+      0.0
+     ],
+     [
+      1.2,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷却水泵"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CWP2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.2,
+      0.0
+     ],
+     [
+      1.2,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "冷却水泵2"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "DIV",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "分水器"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "COL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.0
+     ],
+     [
+      5.0,
+      0.9
+     ],
+     [
+      0.0,
+      0.9
+     ]
+    ],
+    "height": 1.5
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "集水器"
+    },
+    "Pset_Source": {
+     "Std": "同上",
+     "Clause": "典型",
+     "Evidence": "typical-needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXP",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.2,
+      0.0
+     ],
+     [
+      1.2,
+      1.2
+     ],
+     [
+      0.0,
+      1.2
+     ]
+    ],
+    "height": 2.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "定压补水/膨胀罐"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "定压(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "SOFT",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.4,
+      0.0
+     ],
+     [
+      1.4,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "height": 1.8
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "软化水装置"
+    },
+    "Pset_Source": {
+     "Std": "GB 50736-2012",
+     "Clause": "水质(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "PANEL",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.0
+     ],
+     [
+      2.0,
+      0.6
+     ],
+     [
+      0.0,
+      0.6
+     ]
+    ],
+    "height": 2.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "群控/配电柜"
+    },
+    "Pset_Source": {
+     "Std": "GB 50054",
+     "Clause": "待核",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "EXF",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ],
+     [
+      0.8,
+      0.6
+     ],
+     [
+      0.0,
+      0.6
+     ]
+    ],
+    "height": 1.0
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "事故排风(氨/制冷剂泄漏联动)"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 9237 / GB 50019",
+     "Clause": "事故通风(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CO",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.15,
+      0.0
+     ],
+     [
+      0.15,
+      0.15
+     ],
+     [
+      0.0,
+      0.15
+     ]
+    ],
+    "height": 0.2
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "制冷剂泄漏探测"
+    },
+    "Pset_Source": {
+     "Std": "GB/T 9237",
+     "Clause": "探测报警(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  },
+  {
+   "id": "CRANE2",
+   "ifc_class": "IfcBuildingElementProxy",
+   "storey": "S_22",
+   "geom": {
+    "kind": "extrusion",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      12.0,
+      0.0
+     ],
+     [
+      12.0,
+      0.3
+     ],
+     [
+      0.0,
+      0.3
+     ]
+    ],
+    "height": 0.45
+   },
+   "placement": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "psets": {
+    "Pset_Equipment": {
+     "Item": "检修吊杆",
+     "Cap": "最大设备1.2倍(待核)"
+    },
+    "Pset_Source": {
+     "Std": "工程惯例",
+     "Clause": "吊点(待核)",
+     "Evidence": "needs-verification"
+    }
+   }
+  }
+ ]
+}

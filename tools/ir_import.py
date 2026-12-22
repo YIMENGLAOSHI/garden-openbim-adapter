@@ -10,6 +10,8 @@
   STL (.stl)  → IR   ASCII/二进制三角网格 → 单个 mesh_ref 元素（bbox+计数+sha256）。
   OBJ (.obj)  → IR   v/f → mesh_ref。
   3MF (.3mf)  → IR   zip+xml → mesh_ref。
+  GLB (.glb)  → IR   glTF2 二进制容器 POSITION accessor 直读 → mesh_ref（材质/动画 NOT_PARSED）。
+  PLY (.ply)  → IR   ascii / binary_little_endian → mesh_ref 点集（big_endian NOT_SUPPORTED）。
 
 网格类一律登记为 mesh_ref（is_parametric_brep=False），绝不假装转成 B-rep——
 "缺失即声明"纪律。每个 IR 的 meta.provenance 记录源格式与源文件 sha256。
@@ -28,7 +30,7 @@ import sys
 import zipfile
 import xml.etree.ElementTree as ET
 
-SUPPORTED = (".ifc", ".stl", ".obj", ".3mf", ".dxf")
+SUPPORTED = (".ifc", ".stl", ".obj", ".3mf", ".dxf", ".glb", ".ply")
 
 
 def _sha(path):
@@ -491,12 +493,181 @@ def dxf_to_ir(path, height=3.0):
             "storeys": storeys, "elements": elements}
 
 
+_COMP = {5120: "b", 5121: "B", 5122: "h", 5123: "H", 5124: "i", 5125: "I", 5126: "f"}
+_TUP = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4}
+
+
+def glb_to_ir(path):
+    """glTF 二进制容器 → mesh_ref（stdlib struct 解 POSITION accessor）。
+    glTF 单位约定为米；不解析材质/动画，只取几何。"""
+    import struct
+    raw = open(path, "rb").read()
+    if len(raw) < 12 or raw[:4] != b"glTF":
+        raise ValueError("not a GLB (magic)")
+    ver, total = struct.unpack("<2I", raw[4:12])
+    off, gj, binch = 12, None, b""
+    while off + 8 <= len(raw):
+        clen, ctype = struct.unpack("<2I", raw[off:off + 8])
+        off += 8
+        chunk = raw[off:off + clen]
+        off += clen
+        if ctype == 0x4E4F536A:            # 'JSON'
+            gj = json.loads(chunk.decode("utf-8"))
+        elif ctype == 0x004E4942:          # 'BIN\0'
+            binch = chunk
+    if not gj or "meshes" not in gj:
+        raise ValueError("GLB: no JSON mesh chunk")
+    acc = gj.get("accessors", [])
+    bviews = gj.get("bufferViews", [])
+    elements = []
+    for mi, mesh in enumerate(gj["meshes"]):
+        verts = []
+        ntris = 0
+        bx = [[1e30] * 3, [-1e30] * 3]
+        for prim in mesh.get("primitives", []):
+            pi = prim.get("attributes", {}).get("POSITION")
+            if pi is None:
+                continue
+            a = acc[pi]
+            bv = bviews[a["bufferView"]]
+            fmt = _COMP[a.get("componentType", 5126)]
+            ncomp = _TUP.get(a.get("type", "VEC3"), 3)
+            base = bv.get("byteOffset", 0) + a.get("byteOffset", 0)
+            stride = bv.get("byteStride") or ncomp * struct.calcsize(fmt)
+            for k in range(a["count"]):
+                p = struct.unpack_from("<" + fmt * ncomp, binch, base + k * stride)
+                pt = [float(p[0]), float(p[1]), float(p[2] if ncomp >= 3 else 0.0)]
+                verts.append(pt); _bbox_update(bx, pt)
+            ii = prim.get("indices")
+            if ii is not None:
+                ntris += acc[ii]["count"] // 3
+        if not verts:
+            continue
+        nm = (mesh.get("name") or "mesh_%d" % mi).replace(" ", "_")
+        el = _mesh_element(nm, path, len(verts), ntris, bx)
+        el["storey"] = "S_0"
+        el["geom"]["ref"] = "%s#%s" % (os.path.basename(path), nm)
+        elements.append(el)
+    if not elements:
+        raise ValueError("empty GLB")
+    ir = {"meta": {"project": "imported-glb", "units": "m",
+                   "provenance": "ir_import GLB sha256=%s (mesh_ref, geometry only; "
+                   "materials/animations NOT_PARSED)" % _sha(path)},
+          "storeys": [{"id": "S_0", "elevation": 0.0, "name": "Level_0"}],
+          "elements": elements}
+    return ir
+
+
+_PLY_T = {"char": "b", "int8": "b", "uchar": "B", "uint8": "B",
+          "short": "h", "int16": "h", "ushort": "H", "uint16": "H",
+          "int": "i", "int32": "i", "uint": "I", "uint32": "I",
+          "float": "f", "float32": "f", "double": "d", "float64": "d"}
+
+
+def ply_to_ir(path):
+    """PLY（ascii / binary_little_endian）→ mesh_ref 点集/网格登记。
+    binary_big_endian 显式 NOT_SUPPORTED，不字节序猜测。"""
+    import struct
+    raw = open(path, "rb").read()
+    if not raw.startswith(b"ply"):
+        raise ValueError("not a PLY")
+    idx = raw.find(b"end_header")
+    if idx < 0:
+        raise ValueError("PLY: no end_header")
+    head = raw[:idx].decode("ascii", "replace")
+    body_off = raw.find(b"\n", idx) + 1
+    fmt = "ascii"
+    elems = []          # (name, count, [(ptype, pname)])
+    cur = None
+    for line in head.splitlines():
+        t = line.split()
+        if not t:
+            continue
+        if t[0] == "format":
+            fmt = t[1]
+        elif t[0] == "element":
+            cur = (t[1], int(t[2]), [])
+            elems.append(cur)
+        elif t[0] == "property" and cur is not None:
+            if t[1] == "list":
+                # property list <count_type> <value_type> <name>
+                nm = t[4] if len(t) >= 5 else "list"
+                cur[2].append(("list", t[2], t[3], nm))
+            else:
+                cur[2].append(("val", t[1], t[2]))
+    if fmt == "binary_big_endian":
+        raise ValueError("PLY binary_big_endian NOT_SUPPORTED (declared, not guessed)")
+    verts, ntris = [], 0
+    bx = [[1e30] * 3, [-1e30] * 3]
+    if fmt == "ascii":
+        tok = raw[body_off:].decode("ascii", "replace").split()
+        p = 0
+        for ename, cnt, props in elems:
+            for _ in range(cnt):
+                vals = {}
+                xyzi = {}
+                for kind, a, b, *rest in props:
+                    if kind == "val":
+                        vals[b] = float(tok[p]); p += 1
+                        if b in ("x", "y", "z"):
+                            xyzi[b] = vals[b]
+                    else:  # list: a=count_type b=value_type rest[0]=name
+                        n = int(float(tok[p])); p += 1
+                        vals[rest[0]] = [tok[p + k] for k in range(n)]
+                        p += n
+                if ename.lower() == "vertex" and len(xyzi) == 3:
+                    pt = [xyzi["x"], xyzi["y"], xyzi["z"]]
+                    verts.append(pt); _bbox_update(bx, pt)
+                if ename.lower() == "face" and "vertex_indices" in vals:
+                    ntris += max(0, len(vals["vertex_indices"]) - 2)
+    elif fmt == "binary_little_endian":
+        off = body_off
+        for ename, cnt, props in elems:
+            for _ in range(cnt):
+                vals = {}
+                xyzi = {}
+                for kind, a, b, *rest in props:
+                    if kind == "val":
+                        f = _PLY_T[a]
+                        v = struct.unpack_from("<" + f, raw, off)[0]
+                        off += struct.calcsize("<" + f)
+                        vals[b] = float(v)
+                        if b in ("x", "y", "z"):
+                            xyzi[b] = float(v)
+                    else:
+                        cf = _PLY_T[a]
+                        n = struct.unpack_from("<" + cf, raw, off)[0]
+                        off += struct.calcsize("<" + cf)
+                        vf = _PLY_T[b]
+                        vals[rest[0]] = struct.unpack_from("<" + vf * n, raw, off) if n else ()
+                        off += n * struct.calcsize("<" + vf)
+                if ename.lower() == "vertex" and len(xyzi) == 3:
+                    pt = [xyzi["x"], xyzi["y"], xyzi["z"]]
+                    verts.append(pt); _bbox_update(bx, pt)
+                if ename.lower() == "face":
+                    for key in ("vertex_indices", "vertex_indexes", "list"):
+                        if key in vals:
+                            ntris += max(0, len(vals[key]) - 2)
+                            break
+    else:
+        raise ValueError("PLY format '%s' NOT_SUPPORTED" % fmt)
+    if not verts:
+        raise ValueError("empty PLY")
+    name = os.path.splitext(os.path.basename(path))[0]
+    el = _mesh_element(name, path, len(verts), ntris, bx)
+    return _wrap_mesh(path, el, "undeclared")   # PLY 头不声明单位——如实写 undeclared
+
+
 def to_ir(path):
     ext = os.path.splitext(path)[1].lower()
     if ext == ".ifc":
         return ifc_to_ir(path)
     if ext == ".dxf":
         return dxf_to_ir(path)
+    if ext == ".glb":
+        return glb_to_ir(path)
+    if ext == ".ply":
+        return ply_to_ir(path)
     if ext == ".obj":
         return obj_to_ir(path)
     if ext == ".stl":
@@ -572,6 +743,61 @@ def selftest():
         assert irm["meta"]["units"] == "millimeter"
         assert irm["elements"][0]["psets"]["imported_mesh"]["bbox_max"][0] == 2.0
 
+        # GLB: 合成单位立方体（8 顶点 POSITION + 36 索引）
+        import struct as st
+        verts = [(x, y, z) for x in (0, 1) for y in (0, 1) for z in (0, 1)]
+        pos = b"".join(st.pack("<3f", *v) for v in verts)
+        idx = st.pack("<36H", 0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7,
+                      0, 1, 4, 1, 5, 4, 2, 3, 6, 3, 7, 6,
+                      0, 3, 7, 0, 7, 4, 1, 2, 6, 1, 6, 5)
+        binch = pos + idx
+        gj = {"asset": {"version": "2.0"},
+              "accessors": [
+                  {"bufferView": 0, "componentType": 5126, "count": 8, "type": "VEC3",
+                   "min": [0, 0, 0], "max": [1, 1, 1]},
+                  {"bufferView": 1, "componentType": 5123, "count": 36, "type": "SCALAR"}],
+              "bufferViews": [
+                  {"buffer": 0, "byteOffset": 0, "byteLength": len(pos)},
+                  {"buffer": 0, "byteOffset": len(pos), "byteLength": len(idx)}],
+              "meshes": [{"name": "cube", "primitives": [
+                  {"attributes": {"POSITION": 0}, "indices": 1}]}]}
+        gjson = json.dumps(gj).encode("utf-8")
+        gjson += b" " * ((4 - len(gjson) % 4) % 4)
+        bpad = binch + b"\x00" * ((4 - len(binch) % 4) % 4)
+        total = 12 + 8 + len(gjson) + 8 + len(bpad)
+        glb = os.path.join(td, "cube.glb")
+        open(glb, "wb").write(st.pack("<3I", 0x46546C67, 2, total)
+                              + st.pack("<2I", len(gjson), 0x4E4F536A) + gjson
+                              + st.pack("<2I", len(bpad), 0x004E4942) + bpad)
+        irg = glb_to_ir(glb)
+        gm = irg["elements"][0]["psets"]["imported_mesh"]
+        assert gm["vertices"] == 8 and gm["triangles"] == 12, gm
+        assert gm["bbox_max"] == [1.0, 1.0, 1.0] and irg["meta"]["units"] == "m"
+        assert not ir_validate.validate(irg), ir_validate.validate(irg)
+
+        # PLY ascii + binary_little_endian
+        pa = os.path.join(td, "t.ply")
+        open(pa, "w").write("ply\nformat ascii 1.0\nelement vertex 3\n"
+                            "property float x\nproperty float y\nproperty float z\n"
+                            "element face 1\nproperty list uchar int vertex_indices\n"
+                            "end_header\n0 0 0\n1 0 0\n0 1 0\n3 0 1 2\n")
+        irpa = ply_to_ir(pa)
+        pm = irpa["elements"][0]["psets"]["imported_mesh"]
+        assert pm["vertices"] == 3 and pm["triangles"] == 1, pm
+        pb = os.path.join(td, "b.ply")
+        hdr = ("ply\nformat binary_little_endian 1.0\nelement vertex 4\n"
+               "property float x\nproperty float y\nproperty float z\n"
+               "element face 2\nproperty list uchar int vertex_indices\nend_header\n")
+        body = b"".join(st.pack("<3f", *v) for v in
+                        [(0, 0, 0), (2, 0, 0), (2, 2, 0), (0, 2, 0)])
+        body += b"".join(st.pack("<B3i", 3, 0, 1, 2) + st.pack("<B3i", 3, 0, 2, 3)
+                        for _ in [0])
+        open(pb, "wb").write(hdr.encode() + body)
+        irpb = ply_to_ir(pb)
+        pmb = irpb["elements"][0]["psets"]["imported_mesh"]
+        assert pmb["vertices"] == 4 and pmb["triangles"] == 2, pmb
+        assert irpb["meta"]["units"] == "undeclared"     # PLY 头无单位——如实声明
+
     # 3) provenance 记录源哈希
     assert "sha256=" in ir2["meta"]["provenance"]
 
@@ -603,7 +829,7 @@ def selftest():
     cir = ifc_to_ir(os.path.join(repo, "results/packs/chiller_plant_room.ifc"))
     assert {e["id"] for e in csrc["elements"]} == {e["id"] for e in cir["elements"]}, \
         "silent element loss (proxy regression)"
-    print("selftest: 16/16 PASS")
+    print("selftest: 22/22 PASS")
     return 0
 
 

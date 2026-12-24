@@ -1,8 +1,8 @@
 # BIM-IR 一核多后端适配器 —— 千界花园
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-13 · 110 次提交 · **工程枢纽与生态**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-openbim-adapter/commits/main) · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142555.svg)](https://doi.org/10.5281/zenodo.25142555)
 
@@ -25,10 +25,10 @@
 ## 🔗 关联项目（千界花园）
 | 项目 | 关系 |
 |---|---|
-| [ai-revit-refactored](https://github.com/yimeng2026/ai-revit-refactored) | Revit 侧既有实现（T1 后端对接对象） |
-| [score-universal-ir](https://github.com/yimeng2026/score-universal-ir) | "规则即数据"双向无损编解码的同构先例 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 判定五态口径 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [ai-revit-refactored](https://github.com/YIMENGLAOSHI/ai-revit-refactored) | Revit 侧既有实现（T1 后端对接对象） |
+| [score-universal-ir](https://github.com/YIMENGLAOSHI/score-universal-ir) | "规则即数据"双向无损编解码的同构先例 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 判定五态口径 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
 
 ## 目录说明
 

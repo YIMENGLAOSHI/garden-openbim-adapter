@@ -1,7 +1,8 @@
-本仓库按内容类型采用双许可（dual license）。以下两段分别说明各自适用范围。
+本仓库按内容类型采用双许可（dual license）。两段各自适用范围见下方「范围速查」。
 
-代码部分 —— MIT License
-适用范围：源代码、脚本与测试等代码内容
+==============================================================================
+第一部分：代码 —— MIT License
+适用范围：源代码、脚本与测试
 ==============================================================================
 
 MIT License
@@ -26,10 +27,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-==============================================================================
+SPDX-License-Identifier: MIT（仅指本部分覆盖的代码内容）
 
-第一部分：文档与模板 —— CC BY 4.0
-适用范围：README、docs/ 等文档内容
+==============================================================================
+第二部分：文档、模板与产物 —— CC BY 4.0
+适用范围：文档、图集、IR 模块包、生成产物、判定台账
 ==============================================================================
 
 Creative Commons Attribution 4.0 International (CC BY 4.0)
@@ -48,4 +50,36 @@ Copyright (c) 2026 Qiao, Han (乔瀚) · Qianjie Garden (independent)
 完整法律条款（canonical）：
 https://creativecommons.org/licenses/by/4.0/legalcode
 
-SPDX-License-Identifier: CC-BY-4.0
+SPDX-License-Identifier: CC-BY-4.0（仅指本部分覆盖的内容）
+
+==============================================================================
+范围速查
+==============================================================================
+
+| 路径 | 内容性质 | 适用 |
+|---|---|---|
+| `tools/` | 源代码、自测 | 第一部分 MIT |
+| `Dockerfile`、`.github/`、`requirements.txt` | 构建与 CI 脚本 | 第一部分 MIT |
+| `README.md`、`docs/`、`PAPER_AUDIT.md`、`SECURITY.md`、`NOTICE.md` | 文档与图集 | 第二部分 CC BY 4.0 |
+| `ir/schema.json` | IR 语义定义（公开标准件，见 NOTICE.md） | 第二部分 CC BY 4.0 |
+| `ir/packs/`、`ir/examples/` | 工程模块包与示例模型 | 第二部分 CC BY 4.0 |
+| `ids/` | IDS 交付标准规格 | 第二部分 CC BY 4.0 |
+| `results/` | 生成的 IFC、IDS 报告、往返报告（产物） | 第二部分 CC BY 4.0 |
+| `ledger/` | 判定台账（数据） | 第二部分 CC BY 4.0 |
+
+## 归属不明的处理原则
+
+某文件若无法按上表归类，**默认适用第二部分 CC BY 4.0**（署名要求更明确），
+而不是回到「未声明许可」状态。补充或更正归属请提 issue 或 PR，不在使用时自行推定。
+
+## 不变的其他声明
+
+本仓属千界花园生态。不申请专利、不持权益。第三方依赖（如 IfcOpenShell、Speckle、
+Revit API）各自按其自身许可分发，本文件不改变它们的条款。
+
+## 版本说明
+
+本文件修订于 2026-12-30，仅**澄清并补全**原有双许可的适用范围表述，
+未收窄任何此前已授予的权利：修订前 `results/`、`ids/`、`ledger/`、`ir/packs/`
+未明确归属（默认为未声明许可），现明确适用 CC BY 4.0，属**放宽与澄清**。
+此前经 Zenodo DOI 10.5281/zenodo.25142555 存档的版本按其各自快照文件的条款执行。

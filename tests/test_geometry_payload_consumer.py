@@ -1,7 +1,6 @@
 import os,sys,unittest
 sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools.geometry_payload_consumer import ingest_architecture_ir_v02,PayloadIngestionError
-from test_architecture_ir_bridge import sample
 
 def payload():
  p=[[0.,0.,0.],[1.,0.,0.],[0.,1.,0.]]
@@ -16,11 +15,8 @@ def payload():
 
 class ConsumerTests(unittest.TestCase):
  def doc(self):
-  d=sample();d["schema_version"]="0.2.0"
-  for g in d["geometry_facts"]:
-   g["source_node_path"]="/G1" if g["geometry_id"]=="G1" else "/G2"
-   g["geometry_payload_refs"]=[]
-  p=payload();d["geometry_facts"][0]["geometry_payload_refs"]=[{"payload_id":"P1","content_sha256":p["content_sha256"]}]
+  p=payload()
+  d={"schema_version":"0.2.0","geometry_facts":[{"geometry_id":"G1","source_asset_id":"SRC1","source_node_path":"/G1","unit":"m","geometry_payload_refs":[{"payload_id":"P1","content_sha256":p["content_sha256"]}]}],"elements":[{"element_id":"E1","geometry_refs":["G1"]}]}
   return d,p
  def test_ingests_and_still_blocks_ifc(self):
   d,p=self.doc();r=ingest_architecture_ir_v02(d,[p])

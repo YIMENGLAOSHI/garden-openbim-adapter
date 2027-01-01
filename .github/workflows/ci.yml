@@ -21,6 +21,8 @@ jobs:
           test -f ir/examples/demo_3storey.json
           test -f ledger/ledger.csv
           echo structure OK
+      - name: unit tests
+        run: python -m unittest discover -s tests -v
       - name: validate
         run: |
           python -m compileall -q tools

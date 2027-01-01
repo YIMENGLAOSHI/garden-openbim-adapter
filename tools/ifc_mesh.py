@@ -70,7 +70,11 @@ def transform_payload(record):
 def emit_triangulated_face_set(step, context, record):
     """Append an IFC4 tessellated Body representation; returns ProductDefinitionShape."""
     points, faces, closed = transform_payload(record)
+    # STEP integer literals are not entity references; wrap CoordIndex values
+    # so the shared serializer emits 1,2,3 rather than #1,#2,#3.
+    from tools.ir_to_ifc import IntVal
+    step_faces=[[IntVal(i) for i in face] for face in faces]
     coords=step.emit("IfcCartesianPointList3D", points, None)
-    mesh=step.emit("IfcTriangulatedFaceSet", coords, None, closed, faces, None)
+    mesh=step.emit("IfcTriangulatedFaceSet", coords, None, closed, step_faces, None)
     rep=step.emit("IfcShapeRepresentation", context, "Body", "Tessellation", [mesh])
     return step.emit("IfcProductDefinitionShape", None, None, [rep])

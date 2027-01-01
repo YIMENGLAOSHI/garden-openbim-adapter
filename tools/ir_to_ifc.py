@@ -34,6 +34,7 @@ class Step:
         return self.n
     def fmt(self, a):
         if a is None: return "$"
+        if isinstance(a, bool): return ".T." if a else ".F."
         if isinstance(a, int): return "#%d" % a
         if isinstance(a, str): return "'%s'" % step_esc(a)
         if isinstance(a, float): return repr(a)

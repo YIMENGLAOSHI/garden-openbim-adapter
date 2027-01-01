@@ -17,9 +17,7 @@ IFC_CLASS = {
     "column": "IfcColumn", "structural_column": "IfcColumn",
     "beam": "IfcBeam", "structural_beam": "IfcBeam",
     "door": "IfcDoor", "window": "IfcWindow",
-    "roof": "IfcRoof", "stair": "IfcStair",
-    "railing": "IfcRailing", "member": "IfcMember",
-    "plate": "IfcPlate", "building_element_proxy": "IfcBuildingElementProxy",
+    "building_element_proxy": "IfcBuildingElementProxy",
 }
 
 

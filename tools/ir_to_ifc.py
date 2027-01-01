@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """IR -> IFC4 STEP text generator (deterministic, wrapper-API-free).
-Usage: python ir_to_ifc.py <ir.json> <out.ifc>"""
+Usage: python ir_to_ifc.py <ir.json> <out.ifc> [payloads.json]"""
 import sys, json, re
 from ifcopenshell.guid import new as _guid_new
 def guid():
@@ -47,7 +47,7 @@ class IntVal:
 class EnumRef:
     def __init__(self, t): self.t = t
 
-def build_step(ir):
+def build_step(ir, payload_records=None):
     S = Step()
     # units & context
     si = S.emit("IfcSIUnit", None, EnumRef(".LENGTHUNIT."), None, EnumRef(".METRE."))
@@ -75,6 +75,8 @@ def build_step(ir):
         st = S.emit("IfcBuildingStorey", guid(), None, s.get("name", s["id"]), None, None, p_st, None, None, None, [ctx], float(s["elevation"]))
         S.emit("IfcRelAggregates", guid(), None, None, None, [st], bld)
         stref[s["id"]] = st
+    payload_map = {p.get("payload_id"): p for p in (payload_records or [])}
+    from tools.ifc_mesh import emit_triangulated_face_set
     CLASS = {"IfcWall": "IfcWall", "IfcSlab": "IfcSlab", "IfcColumn": "IfcColumn",
              "IfcBeam": "IfcBeam", "IfcDoor": "IfcDoor", "IfcWindow": "IfcWindow"}
     for e in ir["elements"]:
@@ -93,7 +95,12 @@ def build_step(ir):
             pts = [S.emit("IfcCartesianPoint", [float(x), float(y), 0.0]) for x, y in g["profile"]]
             solid = self_solid(S, pts, g["height"])
         pds = None
-        if solid:
+        if g["kind"] == "mesh_ref":
+            pid = g.get("ref")
+            if pid not in payload_map:
+                raise ValueError("missing Geometry Payload IR record: %s" % pid)
+            pds = emit_triangulated_face_set(S, ctx, payload_map[pid])
+        elif solid:
             shp = S.emit("IfcShapeRepresentation", ctx, "Body", "SweptSolid", [solid])
             pds = S.emit("IfcProductDefinitionShape", None, None, [shp])
         if cls in ("IfcWall", "IfcSlab", "IfcColumn", "IfcBeam"):
@@ -144,7 +151,8 @@ def serialize(S):
 
 if __name__ == "__main__":
     ir = json.load(open(sys.argv[1], encoding="utf-8"))
-    S = build_step(ir)
+    payload_records = json.load(open(sys.argv[3], encoding="utf-8")) if len(sys.argv) > 3 else None
+    S = build_step(ir, payload_records)
     txt = serialize(S)
     # validate by parsing with IfcOpenShell C++ core
     import ifcopenshell
